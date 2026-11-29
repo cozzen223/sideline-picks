@@ -4,6 +4,7 @@ and writes ./pins/queue.json (title, description, link, board, image) for the po
 
 Usage: python3 make_pins.py [slug ...]     (no slugs = all products missing a pin)
 "gift-finder" renders the Gift Finder pin, which links to gift-finder.html.
+`python3 make_pins.py --thumbs` only rebuilds the small WebP copies the site shows.
 Needs Playwright + Chrome (available in the Claude workspace, not needed on Netlify).
 """
 import json, sys, html, tempfile
@@ -127,8 +128,21 @@ def render(slugs):
             pg.wait_for_timeout(150)
             pg.screenshot(path=str(PINS / f"{slug}.png"))
         b.close()
+    make_thumbs()
     n = write_queue()
     print(f"rendered {len(jobs)} pins; queue has {n}")
+
+
+def make_thumbs():
+    """Small WebP copies of every pin for the website's board view (pins/thumbs/<slug>.webp)."""
+    from PIL import Image
+    out = PINS / "thumbs"
+    out.mkdir(exist_ok=True)
+    for png in PINS.glob("*.png"):
+        dst = out / f"{png.stem}.webp"
+        if dst.exists() and dst.stat().st_mtime >= png.stat().st_mtime:
+            continue
+        Image.open(png).convert("RGB").resize((500, 750), Image.LANCZOS).save(dst, "WEBP", quality=82, method=6)
 
 
 def write_queue():
@@ -155,4 +169,7 @@ def write_queue():
 
 
 if __name__ == "__main__":
-    render(sys.argv[1:])
+    if sys.argv[1:] == ["--thumbs"]:
+        make_thumbs()
+    else:
+        render(sys.argv[1:])

@@ -133,12 +133,40 @@ footer.site .disc{margin-top:14px;color:#8d9ab0}
 .gf-actions button{font:inherit;cursor:pointer;border:0}
 .gf-note{color:#aab6c8;font-size:.82rem;margin-top:18px}
 .js .gf-nojs{display:none}
+.board-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;margin-bottom:18px}
+.board-head h2{margin:0}.board-head p{margin:0;color:var(--muted);font-size:.95rem}
+.board{display:grid;gap:22px 18px;grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+@media(max-width:520px){.board{grid-template-columns:1fr 1fr;gap:16px 12px}}
+.pinc{min-width:0}
+.pinc-art{position:relative;border-radius:18px;overflow:hidden;background:var(--navy);aspect-ratio:2/3;box-shadow:0 1px 2px rgba(15,27,45,.08);transition:transform .2s,box-shadow .2s}
+.pinc-art img,.pinc-art .tile{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:auto}
+.pinc-art .tile{font-size:3.4rem}
+.pinc:hover .pinc-art{transform:translateY(-3px);box-shadow:0 14px 30px rgba(15,27,45,.18)}
+.pinc-over{position:absolute;left:10px;right:10px;bottom:10px;display:flex;justify-content:space-between;gap:8px;transition:opacity .18s,transform .18s}
+@media(hover:hover){.pinc-over{opacity:0;transform:translateY(6px)}.pinc:hover .pinc-over,.pinc:focus-within .pinc-over{opacity:1;transform:none}}
+.save,.shop{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:800;font-size:.88rem;padding:9px 14px;border-radius:99px;line-height:1;white-space:nowrap}
+.save{background:#e60023;color:#fff}.save:hover{background:#c8001e}
+.shop{background:#fff;color:var(--ink);margin-left:auto}.shop:hover{background:var(--lime)}
+@media(max-width:520px){.pinc-over{left:8px;right:8px;bottom:8px}.pinc-over .save{font-size:0;gap:0;padding:8px}.pinc-over .shop{font-size:.78rem;padding:8px 11px}}
+.pinc-body{display:block;text-decoration:none;padding:10px 4px 0}
+.pinc-body .cat{font-size:.72rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:700}
+.pinc-body h3{font-size:1rem;line-height:1.25;margin:3px 0 2px}
+.pinc-body .when{font-size:.84rem;color:var(--muted)}
+.pinc-finder .pinc-art{box-shadow:0 0 0 3px var(--lime)}
+.side-art{position:relative;background:var(--navy)}
+.side-art img{display:block;width:100%;height:auto}
+.side-art .save{position:absolute;right:14px;bottom:14px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.gf-art{display:block;background:var(--navy)}
+.gf-art img{display:block;width:100%;height:100%;object-fit:cover}
+@media(max-width:699px){.gf-card.top .gf-art{height:240px;overflow:hidden}.gf-card.top .gf-art img{height:240px;object-position:top}}
 .gf-nojs{margin-top:18px}
 """
 
 
-def layout(title, body, prefix, description=""):
+def layout(title, body, prefix, description="", image="", path=""):
     desc = e(description or cfg["tagline"])
+    base = cfg.get("site_url", "").rstrip("/")
+    og_image = e(image or f"{base}/assets/sideline-picks-logo-on-navy.png")
     year = cfg["updated"].split()[-1]
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -149,7 +177,13 @@ def layout(title, body, prefix, description=""):
 <meta name="description" content="{desc}">
 <link rel="stylesheet" href="{prefix}style.css">
 <link rel="icon" type="image/svg+xml" href="{prefix}assets/favicon.svg">
-<meta property="og:image" content="{e(cfg.get('site_url','').rstrip('/'))}/assets/sideline-picks-logo-on-navy.png">
+<meta property="og:site_name" content="{e(cfg['site_name'])}">
+<meta property="og:type" content="{'article' if path.startswith('picks/') else 'website'}">
+<meta property="og:title" content="{e(title)}">
+<meta property="og:description" content="{desc}">
+{f'<meta property="og:url" content="{e(base)}/{e(path)}">' if base else ''}
+<meta property="og:image" content="{og_image}">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 <div class="disclosure-bar">{DISCLOSURE} Links on this site may earn us a commission at no extra cost to you.</div>
@@ -172,12 +206,59 @@ def layout(title, body, prefix, description=""):
 """
 
 
-def product_card(p, prefix):
+def thumb(slug):
+    """Relative path to the pin's small WebP copy, or '' when the pin hasn't been rendered yet."""
+    return f"pins/thumbs/{slug}.webp" if (ROOT / "pins" / "thumbs" / f"{slug}.webp").exists() else ""
+
+
+def pin_image_url(slug):
+    base = cfg.get("site_url", "").rstrip("/")
+    return f"{base}/pins/{slug}.png" if base and (ROOT / "pins" / f"{slug}.png").exists() else ""
+
+
+def save_url(path, slug, text):
+    """Pinterest 'Save' link (no Pinterest script needed)."""
+    base = cfg.get("site_url", "").rstrip("/")
+    q = {"url": f"{base}/{path}?utm_source=pinterest&utm_medium=save",
+         "media": pin_image_url(slug), "description": f"{text} #affiliate"}
+    return "https://www.pinterest.com/pin/create/button/?" + urllib.parse.urlencode(q)
+
+
+def art(slug, c, prefix, eager=False):
+    """Pin artwork when it exists, else the illustrated emoji tile."""
+    t = thumb(slug)
+    if t:
+        lazy = "" if eager else 'loading="lazy" '
+        return f'<img src="{prefix}{t}" width="500" height="750" alt="" {lazy}decoding="async">'
+    return f'<div class="tile t-{c["slug"]}" aria-hidden="true">{c["icon"]}</div>'
+
+
+SAVE_ICON = ('<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.3-5.4s-.3-.7-.3-1.6c0-1.5.9-2.7 2-2.7.9 0 1.4.7 1.4 1.6 0 1-.6 2.4-.9 3.7-.3 1.1.6 2 1.7 2 2 0 3.5-2.1 3.5-5.2 0-2.7-2-4.6-4.8-4.6-3.3 0-5.2 2.5-5.2 5 0 1 .4 2.1.9 2.7l.1.4-.3 1.4c0 .2-.2.3-.4.2-1.5-.7-2.4-2.8-2.4-4.6 0-3.7 2.7-7.2 7.9-7.2 4.1 0 7.3 3 7.3 6.9 0 4.1-2.6 7.4-6.2 7.4-1.2 0-2.4-.6-2.8-1.4l-.7 2.9c-.3 1-1 2.3-1.5 3.1A10 10 0 1 0 12 2z"/></svg>')
+
+
+def board_card(p, prefix):
     c = cats[p["category"]]
-    return (f'<a class="card" href="{prefix}picks/{p["slug"]}.html">'
-            f'<div class="tile t-{c["slug"]}" aria-hidden="true">{c["icon"]}</div>'
-            f'<div class="body"><div class="cat">{e(c["name"])}</div>'
-            f'<h3>{e(p["name"])}</h3><p>{e(p["season"])}</p></div></a>')
+    page = f"picks/{p['slug']}.html"
+    save = (f'<a class="save" href="{e(save_url(page, p["slug"], p["headline"]))}" target="_blank" rel="noopener" '
+            f'aria-label="Save {e(p["name"])} to Pinterest">{SAVE_ICON}Save</a>') if pin_image_url(p["slug"]) else ""
+    return (f'<div class="pinc"><div class="pinc-art"><a href="{prefix}{page}" tabindex="-1" aria-hidden="true">{art(p["slug"], c, prefix)}</a>'
+            f'<div class="pinc-over">{save}'
+            f'<a class="shop" href="{e(amazon_url(p))}" target="_blank" rel="sponsored nofollow noopener">Amazon &rarr;</a></div></div>'
+            f'<a class="pinc-body" href="{prefix}{page}"><span class="cat">{c["icon"]} {e(c["name"])}</span>'
+            f'<h3>{e(p["name"])}</h3><span class="when">{e(p["season"])}</span></a></div>')
+
+
+def finder_card(prefix):
+    if not thumb("gift-finder"):
+        return ""
+    return (f'<div class="pinc pinc-finder"><div class="pinc-art"><a href="{prefix}gift-finder.html" tabindex="-1" aria-hidden="true">'
+            f'<img src="{prefix}{thumb("gift-finder")}" width="500" height="750" alt="" decoding="async"></a></div>'
+            f'<a class="pinc-body" href="{prefix}gift-finder.html"><span class="cat">🎯 Gift Finder</span>'
+            f'<h3>Stuck? Get matched in 3 taps</h3><span class="when">Takes about 10 seconds</span></a></div>')
+
+
+def board(items, prefix, finder=True):
+    return f'<div class="board">{finder_card(prefix) if finder else ""}{"".join(board_card(p, prefix) for p in items)}</div>'
 
 
 def finder_band(prefix, preset="", text="Shopping for someone else?"):
@@ -284,7 +365,7 @@ def finder_page():
         t = finder_tags(p)
         cards += (f'<div class="gf-card" data-order="{len(products) - i}" data-size-label="{e(SIZE_LABEL[t["size"]])}" '
                   f'data-tags="{e(json.dumps(t))}">'
-                  f'<div class="tile t-{c["slug"]}" aria-hidden="true">{c["icon"]}</div>'
+                  f'<a class="gf-art" href="picks/{p["slug"]}.html" tabindex="-1" aria-hidden="true">{art(p["slug"], c, "")}</a>'
                   f'<div class="info"><span class="why">{e(SIZE_LABEL[t["size"]])}</span>'
                   f'<h3>{e(p["name"])}</h3><p>{e(p["who"][0])}. {e(p["season"])}.</p>'
                   f'<div class="row">{cta(p, "See it on Amazon")}</div>'
@@ -328,10 +409,10 @@ def build():
 <div class="ctas"><a class="btn btn-lime" href="gift-finder.html">Find their gift in 3 taps &rarr;</a><a class="btn btn-ghost" href="#latest">Browse every pick</a></div>
 </div></div>
 <section><div class="wrap"><h2>Browse by sport</h2><div class="grid">{catcards}</div></div></section>
-<section style="padding-top:0" id="latest"><div class="wrap"><h2>Latest picks</h2><div class="grid">{''.join(product_card(p, '') for p in reversed(products))}</div></div></section>
+<section style="padding-top:0" id="latest"><div class="wrap"><div class="board-head"><h2>The board</h2><p>Every pick, Pinterest-style. Tap <b>Save</b> to pin it for later, or jump straight to Amazon.</p></div>{board(list(reversed(products)), '')}</div></section>
 <section style="padding-top:0"><div class="wrap"><div class="callout"><strong>How we pick:</strong> we start with what people are searching for right now, look at what's popular and well-reviewed, and explain who each item is for and what to check before you buy. Prices and availability change often, so always confirm the details on Amazon.</div></div></section>
 """
-    write("index.html", layout(f"{cfg['site_name']} – {cfg['tagline']}", home, ""))
+    write("index.html", layout(f"{cfg['site_name']} – {cfg['tagline']}", home, "", path=""))
 
     # Categories
     for c in data["categories"]:
@@ -340,14 +421,17 @@ def build():
 <div class="hero" style="padding:44px 0 48px"><div class="wrap">
 <span class="kicker">{c['icon']} {e(c['name'])}</span>
 <h1>{e(c['name'])} picks</h1><p>{e(c['blurb'])}</p></div></div>
-<section><div class="wrap"><div class="grid">{''.join(product_card(p, '../') for p in items)}</div>
+<section><div class="wrap">{board(items, '../')}
 <div style="margin-top:28px">{finder_band('../', CAT_FOR.get(c['slug'], ''), f"Not sure which {c['name'].lower()} pick fits?")}</div></div></section>
 """
-        write(f"category/{c['slug']}.html", layout(f"{c['name']} gear and gift ideas – {cfg['site_name']}", body, "../", c["blurb"]))
+        write(f"category/{c['slug']}.html", layout(f"{c['name']} gear and gift ideas – {cfg['site_name']}", body, "../", c["blurb"],
+                                                    path=f"category/{c['slug']}.html"))
 
     # Products
     for p in products:
         c = cats[p["category"]]
+        side_save = (f'<a class="save" href="{e(save_url("picks/" + p["slug"] + ".html", p["slug"], p["headline"]))}" '
+                     f'target="_blank" rel="noopener">{SAVE_ICON}Save</a>') if pin_image_url(p["slug"]) else ""
         related = [r for r in products if r["category"] == p["category"] and r["slug"] != p["slug"]][:3]
         if len(related) < 3:
             related += [r for r in products if r["category"] != p["category"]][: 3 - len(related)]
@@ -370,7 +454,7 @@ def build():
 {cta(p, 'See options on Amazon')}
 </article>
 <aside class="side">
-<div class="tile t-{c['slug']}" aria-hidden="true">{c['icon']}</div>
+<div class="side-art">{art(p['slug'], c, '../', eager=True)}{side_save}</div>
 <div class="inner"><h3>{e(p['name'])}</h3>
 <div class="meta" style="margin:0">{e(p['season'])}</div>
 {cta(p)}
@@ -378,13 +462,15 @@ def build():
 </aside>
 </div>
 <section style="padding-top:0">{finder_band('../', finder_tags(p)['for'][0], 'Not quite right for them?')}</section>
-<section style="padding-top:0"><h2>More picks</h2><div class="grid">{''.join(product_card(r, '../') for r in related)}</div></section>
+<section style="padding-top:0"><h2>More picks</h2>{board(related, '../', finder=False)}</section>
 </div>
 """
-        write(f"picks/{p['slug']}.html", layout(f"{p['headline']} – {cfg['site_name']}", body, "../", p["summary"][:155]))
+        write(f"picks/{p['slug']}.html", layout(f"{p['headline']} – {cfg['site_name']}", body, "../", p["summary"][:155],
+                                                 pin_image_url(p["slug"]), f"picks/{p['slug']}.html"))
 
     write("gift-finder.html", layout(f"Gift Finder: the right sports gift in 3 taps – {cfg['site_name']}",
-                                     finder_page(), "", "Answer 3 quick questions and get matched with sports gifts they'll actually use."))
+                                     finder_page(), "", "Answer 3 quick questions and get matched with sports gifts they'll actually use.",
+                                     pin_image_url("gift-finder"), "gift-finder.html"))
 
     # Static pages
     email = e(cfg["contact_email"])
