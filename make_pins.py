@@ -26,6 +26,24 @@ cats = {c["slug"]: c for c in data["categories"]}
 e = html.escape
 FONT_DIR = "/usr/share/fonts/truetype/google-fonts/ofl"
 HEADER_SVG = (ROOT / "brand" / "out" / "sideline-picks-header.svg").read_text()
+from pin_art import ART  # one illustration per product
+
+# Subtle sport-specific backgrounds so pins from different sports don't look alike in a feed.
+PATTERN = {
+    "pickleball": "linear-gradient(90deg,transparent 49.6%,rgba(255,255,255,.07) 49.6% 50.4%,transparent 50.4%),"
+                  "linear-gradient(0deg,transparent 64%,rgba(255,255,255,.07) 64% 64.6%,transparent 64.6%),"
+                  "linear-gradient(0deg,transparent 30%,rgba(255,255,255,.07) 30% 30.6%,transparent 30.6%)",
+    "golf": "repeating-linear-gradient(135deg,rgba(201,242,92,.05) 0 90px,transparent 90px 180px)",
+    "home-fitness": "radial-gradient(rgba(255,255,255,.09) 3px,transparent 3.5px) 0 0/48px 48px",
+    "winter-sports": "radial-gradient(rgba(255,255,255,.14) 3px,transparent 4px) 0 0/90px 110px,"
+                     "radial-gradient(rgba(255,255,255,.09) 2px,transparent 3px) 45px 55px/90px 110px",
+    "gear-and-gifts": "repeating-linear-gradient(45deg,rgba(255,106,43,.06) 0 22px,transparent 22px 64px)",
+}
+
+
+def art_svg(p):
+    """The product's own illustration, or its sport icon if it doesn't have one yet."""
+    return ART.get(p["slug"]) or ICONS[p["category"]]
 
 ICONS = {
     "home-fitness": '<rect x="40" y="150" width="40" height="100" rx="10"/><rect x="85" y="125" width="40" height="150" rx="10"/><rect x="125" y="185" width="150" height="30" rx="8"/><rect x="275" y="125" width="40" height="150" rx="10"/><rect x="320" y="150" width="40" height="100" rx="10"/>',
@@ -47,14 +65,14 @@ def page(p):
 @font-face{{font-family:Anton;src:url(file://{FONT_DIR}/anton/Anton-Regular.ttf)}}
 @font-face{{font-family:DMSans;src:url("file://{FONT_DIR}/dmsans/DMSans[opsz,wght].ttf");font-weight:100 1000}}
 *{{box-sizing:border-box}}body{{margin:0}}
-.pin{{width:1000px;height:1500px;background:#13233d;color:#fff;font-family:DMSans,sans-serif;display:flex;flex-direction:column;padding:70px 72px 60px;position:relative;overflow:hidden}}
+.pin{{width:1000px;height:1500px;background:{PATTERN.get(c['slug'], 'none')},#13233d;color:#fff;font-family:DMSans,sans-serif;display:flex;flex-direction:column;padding:70px 72px 60px;position:relative;overflow:hidden}}
 .top{{display:flex;justify-content:space-between;align-items:center}}
 .top svg{{height:60px;width:auto}}
 .tag{{background:#c9f25c;color:#13233d;font-family:Anton;font-size:30px;letter-spacing:.04em;padding:8px 18px;transform:skewX(-10deg)}}
-h1{{font-family:Anton;font-weight:400;font-size:112px;line-height:1.0;margin:56px 0 0;text-transform:uppercase;transform:skewX(-8deg);transform-origin:left bottom;letter-spacing:.005em}}
+h1{{font-family:Anton;font-weight:400;font-size:104px;line-height:1.0;margin:48px 0 0;text-transform:uppercase;transform:skewX(-8deg);transform-origin:left bottom;letter-spacing:.005em}}
 .art{{flex:1;display:flex;align-items:center;justify-content:center;margin:20px 0}}
-.disc{{width:470px;height:470px;border-radius:50%;background:#1f3a63;display:flex;align-items:center;justify-content:center}}
-.disc svg{{width:330px;height:330px;fill:#c9f25c}}
+.disc{{width:540px;height:540px;border-radius:50%;background:#1f3a63;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 18px rgba(201,242,92,.08)}}
+.disc svg{{width:430px;height:430px;fill:#c9f25c}}
 ul{{list-style:none;padding:0;margin:0 0 34px;font-size:36px;line-height:1.35}}
 li{{padding-left:44px;position:relative;margin:8px 0}}
 li:before{{content:"";position:absolute;left:0;top:17px;width:24px;height:10px;background:#ff6a2b}}
@@ -62,8 +80,8 @@ li:before{{content:"";position:absolute;left:0;top:17px;width:24px;height:10px;b
 .foot span{{color:#c9f25c}}
 </style></head><body><div class="pin">
 <div class="top">{HEADER_SVG}<div class="tag">{e(c['name'].upper())}</div></div>
-<h1>{e(hook(p))}</h1>
-<div class="art"><div class="disc"><svg viewBox="0 0 400 400" aria-hidden="true">{ICONS[c['slug']]}</svg></div></div>
+<h1 style="font-size:{104 if len(hook(p)) <= 34 else 84}px">{e(hook(p))}</h1>
+<div class="art"><div class="disc"><svg viewBox="0 0 400 400" aria-hidden="true">{art_svg(p)}</svg></div></div>
 <ul>{bullets}</ul>
 <div class="foot"><div>Who it's for &amp; what to look for</div><span>Tap to see &rarr;</span></div>
 </div></body></html>"""
@@ -182,8 +200,8 @@ def ask_page(p):
 .q{{font-size:58px;font-weight:800;color:#ff6a2b;margin:0 0 6px}}
 h1{{font-size:150px;line-height:.95;margin:0}}
 .art{{flex:1;display:flex;align-items:center;justify-content:center;gap:40px}}
-.disc{{width:380px;height:380px;border-radius:50%;background:#13233d;display:flex;align-items:center;justify-content:center;box-shadow:24px 24px 0 #c9f25c}}
-.disc svg{{width:260px;height:260px;fill:#c9f25c}}
+.disc{{width:470px;height:470px;border-radius:50%;background:{PATTERN.get(c['slug'], 'none')},#13233d;display:flex;align-items:center;justify-content:center;box-shadow:24px 24px 0 #c9f25c}}
+.disc svg{{width:380px;height:380px;fill:#c9f25c}}
 .pick{{background:#13233d;color:#fff;border-radius:28px;padding:30px 36px;display:flex;justify-content:space-between;align-items:center;gap:20px}}
 .pick small{{display:block;font-size:26px;color:#c9f25c;font-weight:700;letter-spacing:.08em;text-transform:uppercase}}
 .pick b{{font-size:50px;line-height:1.1}}
@@ -193,7 +211,7 @@ h1{{font-size:150px;line-height:.95;margin:0}}
 <div class="body">
 <div class="q">Shopping for {article}</div>
 <h1 class="anton">{e(who)}?</h1>
-<div class="art"><div class="disc"><svg viewBox="0 0 400 400" aria-hidden="true">{ICONS[c['slug']]}</svg></div></div>
+<div class="art"><div class="disc"><svg viewBox="0 0 400 400" aria-hidden="true">{art_svg(p)}</svg></div></div>
 <div class="pick"><div><small>They'll actually use this</small><b>{e(p['name'])}</b></div><span>SEE WHY &rarr;</span></div>
 </div></div></body></html>"""
 
