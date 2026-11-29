@@ -1,0 +1,22 @@
+name: Live site check
+
+# After main changes, Netlify redeploys. This waits (up to 15 minutes) until every product page,
+# guide page and queued pin image answers on the live site. The pin pipeline only hands pins to
+# Buffer once this has passed for the latest main commit (see PIPELINE.md).
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Wait for Netlify deploy
+        run: sleep 60
+      - name: Check pages and pin images are live
+        run: python3 pipeline.py live --wait 840

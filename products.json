@@ -607,7 +607,7 @@
       "filter": {
         "size": "small"
       },
-      "board": "Sports Gift Ideas",
+      "board": "Gifts for Active People",
       "intro": "Small, useful and easy to wrap. These are the little gifts that get used on the very next game day, court session or ski trip, not tossed in a drawer."
     },
     {
@@ -617,7 +617,7 @@
       "filter": {
         "size": "big"
       },
-      "board": "Sports Gift Ideas",
+      "board": "Gifts for Active People",
       "intro": "When you want the gift that gets a real reaction. Each of these turns a hobby into something they can do more of, at home or on the court."
     },
     {
@@ -627,7 +627,7 @@
       "filter": {
         "for": "pickleball"
       },
-      "board": "Pickleball Gifts",
+      "board": "Pickleball Gear & Gifts",
       "intro": "From first-time players to the friend who plays five days a week, these are the court-day upgrades pickleball players ask for."
     },
     {
@@ -647,7 +647,7 @@
       "filter": {
         "level": "new"
       },
-      "board": "Sports Gift Ideas",
+      "board": "Gifts for Active People",
       "intro": "Just picked up pickleball, golf or a home workout habit? These beginner-friendly picks help a new hobby stick without overbuying."
     },
     {
@@ -657,7 +657,7 @@
       "filter": {
         "for": "everyday"
       },
-      "board": "Sports Gift Ideas",
+      "board": "Gifts for Active People",
       "intro": "Gym bag, sneakers, water bottle, repeat. These everyday picks fit the person whose calendar is all practices, workouts and weekend games."
     }
   ],

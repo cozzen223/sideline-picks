@@ -13,6 +13,7 @@ Usage: python3 make_pins.py [slug ...]     (no slugs = all products missing a pi
 "gift-finder" renders the Gift Finder pin, which links to gift-finder.html.
 "guides" renders every gift-guide listicle pin (or name one: guide-<guide slug>).
 `python3 make_pins.py --thumbs` only rebuilds the small WebP copies the site shows.
+`python3 make_pins.py --queue` only re-plans pins/queue.json (pins already in Buffer keep their slot).
 Needs Playwright + Chrome (available in the Claude workspace, not needed on Netlify).
 """
 import json, sys, html, tempfile, datetime
@@ -25,7 +26,8 @@ cfg = json.loads((ROOT / "config.json").read_text())
 data = json.loads((ROOT / "products.json").read_text())
 cats = {c["slug"]: c for c in data["categories"]}
 e = html.escape
-FONT_DIR = "/usr/share/fonts/truetype/google-fonts/ofl"
+# Fonts ship with the repo (brand/fonts, OFL licence) so pins render the same on any machine.
+FONT_DIR = str((ROOT / "brand" / "fonts").resolve())
 HEADER_SVG = (ROOT / "brand" / "out" / "sideline-picks-header.svg").read_text()
 from pin_art import ART  # one illustration per product
 
@@ -94,7 +96,7 @@ FINDER_PIN = {
     "description": ("Pickleball player, golfer, home-gym fan or a kid who never sits still? Answer 3 quick "
                     "questions and get gift ideas they'll actually use. #giftideas #sportsgifts #giftsforhim "
                     "#giftsforher #affiliate · As an Amazon Associate I earn from qualifying purchases."),
-    "board": "Sports Gift Ideas",
+    "board": "Gifts for Active People",
     "season": "Gift season through December 24",
 }
 
@@ -291,7 +293,8 @@ def description(p):
 def render(slugs):
     from playwright.sync_api import sync_playwright
     with sync_playwright() as pw, tempfile.TemporaryDirectory() as tmp:
-        b = pw.chromium.launch(executable_path="/usr/bin/google-chrome")
+        chrome = next((c for c in ("/usr/bin/google-chrome", "/opt/pw-browsers/chromium") if Path(c).exists()), None)
+        b = pw.chromium.launch(executable_path=chrome) if chrome else pw.chromium.launch()
         pg = b.new_page(viewport={"width": 1000, "height": 1500})
         jobs = []
         for p in data["products"]:
@@ -352,7 +355,7 @@ def write_queue():
             "description": (f"{g['intro']} Inside: {names} and more. #giftideas #sportsgifts #giftguide "
                             "#affiliate · As an Amazon Associate I earn from qualifying purchases.")[:500],
             "link": f"{base}/guides/{g['slug']}.html?utm_source=pinterest&utm_medium=social",
-            "board": g.get("board", "Sports Gift Ideas"),
+            "board": g.get("board", "Gifts for Active People"),
             "image_url": f"{base}/pins/{name}.png",
             "season": "Gift season through December 24",
         })
@@ -410,31 +413,90 @@ def priority(q):
     return 2
 
 
-def schedule(queue):
-    """Round 1 posts every page once (classic design), rounds 2 and 3 bring the fresh designs,
-    so the same page never comes back within a few days."""
-    rounds = {"classic": 0, "scene": 1, "ask": 2, "check": 3}
-    pending = sorted(queue, key=lambda q: (rounds.get(q.get("variant", "classic"), 0), priority(q)))
+# Design order per page: the AI lifestyle photo leads wherever a product has one.
+DESIGN_ORDER = ["scene", "classic", "ask", "check"]
+BOOKED = PINS / "buffer.json"  # pins already handed to Buffer (written by pipeline.py record)
+
+
+def booked():
+    """{pin file: {post_id, due_at}} for every pin already scheduled or posted through Buffer."""
+    if not BOOKED.exists():
+        return {}
+    return {b["file"]: b for b in json.loads(BOOKED.read_text())}
+
+
+def pin_file(q):
+    return q["image_url"].rsplit("/", 1)[-1]
+
+
+def local_slot(due_at):
+    """Buffer's UTC due time -> 'YYYY-MM-DDTHH:MM' in the account's time zone."""
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo(cfg.get("buffer", {}).get("timezone", "America/New_York"))
+    dt = datetime.datetime.fromisoformat(due_at.replace("Z", "+00:00")).astimezone(tz)
+    return dt.strftime("%Y-%m-%dT%H:%M")
+
+
+def slots(after, today):
+    """Posting slots ('YYYY-MM-DDTHH:MM') later than `after`, from tomorrow or SCHEDULE start onwards."""
+    day = max(datetime.date.fromisoformat(SCHEDULE["start"]), today + datetime.timedelta(days=1))
+    while True:
+        for t in SCHEDULE["times"]:
+            s = f"{day.isoformat()}T{t}"
+            if s > after:
+                yield s
+        day += datetime.timedelta(days=1)
+
+
+def schedule(queue, today=None):
+    """Pins already in Buffer keep their slot. Everything else is planned in rounds after the last
+    booked pin: round 1 gives each page its first design (the photo when there is one), later rounds
+    bring the other designs, so the same page never comes back within a few days."""
+    today = today or datetime.date.today()
+    done = booked()
+    designs, posted = {}, {}
+    for q in queue:
+        if pin_file(q) in done:
+            posted[q["slug"]] = posted.get(q["slug"], 0) + 1
+        else:
+            designs.setdefault(q["slug"], set()).add(q.get("variant", "classic"))
+
+    def rnd(q):
+        """A page's Nth pin goes in round N, counting the pins of that page already in Buffer."""
+        have = [v for v in DESIGN_ORDER if v in designs[q["slug"]]]
+        return posted.get(q["slug"], 0) + have.index(q.get("variant", "classic"))
+
+    fixed, pending = [], []
+    for q in queue:
+        b = done.get(pin_file(q))
+        if b:
+            q["scheduled_at"] = local_slot(b["due_at"])
+            q["buffer_post_id"] = b["post_id"]
+            fixed.append(q)
+        else:
+            q.pop("buffer_post_id", None)
+            pending.append(q)
+    fixed.sort(key=lambda q: q["scheduled_at"])
+    pending.sort(key=lambda q: (rnd(q), priority(q)))
     cat_of = {p["slug"]: p["category"] for p in data["products"]}
-    order, last = [], None
+    order, last = [], (cat_of.get(fixed[-1]["slug"], "guide") if fixed else None)
     while pending:
         # take the highest-priority pin from the current round whose sport differs from the previous pin's
-        head = rounds.get(pending[0].get("variant", "classic"), 0)
-        pick = next((q for q in pending if rounds.get(q.get("variant", "classic"), 0) == head
-                     and cat_of.get(q["slug"], "guide") != last), pending[0])
+        head = rnd(pending[0])
+        pick = next((q for q in pending if rnd(q) == head and cat_of.get(q["slug"], "guide") != last), pending[0])
         pending.remove(pick)
         order.append(pick)
         last = cat_of.get(pick["slug"], "guide")
-    start = datetime.date.fromisoformat(SCHEDULE["start"])
-    per = SCHEDULE["per_day"]
-    for i, q in enumerate(order):
-        day = start + datetime.timedelta(days=i // per)
-        q["scheduled_at"] = f"{day.isoformat()}T{SCHEDULE['times'][i % per]}"
-    return order
+    free = slots(fixed[-1]["scheduled_at"] if fixed else "", today)
+    for q in order:
+        q["scheduled_at"] = next(free)
+    return fixed + order
 
 
 if __name__ == "__main__":
     if sys.argv[1:] == ["--thumbs"]:
         make_thumbs()
+    elif sys.argv[1:] == ["--queue"]:
+        print(f"queue has {write_queue()}")
     else:
         render(sys.argv[1:])

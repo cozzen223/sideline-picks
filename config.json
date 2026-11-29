@@ -6,5 +6,20 @@
   "contact_email": "cmcozzen@gmail.com",
   "owner_name": "The Sideline Picks team",
   "updated": "November 29, 2026",
-  "pinterest_url": "https://www.pinterest.com/SidelinePicks/"
+  "pinterest_url": "https://www.pinterest.com/SidelinePicks/",
+  "buffer": {
+    "organization_id": "6b0c8ebabfd455a7fc40a019",
+    "channel_id": "6b0c8f058541f09ecbea113f",
+    "timezone": "America/New_York",
+    "max_scheduled": 10,
+    "image_base": "https://raw.githubusercontent.com/cozzen223/sideline-picks/main/pins/",
+    "boards": {
+      "Gifts for Active People": "959055751838356093",
+      "Golf Gifts": "959055751838356090",
+      "Home Gym Ideas": "959055751838356091",
+      "New Year Fitness": "959055751838356092",
+      "Pickleball Gear & Gifts": "959055751838356089",
+      "Stocking Stuffers for Sports Lovers": "959055751838356094"
+    }
+  }
 }
