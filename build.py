@@ -133,6 +133,55 @@ footer.site .disc{margin-top:14px;color:#8d9ab0}
 .gf-actions button{font:inherit;cursor:pointer;border:0}
 .gf-note{color:#aab6c8;font-size:.82rem;margin-top:18px}
 .js .gf-nojs{display:none}
+.mylist{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.1);padding:2px 12px;border-radius:99px}
+.mylist b{background:var(--accent);color:#fff;font-size:.75rem;min-width:20px;height:20px;border-radius:99px;display:inline-flex;align-items:center;justify-content:center;padding:0 5px}
+.mylist b[hidden]{display:none}
+.heart{font:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:8px;border:0;color:var(--ink)}
+.heart[hidden]{display:none}
+.heart svg{fill:transparent;stroke:currentColor;stroke-width:2;transition:transform .2s}
+.heart[aria-pressed=true] svg{fill:#e60023;stroke:#e60023;animation:pop .3s ease}
+@keyframes pop{50%{transform:scale(1.35)}}
+.pinc-art .heart{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.95);justify-content:center;box-shadow:0 3px 10px rgba(0,0,0,.2)}
+.pinc-art .heart:hover{transform:scale(1.08)}
+.heart-lg{background:#fff;border:2px solid var(--line);border-radius:10px;padding:10px 16px;font-weight:700;margin-top:12px}
+.heart-lg:hover{border-color:#e60023}
+.heart-lg[aria-pressed=true]{border-color:#e60023;color:#b0001b;background:#fff0f2}
+.cta-row{display:flex;flex-wrap:wrap;gap:0 12px;align-items:center}
+.side .heart-lg{display:flex;width:100%;justify-content:center;margin-top:10px}
+.gf-card .row .heart-lg{margin-top:12px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,140%);background:var(--navy);color:#fff;padding:12px 16px 12px 18px;border-radius:14px;display:flex;gap:16px;align-items:center;box-shadow:0 12px 30px rgba(0,0,0,.3);z-index:50;transition:transform .3s ease;font-weight:600;font-size:.95rem;max-width:calc(100% - 32px)}
+.toast.on{transform:translate(-50%,0)}
+.toast a{color:var(--lime);text-decoration:none;white-space:nowrap}
+.toast span{white-space:nowrap}
+.gl{padding:34px 0 60px}
+.gl .wrap{max-width:860px}
+.gl-kicker{display:inline-block;background:#e60023;color:#fff;font-weight:700;font-size:.78rem;padding:4px 10px;border-radius:99px;text-transform:uppercase;letter-spacing:.06em}
+.gl-title{font-size:clamp(1.9rem,5vw,2.8rem);letter-spacing:-.03em;line-height:1.1;margin:10px 0 6px}
+.gl-sub{color:var(--muted);margin:0 0 18px;font-size:1.05rem}
+.gl-own{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:20px}
+.gl-own[hidden],.gl-empty[hidden],.gl-theirs[hidden]{display:none}
+.gl-name{display:block;font-size:.85rem;color:var(--muted);font-weight:600}
+.gl-name input{display:block;width:100%;max-width:320px;margin-top:6px;font:inherit;font-size:1rem;padding:10px 12px;border:2px solid var(--line);border-radius:10px;color:var(--ink)}
+.gl-name input:focus{outline:none;border-color:var(--accent)}
+.gl-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.gl-btns .btn{font:inherit;font-weight:700;border:0;cursor:pointer}
+.btn-ghost-dark{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}
+.btn-ghost-dark:hover{box-shadow:inset 0 0 0 2px var(--ink)}
+.gl-empty{background:var(--card);border:2px dashed var(--line);border-radius:16px;padding:22px}
+.gl-empty p{margin:0}
+.gl-items{display:grid;gap:14px}
+.gl-card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:grid;grid-template-columns:120px 1fr}
+.js .gl-card{display:grid}.gl-card[hidden]{display:none}
+.gl-art{display:block;background:var(--navy)}.gl-art img{display:block;width:100%;height:auto}.gl-art .tile{height:100%;aspect-ratio:auto}
+.gl-info{padding:14px 18px 16px}
+.gl-info .cat{font-size:.72rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:700}
+.gl-info h3{margin:2px 0 4px;font-size:1.15rem}.gl-info h3 a{text-decoration:none}
+.gl-info p{margin:0;color:var(--muted);font-size:.92rem}
+.gl-info .btn{margin-right:10px}
+.gl-info .heart-lg{padding:8px 12px;font-size:.88rem}
+.gl-theirs{margin-top:24px}
+.gl-note{color:var(--muted);font-size:.82rem;margin-top:22px}
+@media(max-width:520px){.gl-card{grid-template-columns:92px 1fr}}
 .board-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;margin-bottom:18px}
 .board-head h2{margin:0}.board-head p{margin:0;color:var(--muted);font-size:.95rem}
 .board{display:grid;gap:22px 18px;grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
@@ -192,6 +241,7 @@ def layout(title, body, prefix, description="", image="", path=""):
 <nav class="main">
 {''.join(f'<a href="{prefix}category/{c["slug"]}.html">{e(c["name"])}</a>' for c in data["categories"])}
 <a href="{prefix}about.html">About</a>
+<a class="mylist" href="{prefix}list.html"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.5 2.9 4.5 6.6 4.5c2.1 0 3.6 1.2 4.4 2.5.8-1.3 2.3-2.5 4.4-2.5 3.7 0 5.7 4 4.2 7.3C19.5 16.4 12 21 12 21z"/></svg>My list<b data-list-count hidden></b></a>
 </nav>
 </div></header>
 <main>
@@ -201,6 +251,7 @@ def layout(title, body, prefix, description="", image="", path=""):
 <div><a href="{prefix}about.html">About</a><a href="{prefix}disclosure.html">Affiliate disclosure</a><a href="{prefix}privacy.html">Privacy policy</a><a href="{prefix}contact.html">Contact</a>{f'<a href="{e(cfg["pinterest_url"])}" target="_blank" rel="noopener">Pinterest</a>' if cfg.get("pinterest_url") else ''}</div>
 <div class="disc">&copy; {year} {e(cfg['site_name'])}. {DISCLOSURE} Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.</div>
 </div></footer>
+<script src="{prefix}site.js" defer></script>
 </body>
 </html>
 """
@@ -241,7 +292,7 @@ def board_card(p, prefix):
     page = f"picks/{p['slug']}.html"
     save = (f'<a class="save" href="{e(save_url(page, p["slug"], p["headline"]))}" target="_blank" rel="noopener" '
             f'aria-label="Save {e(p["name"])} to Pinterest">{SAVE_ICON}Save</a>') if pin_image_url(p["slug"]) else ""
-    return (f'<div class="pinc"><div class="pinc-art"><a href="{prefix}{page}" tabindex="-1" aria-hidden="true">{art(p["slug"], c, prefix)}</a>'
+    return (f'<div class="pinc"><div class="pinc-art"><a href="{prefix}{page}" tabindex="-1" aria-hidden="true">{art(p["slug"], c, prefix)}</a>{heart(p, label=False)}'
             f'<div class="pinc-over">{save}'
             f'<a class="shop" href="{e(amazon_url(p))}" target="_blank" rel="sponsored nofollow noopener">Amazon &rarr;</a></div></div>'
             f'<a class="pinc-body" href="{prefix}{page}"><span class="cat">{c["icon"]} {e(c["name"])}</span>'
@@ -368,7 +419,7 @@ def finder_page():
                   f'<a class="gf-art" href="picks/{p["slug"]}.html" tabindex="-1" aria-hidden="true">{art(p["slug"], c, "")}</a>'
                   f'<div class="info"><span class="why">{e(SIZE_LABEL[t["size"]])}</span>'
                   f'<h3>{e(p["name"])}</h3><p>{e(p["who"][0])}. {e(p["season"])}.</p>'
-                  f'<div class="row">{cta(p, "See it on Amazon")}</div>'
+                  f'<div class="row">{cta(p, "See it on Amazon")}{heart(p, off="Add to list", on="On your list")}</div>'
                   f'<div class="more"><a href="picks/{p["slug"]}.html">What to look for before you buy</a></div></div></div>')
     return f"""
 <div class="gf" id="gf"><div class="wrap">
@@ -388,11 +439,113 @@ def finder_page():
 """
 
 
+SITE_JS = r"""
+(function(){
+var KEY='sp-list',MAX=30;
+function load(){try{var v=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(v)?v.filter(function(s){return typeof s==='string';}):[];}catch(e){return [];}}
+function store(l){try{localStorage.setItem(KEY,JSON.stringify(l.slice(0,MAX)));}catch(e){}}
+var list=load(),base=(document.querySelector('a.mylist')||{}).getAttribute?document.querySelector('a.mylist').getAttribute('href'):'list.html';
+function paint(){
+ [].forEach.call(document.querySelectorAll('[data-list-count]'),function(b){b.textContent=list.length||'';b.hidden=!list.length;});
+ [].forEach.call(document.querySelectorAll('.heart'),function(h){var on=list.indexOf(h.dataset.slug)>-1;h.setAttribute('aria-pressed',on);
+  var t=h.querySelector('.ht');if(t)t.textContent=on?(h.dataset.on||'On your list'):(h.dataset.off||'Add to gift list');});
+}
+var toast;function say(msg){if(!toast){toast=document.createElement('div');toast.className='toast';toast.setAttribute('role','status');document.body.appendChild(toast);}
+ toast.innerHTML='';var s=document.createElement('span');s.textContent=msg;toast.appendChild(s);
+ var a=document.createElement('a');a.href=base;a.textContent='View list →';toast.appendChild(a);
+ toast.classList.add('on');clearTimeout(toast._t);toast._t=setTimeout(function(){toast.classList.remove('on');},3200);}
+document.addEventListener('click',function(ev){var h=ev.target.closest('.heart');if(!h)return;ev.preventDefault();
+ var i=list.indexOf(h.dataset.slug);if(i>-1){list.splice(i,1);}else{list.unshift(h.dataset.slug);say('Added to your gift list');}
+ store(list);paint();document.dispatchEvent(new CustomEvent('sp-list'));});
+window.addEventListener('storage',function(e){if(e.key===KEY){list=load();paint();document.dispatchEvent(new CustomEvent('sp-list'));}});
+window.spList={get:function(){return list.slice();},set:function(l){list=l.slice(0,MAX);store(list);paint();}};
+if(!document.querySelector('.is-shared'))[].forEach.call(document.querySelectorAll('.heart'),function(h){h.hidden=false;});
+paint();
+})();
+"""
+
+LIST_JS = r"""
+document.addEventListener('DOMContentLoaded',function(){
+var root=document.getElementById('gl');if(!root)return;
+document.documentElement.classList.add('js');
+var q=new URLSearchParams(location.search),shared=q.has('p');
+var cards={};[].forEach.call(root.querySelectorAll('.gl-card'),function(c){cards[c.dataset.slug]=c;});
+var wrap=root.querySelector('.gl-items'),title=root.querySelector('.gl-title'),sub=root.querySelector('.gl-sub');
+var nameIn=root.querySelector('#gl-name'),own=root.querySelector('.gl-own'),theirs=root.querySelector('.gl-theirs'),empty=root.querySelector('.gl-empty');
+function clean(s){return (s||'').replace(/[\u0000-\u001f<>]/g,'').trim().slice(0,30);}
+function show(slugs){var n=0;Object.keys(cards).forEach(function(k){cards[k].hidden=true;});
+ slugs.forEach(function(s){if(cards[s]){cards[s].hidden=false;wrap.appendChild(cards[s]);n++;}});return n;}
+function link(){var nm=clean(nameIn.value);var u=new URL(location.pathname,location.origin);
+ u.searchParams.set('p',spList.get().join(','));if(nm)u.searchParams.set('n',nm);return u.toString();}
+function msg(){var nm=clean(nameIn.value);return (nm?nm+"'s":'My')+' gift list (sports gear I\'d actually use): ';}
+function mine(){var n=show(spList.get());empty.hidden=n>0;own.hidden=n===0;
+ title.textContent='Your gift list';sub.textContent=n?n+(n===1?' pick':' picks')+' saved. Send it to whoever is shopping for you.':'';
+ var u=link(),t=msg();root.querySelector('.gl-sms').href='sms:?&body='+encodeURIComponent(t+u);
+ root.querySelector('.gl-mail').href='mailto:?subject='+encodeURIComponent(t.replace(/: $/,''))+'&body='+encodeURIComponent(t+'\n\n'+u);}
+if(shared){
+ var nm=clean(q.get('n')),slugs=(q.get('p')||'').split(',').map(function(s){return s.trim();}).filter(Boolean);
+ var n=show(slugs);theirs.hidden=false;root.classList.add('is-shared');
+ title.textContent=nm?nm+"'s gift list":'A gift list for you';
+ sub.textContent=n?(nm||'They')+' picked '+(n===1?'this':'these')+' out. Tap any gift to see it on Amazon.':'This list is empty.';
+ [].forEach.call(root.querySelectorAll('.heart'),function(h){h.hidden=true;});
+}else{
+ try{nameIn.value=localStorage.getItem('sp-name')||'';}catch(e){}
+ nameIn.addEventListener('input',function(){try{localStorage.setItem('sp-name',clean(nameIn.value));}catch(e){}mine();});
+ document.addEventListener('sp-list',mine);
+ root.addEventListener('click',function(ev){var b=ev.target.closest('.gl-share');if(!b)return;var u=link();
+  if(navigator.share){navigator.share({title:document.title,text:msg(),url:u}).catch(function(){});}
+  else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){b.textContent='Link copied ✓';});}});
+ root.querySelector('.gl-copy').addEventListener('click',function(){var b=this;
+  if(navigator.clipboard)navigator.clipboard.writeText(link()).then(function(){b.textContent='Copied ✓';setTimeout(function(){b.textContent='Copy link';},2000);});});
+ mine();
+}
+});
+"""
+
+HEART_SVG = ('<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.5 2.9 4.5 6.6 4.5c2.1 0 3.6 1.2 4.4 2.5.8-1.3 2.3-2.5 4.4-2.5 3.7 0 5.7 4 4.2 7.3C19.5 16.4 12 21 12 21z"/></svg>')
+
+
+def heart(p, label=True, off="Add to gift list", on="On your list"):
+    text = f'<span class="ht">{e(off)}</span>' if label else ""
+    return (f'<button type="button" class="heart{" heart-lg" if label else ""}" data-slug="{p["slug"]}" data-off="{e(off)}" data-on="{e(on)}" '
+            f'aria-pressed="false" aria-label="Save {e(p["name"])} to your gift list" hidden>{HEART_SVG}{text}</button>')
+
+
+def list_page():
+    cards = ""
+    for p in products:
+        c = cats[p["category"]]
+        cards += (f'<div class="gl-card" data-slug="{p["slug"]}"><a class="gl-art" href="picks/{p["slug"]}.html" tabindex="-1" aria-hidden="true">{art(p["slug"], c, "")}</a>'
+                  f'<div class="gl-info"><span class="cat">{c["icon"]} {e(c["name"])}</span><h3><a href="picks/{p["slug"]}.html">{e(p["name"])}</a></h3>'
+                  f'<p>{e(p["who"][0])}.</p>{cta(p, "See it on Amazon")}'
+                  f'{heart(p, off="Remove", on="Remove")}</div></div>')
+    return f"""
+<div class="gl" id="gl"><div class="wrap">
+<div class="gl-head"><span class="kicker gl-kicker">Drop a hint</span>
+<h1 class="gl-title">Gift lists</h1><p class="gl-sub">Tap the heart on any pick to build a list, then text it to whoever is shopping for you.</p></div>
+<div class="gl-own" hidden>
+<label class="gl-name"><span>Your name, shown on the shared list</span><input id="gl-name" type="text" maxlength="30" placeholder="e.g. Sam" autocomplete="given-name"></label>
+<div class="gl-btns"><a class="btn btn-lime gl-sms" href="#">Text my list</a><a class="btn btn-ghost-dark gl-mail" href="#">Email it</a>
+<button type="button" class="btn btn-ghost-dark gl-copy">Copy link</button><button type="button" class="btn btn-ghost-dark gl-share">Share&hellip;</button></div>
+</div>
+<div class="gl-empty" hidden><p><strong>Your list is empty.</strong> Tap the &#9825; on any pick to add it here, or let the Gift Finder pick for you.</p>
+<div class="gl-btns"><a class="btn" href="gift-finder.html">Take the 3-tap Gift Finder &rarr;</a><a class="btn btn-ghost-dark" href="index.html#latest">Browse the board</a></div></div>
+<div class="gl-items">{cards}</div>
+<div class="gl-theirs" hidden><div class="finder-band"><div><strong>Want your own list?</strong><span>Tap the heart on anything you'd love, then send it to family.</span></div>
+<a class="btn btn-lime" href="index.html#latest">Start my list &rarr;</a></div></div>
+<p class="gl-note">{DISCLOSURE} Paid links. Prices and availability are shown on Amazon and may change. Your list is kept in this browser only, and the link you send holds the picks.</p>
+<noscript><p><strong>Turn on JavaScript to build and share a list.</strong> Every pick is shown below.</p><style>.gl-card{{display:grid !important}}</style></noscript>
+</div></div>
+<script>{LIST_JS}</script>
+"""
+
+
 def build():
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir()
     (OUT / "style.css").write_text(CSS.strip() + "\n")
+    (OUT / "site.js").write_text(SITE_JS.strip() + "\n")
     shutil.copytree(ROOT / "brand" / "out", OUT / "assets")
     if (ROOT / "pins").exists():
         shutil.copytree(ROOT / "pins", OUT / "pins")
@@ -444,7 +597,7 @@ def build():
 <div class="meta">{e(c['name'])} &middot; Updated {e(cfg['updated'])} &middot; By {e(cfg['owner_name'])}</div>
 <div class="callout">{DISCLOSURE} If you buy through the links on this page, we may earn a small commission at no extra cost to you.</div>
 <p class="lead">{e(p['summary'])}</p>
-{cta(p)}
+<div class="cta-row">{cta(p)}{heart(p, off="Add to my gift list", on="On your gift list")}</div>
 <h2>Who it's for</h2>
 <ul>{''.join(f'<li>{e(x)}</li>' for x in p['who'])}</ul>
 <h2>What to look for before you buy</h2>
@@ -457,7 +610,7 @@ def build():
 <div class="side-art">{art(p['slug'], c, '../', eager=True)}{side_save}</div>
 <div class="inner"><h3>{e(p['name'])}</h3>
 <div class="meta" style="margin:0">{e(p['season'])}</div>
-{cta(p)}
+{cta(p)}{heart(p, off="Add to my gift list", on="On your gift list")}
 <div class="note">Paid link. Price and availability are shown on Amazon and may change.</div></div>
 </aside>
 </div>
@@ -468,6 +621,8 @@ def build():
         write(f"picks/{p['slug']}.html", layout(f"{p['headline']} – {cfg['site_name']}", body, "../", p["summary"][:155],
                                                  pin_image_url(p["slug"]), f"picks/{p['slug']}.html"))
 
+    write("list.html", layout(f"My gift list – {cfg['site_name']}", list_page(), "",
+                              "Save the sports gifts you'd love and text the list to family."))
     write("gift-finder.html", layout(f"Gift Finder: the right sports gift in 3 taps – {cfg['site_name']}",
                                      finder_page(), "", "Answer 3 quick questions and get matched with sports gifts they'll actually use.",
                                      pin_image_url("gift-finder"), "gift-finder.html"))
