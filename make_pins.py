@@ -57,6 +57,23 @@ ICONS = {
 }
 
 
+def photo_url(slug):
+    """file:// URL of the product's AI lifestyle photo, or None."""
+    f = scene_file({"slug": slug})
+    return f"file://{f.resolve()}" if f else None
+
+
+def art_disc(p):
+    """Inside of a round disc: the lifestyle photo when there is one, else the illustration."""
+    u = photo_url(p["slug"])
+    if u:
+        return f'<div class="photo" style="background-image:url(\'{u}\')"></div>'
+    return f'<svg viewBox="0 0 400 400" aria-hidden="true">{art_svg(p)}</svg>'
+
+
+PHOTO_CSS = ".photo{width:100%;height:100%;border-radius:50%;background:center/cover no-repeat}"
+
+
 def hook(p):
     return p.get("hook") or p["headline"].split(":")[0]
 
@@ -76,6 +93,8 @@ h1{{font-family:Anton;font-weight:400;font-size:104px;line-height:1.0;margin:48p
 .art{{flex:1;display:flex;align-items:center;justify-content:center;margin:20px 0}}
 .disc{{width:540px;height:540px;border-radius:50%;background:#1f3a63;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 18px rgba(201,242,92,.08)}}
 .disc svg{{width:430px;height:430px;fill:#c9f25c}}
+.disc:has(.photo){{border:14px solid #c9f25c;box-shadow:0 0 0 18px rgba(201,242,92,.12),24px 24px 0 18px #ff6a2b}}
+{PHOTO_CSS}
 ul{{list-style:none;padding:0;margin:0 0 34px;font-size:36px;line-height:1.35}}
 li{{padding-left:44px;position:relative;margin:8px 0}}
 li:before{{content:"";position:absolute;left:0;top:17px;width:24px;height:10px;background:#ff6a2b}}
@@ -84,7 +103,7 @@ li:before{{content:"";position:absolute;left:0;top:17px;width:24px;height:10px;b
 </style></head><body><div class="pin">
 <div class="top">{HEADER_SVG}<div class="tag">{e(c['name'].upper())}</div></div>
 <h1 style="font-size:{104 if len(hook(p)) <= 34 else 84}px">{e(hook(p))}</h1>
-<div class="art"><div class="disc"><svg viewBox="0 0 400 400" aria-hidden="true">{art_svg(p)}</svg></div></div>
+<div class="art"><div class="disc">{art_disc(p)}</div></div>
 <ul>{bullets}</ul>
 <div class="foot"><div>Who it's for &amp; what to look for</div><span>Tap to see &rarr;</span></div>
 </div></body></html>"""
@@ -103,7 +122,11 @@ FINDER_PIN = {
 
 def finder_page():
     """Pin for the 3-tap Gift Finder (gift-finder.html), same look as the product pins."""
-    chips = "".join(f'<div class="chip"><svg viewBox="0 0 400 400">{ICONS[k]}</svg></div>' for k in ICONS)
+    def chip(k):
+        u = next((photo_url(p["slug"]) for p in data["products"] if p["category"] == k and photo_url(p["slug"])), None)
+        inner = f'<div class="photo" style="background-image:url(\'{u}\')"></div>' if u else f'<svg viewBox="0 0 400 400">{ICONS[k]}</svg>'
+        return f'<div class="chip">{inner}</div>'
+    chips = "".join(chip(k) for k in ICONS)
     taps = "".join(f"<li><b>{n}</b>{e(t)}</li>" for n, t in
                    [("1", "Who are you shopping for?"), ("2", "Stocking stuffer or big wow?"), ("3", "How into it are they?")])
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
@@ -119,6 +142,8 @@ h1 span{{color:#c9f25c}}
 .chips{{display:flex;justify-content:space-between;margin:90px 0 90px}}
 .chip{{width:150px;height:150px;border-radius:50%;background:#1f3a63;display:flex;align-items:center;justify-content:center}}
 .chip svg{{width:104px;height:104px;fill:#c9f25c}}
+.chip:has(.photo){{border:6px solid #c9f25c}}
+{PHOTO_CSS}
 ol{{list-style:none;padding:0;margin:0;flex:1;font-size:52px;font-weight:700;display:flex;flex-direction:column;justify-content:center}}
 li{{display:flex;align-items:center;gap:30px;margin:0 0 40px}}
 li b{{font-family:Anton;font-weight:400;background:#ff6a2b;width:92px;height:92px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:52px;flex:none}}
@@ -142,6 +167,9 @@ def guide_page(g):
     if len(items) > len(shown):
         rows += f'<li class="more"><b>+{len(items) - len(shown)}</b><span>more in the guide</span></li>'
     words = guide_title(g).split(" ", 1)
+    photos = [u for u in (photo_url(p["slug"]) for p in items) if u][:4]
+    strip = ('<div class="strip">' + "".join(f'<div class="ph" style="background-image:url(\'{u}\')"></div>' for u in photos)
+             + "</div>") if len(photos) >= 3 else ""
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{{font-family:Anton;src:url(file://{FONT_DIR}/anton/Anton-Regular.ttf)}}
 @font-face{{font-family:DMSans;src:url("file://{FONT_DIR}/dmsans/DMSans[opsz,wght].ttf");font-weight:100 1000}}
@@ -158,11 +186,16 @@ li{{display:flex;align-items:center;gap:26px;font-size:46px;font-weight:700;line
 li b{{font-family:Anton;font-weight:400;background:#c9f25c;color:#13233d;width:78px;height:78px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:42px;flex:none}}
 li.more b{{background:#ff6a2b;color:#fff;font-size:34px}}
 li.more span{{color:#c9f25c}}
+.strip{{display:flex;gap:18px;margin-top:44px}}
+.ph{{flex:1;height:230px;border-radius:22px;background:center/cover no-repeat;border:5px solid #c9f25c}}
+.strip+ol{{margin-top:30px}}
+.strip+ol li{{font-size:40px}}
 .foot{{border-top:8px dashed #ff6a2b;padding-top:30px;margin-top:30px;display:flex;justify-content:space-between;align-items:center;font-size:34px;font-weight:700}}
 .foot span{{color:#c9f25c}}
 </style></head><body><div class="pin">
 <div class="top">{HEADER_SVG}<div class="tag">GIFT GUIDE</div></div>
 <div class="big"><div class="num">{e(words[0])}</div><h1>{e(words[1])}</h1></div>
+{strip}
 <ol>{rows}</ol>
 <div class="foot"><div>Save this list for later</div><span>Tap for the guide &rarr;</span></div>
 </div></body></html>"""
@@ -205,6 +238,8 @@ h1{{font-size:150px;line-height:.95;margin:0}}
 .art{{flex:1;display:flex;align-items:center;justify-content:center;gap:40px}}
 .disc{{width:470px;height:470px;border-radius:50%;background:{PATTERN.get(c['slug'], 'none')},#13233d;display:flex;align-items:center;justify-content:center;box-shadow:24px 24px 0 #c9f25c}}
 .disc svg{{width:380px;height:380px;fill:#c9f25c}}
+.disc:has(.photo){{width:560px;height:560px;border:12px solid #13233d}}
+{PHOTO_CSS}
 .pick{{background:#13233d;color:#fff;border-radius:28px;padding:30px 36px;display:flex;justify-content:space-between;align-items:center;gap:20px}}
 .pick small{{display:block;font-size:26px;color:#c9f25c;font-weight:700;letter-spacing:.08em;text-transform:uppercase}}
 .pick b{{font-size:50px;line-height:1.1}}
@@ -214,7 +249,7 @@ h1{{font-size:150px;line-height:.95;margin:0}}
 <div class="body">
 <div class="q">Shopping for {article}</div>
 <h1 class="anton">{e(who)}?</h1>
-<div class="art"><div class="disc"><svg viewBox="0 0 400 400" aria-hidden="true">{art_svg(p)}</svg></div></div>
+<div class="art"><div class="disc">{art_disc(p)}</div></div>
 <div class="pick"><div><small>They'll actually use this</small><b>{e(p['name'])}</b></div><span>SEE WHY &rarr;</span></div>
 </div></div></body></html>"""
 
@@ -328,12 +363,17 @@ def make_thumbs():
     out = PINS / "thumbs"
     out.mkdir(exist_ok=True)
     for png in PINS.glob("*.png"):
-        if "--" in png.stem:  # extra designs are Pinterest-only
+        if "--" in png.stem and not png.stem.endswith("--scene"):  # ask/check designs are Pinterest-only
             continue
         dst = out / f"{png.stem}.webp"
         if dst.exists() and dst.stat().st_mtime >= png.stat().st_mtime:
             continue
         Image.open(png).convert("RGB").resize((500, 750), Image.LANCZOS).save(dst, "WEBP", quality=82, method=6)
+    for jpg in (PINS / "scenes").glob("*.jpg"):  # the bare photos, for the site's category cards
+        dst = out / f"photo-{jpg.stem}.webp"
+        if dst.exists() and dst.stat().st_mtime >= jpg.stat().st_mtime:
+            continue
+        Image.open(jpg).convert("RGB").resize((600, 900), Image.LANCZOS).save(dst, "WEBP", quality=80, method=6)
 
 
 def write_queue():

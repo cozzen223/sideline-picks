@@ -57,6 +57,7 @@ h2{font-size:1.6rem;letter-spacing:-.02em;margin:0 0 20px}
 .card h3{font-size:1.05rem;margin:4px 0 6px;line-height:1.3}
 .card p{margin:0;color:var(--muted);font-size:.9rem}
 .catcard .tile{aspect-ratio:auto;padding:26px 0;font-size:2.6rem}
+.catcard .cat-photo{padding:0;height:150px;overflow:hidden;background:var(--navy)}.cat-photo img{display:block;width:100%;height:100%;object-fit:cover}
 .t-home-fitness{background:linear-gradient(135deg,#ffe3d4,#ffc7a8)}
 .t-pickleball{background:linear-gradient(135deg,#e6f9c4,#c9f25c)}
 .t-golf{background:linear-gradient(135deg,#d6f2e3,#9fdcbc)}
@@ -110,6 +111,7 @@ footer.site .disc{margin-top:14px;color:#8d9ab0}
 .gf-opt:hover,.gf-opt:focus-visible{border-color:var(--lime);background:rgba(201,242,92,.1);transform:translateY(-2px);outline:none}
 .gf-opt.picked{border-color:var(--lime);background:var(--lime);color:var(--navy)}
 .gf-opt .em{font-size:1.9rem;line-height:1}
+.gf-opt .em-photo{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:none;border:2px solid var(--lime)}
 .gf-opt small{display:block;font-weight:500;font-size:.85rem;opacity:.75}
 .gf-results h1{font-size:clamp(1.7rem,4.4vw,2.5rem);letter-spacing:-.03em;line-height:1.1;margin:0 0 6px}
 .gf-match{display:grid;gap:14px;margin-top:22px}
@@ -323,14 +325,30 @@ def layout(title, body, prefix, description="", image="", path=""):
 """
 
 
+def pin_name(slug):
+    """The pin design the site shows for this slug: the lifestyle-photo pin when there is one."""
+    return f"{slug}--scene" if (ROOT / "pins" / f"{slug}--scene.png").exists() else slug
+
+
 def thumb(slug):
     """Relative path to the pin's small WebP copy, or '' when the pin hasn't been rendered yet."""
-    return f"pins/thumbs/{slug}.webp" if (ROOT / "pins" / "thumbs" / f"{slug}.webp").exists() else ""
+    name = pin_name(slug)
+    return f"pins/thumbs/{name}.webp" if (ROOT / "pins" / "thumbs" / f"{name}.webp").exists() else ""
+
+
+def photo(slug):
+    """Relative path to the bare lifestyle photo (no headline), or ''."""
+    return f"pins/thumbs/photo-{slug}.webp" if (ROOT / "pins" / "thumbs" / f"photo-{slug}.webp").exists() else ""
+
+
+def cat_photo(c):
+    return next((photo(p["slug"]) for p in data["products"] if p["category"] == c["slug"] and photo(p["slug"])), "")
 
 
 def pin_image_url(slug):
     base = cfg.get("site_url", "").rstrip("/")
-    return f"{base}/pins/{slug}.png" if base and (ROOT / "pins" / f"{slug}.png").exists() else ""
+    name = pin_name(slug)
+    return f"{base}/pins/{name}.png" if base and (ROOT / "pins" / f"{name}.png").exists() else ""
 
 
 def save_url(path, slug, text):
@@ -468,12 +486,23 @@ first===-1?results():show(first);
 """
 
 
+def finder_icon(key, v, em):
+    """Round lifestyle photo for the "who" answers when a matching product has one, else the emoji."""
+    if key == "for":
+        fors = [((p.get("finder") or {}).get("for") or [], p) for p in data["products"] if photo(p["slug"])]
+        ranked = sorted(((f.index(v), i) for i, (f, p) in enumerate(fors) if v in f))
+        ph = photo(fors[ranked[0][1]][1]["slug"]) if ranked else ""
+        if ph:
+            return f'<img class="em-photo" src="{ph}" alt="" width="52" height="52" loading="lazy" decoding="async">'
+    return f'<span class="em" aria-hidden="true">{em}</span>'
+
+
 def finder_page():
     steps = ""
     for i, (key, q, sub, opts) in enumerate(FINDER_QS):
         btns = "".join(
             f'<button type="button" class="gf-opt" data-k="{key}" data-v="{v}" data-label="{e(label)}">'
-            f'<span class="em" aria-hidden="true">{em}</span><span>{e(label)}<small>{e(hint)}</small></span></button>'
+            f'{finder_icon(key, v, em)}<span>{e(label)}<small>{e(hint)}</small></span></button>'
             for v, em, label, hint in opts)
         steps += (f'<div class="gf-step{" on" if i == 0 else ""}"><div class="kicker" style="display:inline-block;background:var(--lime);color:var(--navy);font-weight:700;font-size:.78rem;padding:4px 10px;border-radius:99px;text-transform:uppercase;letter-spacing:.06em">Question {i + 1} of 3</div>'
                   f'<h1 class="gf-q">{e(q)}</h1><p class="gf-sub">{e(sub)}</p><div class="gf-opts">{btns}</div></div>')
@@ -756,8 +785,10 @@ def build():
 
     # Home
     catcards = "".join(
-        f'<a class="card catcard" href="category/{c["slug"]}.html"><div class="tile t-{c["slug"]}" aria-hidden="true">{c["icon"]}</div>'
-        f'<div class="body"><h3>{e(c["name"])}</h3><p>{e(c["blurb"])}</p></div></a>' for c in data["categories"])
+        f'<a class="card catcard" href="category/{c["slug"]}.html">'
+        + (f'<div class="tile cat-photo" aria-hidden="true"><img src="{cat_photo(c)}" alt="" loading="lazy" decoding="async"></div>'
+           if cat_photo(c) else f'<div class="tile t-{c["slug"]}" aria-hidden="true">{c["icon"]}</div>')
+        + f'<div class="body"><h3>{e(c["name"])}</h3><p>{e(c["blurb"])}</p></div></a>' for c in data["categories"])
     home = f"""
 {season_heroes()}
 <section><div class="wrap"><div class="board-head"><h2>Gift guides</h2><p>Quick lists for the person you're shopping for.</p></div>{guides_row('')}</div></section>
