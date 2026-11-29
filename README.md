@@ -1,34 +1,41 @@
 # Sideline Picks: setup guide
 
-This folder holds a complete static website: a home page, 5 category pages, 17 product pages, and the About, Affiliate disclosure, Privacy and Contact pages. No coding or hosting account is needed to put it online.
+This repo holds a complete static website: a home page, 5 category pages, 17 product pages, and the About, Affiliate disclosure, Privacy and Contact pages. `build.py` generates the site into `dist/` from `config.json` and `products.json`. `dist/` is not committed; Netlify builds it.
 
-## 1. Put the site online (about 5 minutes, free)
+## 1. How the site deploys
 
-1. Unzip `sideline-picks-site.zip`. You'll get a folder called `dist`.
-2. Go to **https://app.netlify.com/drop** and create a free account.
-3. Drag the `dist` folder onto the page. Netlify gives you a live address like `random-name-123.netlify.app`.
-4. In Netlify, go to **Site configuration → Change site name** and rename it, for example `sidelinepicks.netlify.app`.
-5. Optional but recommended: buy a domain (about $10–15 a year) and connect it under **Domain management**. A custom domain looks more established to Amazon's reviewers. **Don't put "amazon" in the domain name**, because Amazon's rules prohibit it.
+Netlify builds the site straight from this GitHub repo. `netlify.toml` tells it to run `python3 build.py` and publish the `dist` folder, so every push to the main branch triggers a fresh build and deploy. There is nothing to zip or drag.
+
+If the repo isn't connected to Netlify yet (one-time setup):
+
+1. In Netlify, choose **Add new site → Import an existing project → GitHub** and pick `sideline-picks`.
+2. Leave the build settings as they are. Netlify reads them from `netlify.toml`.
+3. Under **Site configuration → Change site name**, set the name to `sidelinepicks` so it matches `site_url` in `config.json`.
+4. Optional but recommended: buy a domain (about $10–15 a year) and connect it under **Domain management**, then update `site_url`. A custom domain looks more established to Amazon's reviewers. **Don't put "amazon" in the domain name**, because Amazon's rules prohibit it.
+
+Pull requests and branches get their own Deploy Preview, so you can check a change before it goes live.
 
 ## 2. Apply to Amazon Associates
 
 1. Sign up at https://affiliate-program.amazon.com.
-2. When it asks for your website, enter your Netlify (or custom-domain) address. Also add your Pinterest profile URL.
+2. When it asks for your website, enter the site address (or your custom domain). Also add your Pinterest profile URL.
 3. You get your tracking ID (it looks like `yourname-20`) right away. Amazon reviews your application after you make **3 qualifying sales within 180 days**. Your own purchases don't count.
 
-## 3. Add your tracking ID to every link
+## 3. Site settings in `config.json`
 
-1. Open `config.json` and fill in:
-   - `amazon_tag`: your tracking ID, e.g. `"sidelinepicks-20"`
-   - `contact_email`: a real email address (this currently shows `hello@example.com`)
-   - `site_url`: your live address, e.g. `"https://sidelinepicks.netlify.app"` (this creates a sitemap for Google)
-   - `pinterest_url`: your Pinterest profile, so the site links back to it
-2. Rebuild by running `python3 build.py` in this folder, or just ask Claude to do it.
-3. Drag the new `dist` folder onto your site in Netlify (**Deploys → drag and drop**).
+These fields feed every page:
+
+- `amazon_tag`: your Amazon tracking ID, added to every product link (set to `sidelinepicks-20`)
+- `contact_email`: the address shown on the Contact and Privacy pages (already set to a real address)
+- `site_url`: the live address, used to build `sitemap.xml` for Google (set to `https://sidelinepicks.netlify.app`)
+- `pinterest_url`: your Pinterest profile, so the site links back to it (still empty; fill it in once the profile exists)
+- `updated`: the "Last updated" date on the Privacy page
+
+To change a setting, edit `config.json` and push. Netlify rebuilds the site automatically. To preview locally first, run `python3 build.py` and open `dist/index.html`.
 
 ## Adding a new post
 
-Each pin gets a page. Add an entry to `products.json` with the same fields as the existing ones, then rebuild and re-upload. Claude can do this part for you as each batch of pins is approved.
+Each pin gets a page. Add an entry to `products.json` with the same fields as the existing ones and push. Netlify rebuilds and publishes the new page. Pin images are made separately with `python3 make_pins.py`, which needs Playwright and Chrome and is not run on Netlify. Claude can do this part for you as each batch of pins is approved.
 
 ## Notes on Amazon's rules
 
