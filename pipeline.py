@@ -153,26 +153,31 @@ def live_urls():
     return urls
 
 
-def fetch_ok(url):
-    req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "sideline-picks-live-check"})
+def fetch(url):
+    """'ok', or why the URL didn't answer (HTTP status or network error)."""
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; sideline-picks-live-check)",
+                                               "Range": "bytes=0-0"})
     try:
         with urllib.request.urlopen(req, timeout=20) as r:
-            return r.status == 200
-    except (urllib.error.URLError, TimeoutError):
-        return False
+            return "ok" if r.status in (200, 206) else f"HTTP {r.status}"
+    except urllib.error.HTTPError as err:
+        return f"HTTP {err.code}"
+    except (urllib.error.URLError, TimeoutError, OSError) as err:
+        return f"{type(err).__name__}: {getattr(err, 'reason', err)}"
 
 
 def live(args):
     wait = int(args[args.index("--wait") + 1]) if "--wait" in args else 0
     todo, deadline = live_urls(), time.time() + wait
     while True:
-        todo = [u for u in todo if not fetch_ok(u)]
+        why = {u: fetch(u) for u in todo}
+        todo = [u for u, r in why.items() if r != "ok"]
         if not todo or time.time() >= deadline:
             break
-        print(f"{len(todo)} not live yet, retrying", flush=True)
+        print(f"{len(todo)} not live yet (first: {todo[0]} -> {why[todo[0]]}), retrying", flush=True)
         time.sleep(30)
     if todo:
-        sys.exit("not live:\n  " + "\n  ".join(todo))
+        sys.exit("not live:\n  " + "\n  ".join(f"{u} -> {why[u]}" for u in todo))
     print("every page and pin image is live")
 
 
