@@ -44,6 +44,12 @@ then merge it to main.
 7. Commit `pins/buffer.json` and `pins/queue.json` to main through a PR, so the next run knows what's booked.
 8. Report: what was added, what was scheduled (times in Eastern), and anything skipped.
 
+## When pin artwork changes
+
+If pins already in Buffer are re-rendered, merge first, then for each still-scheduled post in
+`pins/buffer.json` call Buffer `edit_post` with only `assets` set to the same image URL plus
+`?v=<main's short commit>`, so Buffer fetches the new artwork. Times, text and boards stay as they are.
+
 ## Files
 
 - `pipeline.py`: the steps above (`new`, `plan`, `record`, `live`, `status`).
