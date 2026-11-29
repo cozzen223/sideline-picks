@@ -28,7 +28,7 @@ This folder holds a complete static website: a home page, 5 category pages, 17 p
 
 ## Adding a new post
 
-Each pin gets a page. Add an entry to `products.json` with the same fields as the existing ones, then rebuild and re-upload. Claude can do this part for you as each batch of pins is approved.
+Each pin gets a page. Add an entry to `products.json`, then `python3 pipeline.py new` makes the AI photo, the pins and the posting calendar. Once it's merged to main and live, the pins go into Buffer. See [PIPELINE.md](PIPELINE.md) for the full runbook; Claude can run all of it for you.
 
 ## Notes on Amazon's rules
 

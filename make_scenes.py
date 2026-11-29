@@ -18,7 +18,7 @@ ROOT = Path(__file__).parent
 OUT = ROOT / "pins" / "scenes"
 data = json.loads((ROOT / "products.json").read_text())
 
-MODEL = "gpt-image-1"
+MODEL = "gpt-image-1.5"
 SIZE = "1024x1536"  # 2:3, Pinterest's pin shape
 QUALITY = "medium"
 
