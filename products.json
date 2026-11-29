@@ -1,0 +1,416 @@
+{
+  "categories": [
+    {
+      "slug": "home-fitness",
+      "name": "Home Fitness",
+      "icon": "🏋️",
+      "blurb": "Compact, practical gear for working out at home – especially when New Year goals kick in."
+    },
+    {
+      "slug": "pickleball",
+      "name": "Pickleball",
+      "icon": "🏓",
+      "blurb": "Gear and gifts for the fastest-growing sport in the US, from first paddles to court-day essentials."
+    },
+    {
+      "slug": "golf",
+      "name": "Golf",
+      "icon": "⛳",
+      "blurb": "Gifts golfers actually use, plus ways to keep practicing through the off-season."
+    },
+    {
+      "slug": "gear-and-gifts",
+      "name": "Gear & Gifts",
+      "icon": "🎁",
+      "blurb": "Crowd-pleasing picks for athletes, gym-goers and anyone with an active lifestyle."
+    },
+    {
+      "slug": "winter-sports",
+      "name": "Winter Sports",
+      "icon": "❄️",
+      "blurb": "Cold-weather comfort for game days, ski trips and sideline parents."
+    }
+  ],
+  "products": [
+    {
+      "slug": "adjustable-weighted-vest",
+      "name": "Adjustable Weighted Vest",
+      "category": "home-fitness",
+      "keyword": "weighted vest for walking",
+      "search": "adjustable weighted vest for walking",
+      "headline": "Weighted Vest for Walking: The Easiest Way to Level Up Your Daily Steps",
+      "summary": "Weighted vests went from military training to one of the most-searched fitness items of the year, and walking with one is the reason. Adding a little load to a walk you already take makes it harder work without changing your routine. An adjustable vest is the smart choice for beginners because you can start light and add weight as you get stronger.",
+      "who": [
+        "Walkers who want more from their daily steps",
+        "Anyone starting a New Year fitness routine",
+        "People who prefer low-impact workouts to running"
+      ],
+      "look_for": [
+        "Removable weights so you can start light and build up",
+        "Even weight distribution front and back",
+        "Breathable, adjustable straps that don't bounce",
+        "A size range that fits your torso"
+      ],
+      "season": "Gift now, peak use January",
+      "hook": "Level Up Your Daily Walk",
+      "board": "New Year Fitness"
+    },
+    {
+      "slug": "under-desk-walking-pad",
+      "name": "Under-Desk Walking Pad",
+      "category": "home-fitness",
+      "keyword": "walking pad under desk",
+      "search": "under desk walking pad treadmill",
+      "headline": "Under-Desk Walking Pad: Hit Your Step Goal Without Leaving Your Desk",
+      "summary": "A walking pad is a slim, motorized treadmill without the bulky frame and handrails. It slides under a standing desk while you work, or in front of the couch during a show, then tucks under a bed or sofa when you're done. Interest in walking pads peaks every January, and they suit small homes and home offices especially well.",
+      "who": [
+        "Remote and hybrid workers with a standing desk",
+        "Apartment dwellers short on space",
+        "Anyone who struggles to fit a walk into the day"
+      ],
+      "look_for": [
+        "A quiet motor if you'll use it on calls or in an apartment",
+        "Speed range that matches walking (most aren't built for running)",
+        "A low, slim profile that fits under your furniture",
+        "Weight capacity and deck size that suit you"
+      ],
+      "season": "Peak demand in January",
+      "hook": "10K Steps Without Leaving Your Desk",
+      "board": "New Year Fitness"
+    },
+    {
+      "slug": "adjustable-dumbbell-set",
+      "name": "Adjustable Dumbbell Set",
+      "category": "home-fitness",
+      "keyword": "home gym ideas small space",
+      "search": "adjustable dumbbell set",
+      "headline": "Small-Space Home Gym Essential: Adjustable Dumbbells",
+      "summary": "If you only buy one piece of strength equipment, make it adjustable dumbbells. One compact pair replaces a whole rack of fixed weights, so you get room to progress without giving up a corner of your home. They're the foundation of nearly every small-space home gym setup on Pinterest.",
+      "who": [
+        "Beginners building a first home gym",
+        "Lifters who want to skip the gym commute",
+        "Anyone short on floor space"
+      ],
+      "look_for": [
+        "Weight range and increment size that match your goals",
+        "How quickly and securely the weight changes",
+        "Footprint of the storage tray",
+        "Whether a stand is included or sold separately"
+      ],
+      "season": "Gift now, peak use January",
+      "board": "Home Gym Ideas"
+    },
+    {
+      "slug": "resistance-band-set",
+      "name": "Resistance Band Set",
+      "category": "home-fitness",
+      "keyword": "home workout equipment",
+      "search": "resistance bands set with handles",
+      "headline": "Resistance Bands: The Home Gym That Fits in a Drawer",
+      "summary": "Resistance bands are the lowest-cost way to train your whole body at home, in a hotel room or at the office. A set with a few resistance levels covers strength work, mobility and warm-ups, and the whole kit packs into a small bag. They make an easy stocking stuffer for someone just starting out.",
+      "who": [
+        "Fitness beginners",
+        "Frequent travelers",
+        "Anyone recovering their strength who wants gentle, scalable resistance"
+      ],
+      "look_for": [
+        "Several resistance levels you can combine",
+        "Handles, ankle straps and a door anchor for more exercises",
+        "Durable material and secure clips",
+        "A carry bag for storage"
+      ],
+      "season": "Stocking stuffer now, use all year",
+      "board": "Stocking Stuffers for Sports Lovers"
+    },
+    {
+      "slug": "magnetic-rowing-machine",
+      "name": "Magnetic Rowing Machine",
+      "category": "home-fitness",
+      "keyword": "rowing machine home gym",
+      "search": "magnetic rowing machine for home",
+      "headline": "Quiet Magnetic Rowing Machine for a Full-Body Home Workout",
+      "summary": "Rowing works your legs, core and upper body in one smooth, low-impact motion. Magnetic resistance runs much quieter than air or water rowers, which makes it a good fit for apartments and early-morning workouts. Many models fold or stand upright for storage.",
+      "who": [
+        "People who want cardio and strength in one machine",
+        "Anyone with sensitive knees or joints",
+        "Apartment dwellers who need a quiet machine"
+      ],
+      "look_for": [
+        "Number of resistance levels",
+        "Rail length that suits your height",
+        "A display that tracks time, distance and strokes",
+        "Folding or upright storage if space is tight"
+      ],
+      "season": "Peak demand January–February",
+      "board": "Home Gym Ideas"
+    },
+    {
+      "slug": "pickleball-paddle-set",
+      "name": "Pickleball Paddle Set",
+      "category": "pickleball",
+      "keyword": "pickleball gifts",
+      "search": "pickleball paddle set of 4 with balls",
+      "headline": "Pickleball Paddle Set: The Perfect Gift for New Players",
+      "summary": "Pickleball keeps growing because it's easy to learn and fun at any age. A paddle set with balls and a bag gives a couple, family or group of friends everything they need to start playing. It's one of the most popular pickleball gifts every holiday season.",
+      "who": [
+        "Couples and families who want a shared hobby",
+        "Friends who keep asking to try pickleball",
+        "Grandparents and grandkids – it works across ages"
+      ],
+      "look_for": [
+        "USA Pickleball approval if they'll play in leagues",
+        "A paddle weight that feels comfortable (lighter is easier for beginners)",
+        "Grip size and comfort",
+        "Included balls and a carry bag"
+      ],
+      "season": "Gift season through December 24",
+      "hook": "The Pickleball Gift for New Players",
+      "board": "Pickleball Gear & Gifts"
+    },
+    {
+      "slug": "outdoor-pickleballs-12-pack",
+      "name": "Outdoor Pickleballs (12-Pack)",
+      "category": "pickleball",
+      "keyword": "pickleball stocking stuffers",
+      "search": "Franklin X-40 outdoor pickleballs 12 pack",
+      "headline": "The Pickleball Stocking Stuffer Every Player Actually Uses",
+      "summary": "Regular players go through balls quickly, especially on outdoor courts. A 12-pack of tournament-grade outdoor balls is the gift that never goes unused, and it fits neatly in a stocking. Franklin's X-40 is a long-time favorite and a regular on Amazon's sports best-seller lists.",
+      "who": [
+        "Anyone who plays pickleball weekly",
+        "Players who host games or run a club",
+        "Last-minute shoppers who want a sure thing"
+      ],
+      "look_for": [
+        "Outdoor vs. indoor balls (outdoor balls have smaller holes and harder plastic)",
+        "Tournament approval if they play competitively",
+        "Color – bright yellow and neon green are easiest to see"
+      ],
+      "season": "Stocking stuffer, December",
+      "hook": "The Stocking Stuffer Every Pickleball Player Uses",
+      "board": "Stocking Stuffers for Sports Lovers"
+    },
+    {
+      "slug": "pickleball-backpack",
+      "name": "Pickleball Backpack",
+      "category": "pickleball",
+      "keyword": "pickleball bag",
+      "search": "pickleball backpack paddle holder",
+      "headline": "Pickleball Backpack: Paddles, Shoes and Water in One Bag",
+      "summary": "Once someone plays regularly, a dedicated bag is the upgrade they want next. Pickleball backpacks have paddle sleeves, a separate shoe compartment and a spot for a water bottle, so everything rides together on the way to the court. Searches for pickleball backpacks hit their high point at the end of November.",
+      "who": [
+        "Regular players who've outgrown carrying paddles by hand",
+        "Players who bike or walk to the courts",
+        "Anyone who wants to keep sweaty shoes separate"
+      ],
+      "look_for": [
+        "How many paddles the sleeve holds",
+        "A ventilated shoe compartment",
+        "Fence hook or clip for court-side storage",
+        "Padded straps for comfort"
+      ],
+      "season": "Gift season through December 24",
+      "hook": "The Pickleball Bag Upgrade They Want",
+      "board": "Pickleball Gear & Gifts"
+    },
+    {
+      "slug": "cooling-towels-4-pack",
+      "name": "Cooling Towels (4-Pack)",
+      "category": "pickleball",
+      "keyword": "gifts for pickleball players",
+      "search": "cooling towels for sports 4 pack",
+      "headline": "Cooling Towels: Stay Cool on the Court All Summer",
+      "summary": "Wet it, wring it out and snap it, and a cooling towel feels cold against your neck for a good while. They're a summer staple for pickleball, tennis, golf, hiking and youth sports sidelines. Multi-packs are cheap enough to share with a whole team.",
+      "who": [
+        "Summer pickleball and tennis players",
+        "Golfers and hikers",
+        "Sports parents on hot sidelines"
+      ],
+      "look_for": [
+        "A size long enough to wrap around the neck",
+        "Quick-drying, soft material",
+        "A multi-pack if you're sharing",
+        "Machine-washable fabric"
+      ],
+      "season": "Best April–August",
+      "board": "Pickleball Gear & Gifts"
+    },
+    {
+      "slug": "premium-golf-balls",
+      "name": "Premium Tour Golf Balls",
+      "category": "golf",
+      "keyword": "golf gifts for men",
+      "search": "Callaway Chrome Tour golf balls",
+      "headline": "Golf Gifts for Men: Premium Tour Balls He'll Actually Play",
+      "summary": "Every golfer loses balls, and most won't splurge on the premium ones for themselves. A dozen tour-level balls is a reliable gift or stocking stuffer that gets used on the very next round. Callaway's Chrome Tour line is a popular choice and often shows up in holiday deals.",
+      "who": [
+        "Golfers of any skill level",
+        "Dads, grandparents and coworkers who golf",
+        "Anyone shopping for a golfer on a budget"
+      ],
+      "look_for": [
+        "Feel and spin preference (softer vs. firmer)",
+        "Color – white is classic, yellow is easier to find",
+        "Personalized printing options for an extra touch"
+      ],
+      "season": "Gift season and Father's Day",
+      "hook": "Golf Gifts He'll Actually Use",
+      "board": "Golf Gifts"
+    },
+    {
+      "slug": "indoor-putting-green",
+      "name": "Indoor Putting Green Mat",
+      "category": "golf",
+      "keyword": "indoor golf practice",
+      "search": "indoor putting green mat",
+      "headline": "Indoor Putting Green: Keep Your Short Game Sharp All Winter",
+      "summary": "The off-season doesn't have to mean a rusty short game. An indoor putting mat lets golfers practice at home or in the office whenever they have a few minutes. Indoor golf has been a growing trend, with searches spiking each winter.",
+      "who": [
+        "Golfers in cold-weather regions",
+        "Office workers who want a desk-break game",
+        "Golfers working on consistency on the greens"
+      ],
+      "look_for": [
+        "Mat length (longer mats allow more realistic putts)",
+        "Alignment lines and multiple hole targets",
+        "A ball-return feature",
+        "Surface speed similar to a real green"
+      ],
+      "season": "Gift season through winter",
+      "hook": "Keep Your Putting Sharp All Winter",
+      "board": "Golf Gifts"
+    },
+    {
+      "slug": "adjustable-roller-skates",
+      "name": "Adjustable Roller Skates",
+      "category": "gear-and-gifts",
+      "keyword": "roller skates gift",
+      "search": "adjustable roller skates",
+      "headline": "Adjustable Roller Skates: The Retro Gift Everyone's Searching For",
+      "summary": "Roller skating is having a big moment again, and searches for adjustable roller skates jumped this holiday season. Adjustable skates expand across several sizes, so kids can wear the same pair for longer. Add pads and a helmet for a complete gift.",
+      "who": [
+        "Kids who are still growing",
+        "Adults reliving the retro rink days",
+        "Families looking for an active outdoor hobby"
+      ],
+      "look_for": [
+        "The size range the adjustment covers",
+        "Ankle support for beginners",
+        "Indoor vs. outdoor wheels (outdoor wheels are softer)",
+        "Matching safety gear"
+      ],
+      "season": "Gift season through December 24",
+      "hook": "The Retro Gift Everyone's Searching For",
+      "board": "Gifts for Active People"
+    },
+    {
+      "slug": "nike-v5-rnr",
+      "name": "Nike V5 RNR Sneakers",
+      "category": "gear-and-gifts",
+      "keyword": "nike v5 rnr outfit",
+      "search": "Nike V5 RNR",
+      "headline": "Nike V5 RNR: The Throwback Runner of the Year",
+      "summary": "The V5 RNR's retro running look made it one of the most-searched sneakers of 2026. It pairs with sporty, off-duty outfits as easily as it does with gym clothes. Sizes and colors sell out fast during the holidays, so check availability before you plan around a specific pair.",
+      "who": [
+        "Sneaker fans who like a retro look",
+        "Anyone building a sporty everyday wardrobe",
+        "Teens and college students"
+      ],
+      "look_for": [
+        "Fit – check reviews on whether it runs true to size",
+        "Colorways that match their style",
+        "Return policy in case the size is off"
+      ],
+      "season": "Trending now",
+      "board": "Gifts for Active People"
+    },
+    {
+      "slug": "owala-freesip-water-bottle",
+      "name": "Owala FreeSip Water Bottle",
+      "category": "gear-and-gifts",
+      "keyword": "owala water bottle",
+      "search": "Owala FreeSip water bottle",
+      "headline": "Owala FreeSip: The Water Bottle Everyone Wants Right Now",
+      "summary": "The FreeSip lid lets you sip through a built-in straw or tilt back and drink from the spout, which is why it has such a loyal following. It's insulated, comes in a huge range of colors and is one of the most popular sports water bottles on Amazon. It's an easy, safe gift for nearly anyone.",
+      "who": [
+        "Gym-goers and athletes",
+        "Teens and students",
+        "Anyone trying to drink more water"
+      ],
+      "look_for": [
+        "Size – 24 oz is a good everyday size, larger for long workouts",
+        "Whether it fits their car cup holder",
+        "Color – limited colors make it feel special"
+      ],
+      "season": "Year-round",
+      "hook": "The Water Bottle Everyone Wants",
+      "board": "Gifts for Active People"
+    },
+    {
+      "slug": "under-armour-duffle-bag",
+      "name": "Under Armour Undeniable 5.0 Duffle",
+      "category": "gear-and-gifts",
+      "keyword": "gym bag for men",
+      "search": "Under Armour Undeniable 5.0 duffle bag",
+      "headline": "The Gym Bag Gift That Lasts for Years",
+      "summary": "A good duffle gets used every day for years, which makes it a practical gift for anyone who trains, plays a team sport or travels light. The Undeniable 5.0 has a huge number of Amazon reviews and is often on sale. Look for a vented shoe pocket to keep gear separate.",
+      "who": [
+        "Gym regulars",
+        "High school and college athletes",
+        "Weekend travelers"
+      ],
+      "look_for": [
+        "Size (small, medium and large hold very different amounts)",
+        "Water-resistant fabric",
+        "A separate shoe or wet-gear pocket",
+        "A padded shoulder strap"
+      ],
+      "season": "Gift season and back-to-school",
+      "hook": "The Gym Bag Gift That Lasts for Years",
+      "board": "Gifts for Active People"
+    },
+    {
+      "slug": "hand-warmers-bulk-pack",
+      "name": "Hand Warmers (Bulk Pack)",
+      "category": "winter-sports",
+      "keyword": "stocking stuffers for men",
+      "search": "HotHands hand warmers bulk pack",
+      "headline": "The Winter Stocking Stuffer for Game Days and Ski Trips",
+      "summary": "Air-activated hand warmers heat up on their own and stay warm for hours, slipped into gloves or pockets. They're a must for cold stadiums, sideline parents, skiers, hunters and winter commuters. Buying a bulk pack keeps you stocked for the whole season, and they often show up on Amazon's sports best-seller lists in winter.",
+      "who": [
+        "Fans at outdoor games",
+        "Youth sports parents",
+        "Skiers, hunters and ice fishers"
+      ],
+      "look_for": [
+        "How many hours of heat each warmer lasts",
+        "Pack size for the season",
+        "Toe and body warmer versions for boots and jackets"
+      ],
+      "season": "December–February",
+      "hook": "The Game-Day Stocking Stuffer",
+      "board": "Stocking Stuffers for Sports Lovers"
+    },
+    {
+      "slug": "ski-mug",
+      "name": "Ski Mug",
+      "category": "winter-sports",
+      "keyword": "ski mug",
+      "search": "ski mug gift",
+      "headline": "Ski Mug: The Cozy Après-Ski Gift of the Season",
+      "summary": "Ski-themed mugs became a breakout gift search this holiday season. They're a fun, budget-friendly pick for skiers, snowboarders and mountain lovers, and pair well with hot cocoa mix for a ready-made gift. Look for one that's dishwasher-safe if it'll see daily use.",
+      "who": [
+        "Skiers and snowboarders",
+        "Mountain-town lovers",
+        "Anyone who wants a cozy, low-cost gift"
+      ],
+      "look_for": [
+        "Capacity and whether it's dishwasher- and microwave-safe",
+        "Design style – vintage resort or modern minimal",
+        "Gift-ready packaging"
+      ],
+      "season": "December–February",
+      "hook": "The Cozy Après-Ski Gift",
+      "board": "Stocking Stuffers for Sports Lovers"
+    }
+  ]
+}
