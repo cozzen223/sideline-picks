@@ -100,6 +100,8 @@ def plan(args):
     done = {b["file"] for b in load(BOOKED, [])}
     live = main_products(ref)
     now = datetime.datetime.now(TZ)
+    # Version the image URL by main's commit, so Buffer never reuses an older copy of a re-rendered pin.
+    ver = subprocess.run(["git", "rev-parse", "--short", ref], cwd=ROOT, capture_output=True, text=True).stdout.strip()
     out, skipped = [], []
     queue = sorted(load(PINS / "queue.json", []), key=lambda q: q["scheduled_at"])
     for q in queue:
@@ -125,7 +127,7 @@ def plan(args):
                 "mode": "customScheduled",
                 "dueAt": when,
                 "text": q["description"],
-                "assets": [{"image": {"url": BUF["image_base"] + f, "metadata": {"altText": q["title"]}}}],
+                "assets": [{"image": {"url": BUF["image_base"] + f + (f"?v={ver}" if ver else ""), "metadata": {"altText": q["title"]}}}],
                 "metadata": {"pinterest": {"boardServiceId": board, "title": q["title"], "url": q["link"]}},
             },
         })
