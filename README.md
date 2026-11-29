@@ -36,3 +36,7 @@ Each pin gets a page. Add an entry to `products.json` with the same fields as th
 - Links go to Amazon search results for each product, with your tag added. Once you have Creators API access, they can point to specific product pages.
 - The site deliberately shows **no prices or star ratings**. Amazon only allows those when they come live from its API.
 - Product pictures are illustrated tiles, not Amazon photos. Amazon product images can be added once they can be pulled through the API.
+
+## Checking the build
+
+Run `python3 -m unittest discover -s tests -v` to build the site into a temporary folder and check that every product and category page exists and every Amazon link carries your tracking ID. GitHub runs the same check on every pull request.
