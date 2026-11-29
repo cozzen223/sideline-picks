@@ -752,7 +752,7 @@ def build():
         # Publish only the pin images (Pinterest and the site load them). queue.json, the posting
         # schedule, and anything else in pins/ stay private to the repo.
         shutil.copytree(ROOT / "pins", OUT / "pins",
-                        ignore=lambda d, names: [n for n in names if not (n.endswith((".png", ".webp")) or n == "thumbs")])
+                        ignore=lambda d, names: [n for n in names if not (n.endswith((".png", ".webp")) or n in ("thumbs", "scenes"))])
 
     # Home
     catcards = "".join(

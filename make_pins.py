@@ -6,6 +6,7 @@ Every product gets three designs (variants) so Pinterest keeps seeing fresh pins
   classic  pins/<slug>.png         navy, hook headline + who it's for
   ask      pins/<slug>--ask.png    cream, "Shopping for a golfer?" + the product
   check    pins/<slug>--check.png  orange, "Before you buy" + 3 things to check
+  scene    pins/<slug>--scene.png  full-bleed AI lifestyle photo (only once make_scenes.py made pins/scenes/<slug>.jpg)
 queue.json is the posting calendar (scheduled_at per pin, see SCHEDULE). It stays in the repo and is not published with the site.
 
 Usage: python3 make_pins.py [slug ...]     (no slugs = all products missing a pin)
@@ -240,7 +241,40 @@ li b{{font-family:Anton;font-weight:400;background:#13233d;color:#c9f25c;width:7
 </div></body></html>"""
 
 
-VARIANTS = {"classic": page, "ask": ask_page, "check": check_page}
+def scene_file(p):
+    """The AI lifestyle photo for this product (made by make_scenes.py), if there is one."""
+    return next((x for x in (PINS / "scenes" / f"{p['slug']}{ext}" for ext in (".jpg", ".png")) if x.exists()), None)
+
+
+def scene_page(p):
+    """Photo variant: full-bleed lifestyle scene with the hook over it. Only for products with a scene."""
+    img = scene_file(p)
+    if not img:
+        return None
+    c = cats[p["category"]]
+    size = 112 if len(hook(p)) <= 34 else 90
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>{BASE_CSS}
+.pin{{background:#13233d url("file://{img.resolve()}") center/cover no-repeat;color:#fff;padding:70px 72px 60px}}
+.pin:before{{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(19,35,61,.88) 0,rgba(19,35,61,.35) 30%,rgba(19,35,61,0) 50%,rgba(19,35,61,.25) 70%,rgba(19,35,61,.92) 100%)}}
+.pin>*{{position:relative}}
+.top{{display:flex;justify-content:space-between;align-items:center}}
+.top svg{{height:60px;width:auto}}
+.tag{{background:#c9f25c;color:#13233d}}
+h1{{font-size:{size}px;line-height:1.0;margin:44px 0 0;text-shadow:0 4px 24px rgba(0,0,0,.35)}}
+.sp{{flex:1}}
+.card{{background:#fff;color:#13233d;border-radius:28px;padding:30px 36px;display:flex;justify-content:space-between;align-items:center;gap:24px;box-shadow:16px 16px 0 #ff6a2b}}
+.card small{{display:block;font-size:26px;color:#ff6a2b;font-weight:800;letter-spacing:.08em;text-transform:uppercase}}
+.card b{{font-size:48px;line-height:1.1}}
+.card span{{font-family:Anton;font-size:42px;color:#13233d;white-space:nowrap}}
+</style></head><body><div class="pin">
+<div class="top">{HEADER_SVG}<div class="tag">{e(c['name'].upper())}</div></div>
+<h1 class="anton">{e(hook(p))}</h1>
+<div class="sp"></div>
+<div class="card"><div><small>{e(p['who'][0])}</small><b>{e(p['name'])}</b></div><span>SEE WHY &rarr;</span></div>
+</div></body></html>"""
+
+
+VARIANTS = {"classic": page, "scene": scene_page, "ask": ask_page, "check": check_page}
 
 
 def variant_file(slug, variant):
@@ -264,7 +298,9 @@ def render(slugs):
             for v, fn in VARIANTS.items():
                 name = variant_file(p["slug"], v)[:-4]
                 if (p["slug"] in slugs or name in slugs) if slugs else not (PINS / f"{name}.png").exists():
-                    jobs.append((name, fn(p)))
+                    src = fn(p)
+                    if src:  # the scene design only exists once make_scenes.py made a photo
+                        jobs.append((name, src))
         if ("gift-finder" in slugs) if slugs else not (PINS / "gift-finder.png").exists():
             jobs.insert(0, ("gift-finder", finder_page()))
         for g in guide_pins():
@@ -354,6 +390,9 @@ def variant_copy(p, v):
         a = "an" if who[0] in "AEIOU" else "a"
         return (f"Gift Idea for {a} {who}: {p['name']}",
                 f"Shopping for {a} {who.lower()}? {p['summary'].split('. ')[0]}. {p['season']}. {DISC}"[:500])
+    if v == "scene":
+        return (f"{hook(p)}: {p['name']}",
+                f"{p['summary'].split('. ')[0]}. {p['who'][0]}? Here's what to look for before you buy. {DISC}"[:500])
     if v == "check":
         lf = p["look_for"]
         return (f"Before You Buy {p['name']}: What to Check",
@@ -374,7 +413,7 @@ def priority(q):
 def schedule(queue):
     """Round 1 posts every page once (classic design), rounds 2 and 3 bring the fresh designs,
     so the same page never comes back within a few days."""
-    rounds = {"classic": 0, "ask": 1, "check": 2}
+    rounds = {"classic": 0, "scene": 1, "ask": 2, "check": 3}
     pending = sorted(queue, key=lambda q: (rounds.get(q.get("variant", "classic"), 0), priority(q)))
     cat_of = {p["slug"]: p["category"] for p in data["products"]}
     order, last = [], None
