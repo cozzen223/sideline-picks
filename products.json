@@ -598,5 +598,67 @@
         ]
       }
     }
+  ],
+  "guides": [
+    {
+      "slug": "stocking-stuffers-for-athletes",
+      "title": "{n} Stocking Stuffers for Athletes",
+      "hook": "Stocking stuffers athletes actually use",
+      "filter": {
+        "size": "small"
+      },
+      "board": "Sports Gift Ideas",
+      "intro": "Small, useful and easy to wrap. These are the little gifts that get used on the very next game day, court session or ski trip, not tossed in a drawer."
+    },
+    {
+      "slug": "big-wow-sports-gifts",
+      "title": "{n} Big Wow Gifts for Sports Lovers",
+      "hook": "The gift they open last",
+      "filter": {
+        "size": "big"
+      },
+      "board": "Sports Gift Ideas",
+      "intro": "When you want the gift that gets a real reaction. Each of these turns a hobby into something they can do more of, at home or on the court."
+    },
+    {
+      "slug": "gifts-for-pickleball-players",
+      "title": "{n} Gifts for Pickleball Players",
+      "hook": "Gifts every pickleball player wants",
+      "filter": {
+        "for": "pickleball"
+      },
+      "board": "Pickleball Gifts",
+      "intro": "From first-time players to the friend who plays five days a week, these are the court-day upgrades pickleball players ask for."
+    },
+    {
+      "slug": "home-gym-gifts",
+      "title": "{n} Home Gym Gifts for New Year Goals",
+      "hook": "Home gym gifts for New Year goals",
+      "filter": {
+        "for": "gym"
+      },
+      "board": "Home Gym Ideas",
+      "intro": "Gift it now, and it's ready for January. These picks make working out at home easier to start and easier to stick with."
+    },
+    {
+      "slug": "gifts-for-beginners",
+      "title": "{n} Gifts for Someone Starting a New Sport",
+      "hook": "Gifts for someone just getting started",
+      "filter": {
+        "level": "new"
+      },
+      "board": "Sports Gift Ideas",
+      "intro": "Just picked up pickleball, golf or a home workout habit? These beginner-friendly picks help a new hobby stick without overbuying."
+    },
+    {
+      "slug": "gifts-for-people-on-the-go",
+      "title": "{n} Gifts for the Friend Who's Always on the Go",
+      "hook": "Gifts for the friend who never sits still",
+      "filter": {
+        "for": "everyday"
+      },
+      "board": "Sports Gift Ideas",
+      "intro": "Gym bag, sneakers, water bottle, repeat. These everyday picks fit the person whose calendar is all practices, workouts and weekend games."
+    }
   ]
 }

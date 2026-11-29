@@ -4,6 +4,7 @@ and writes ./pins/queue.json (title, description, link, board, image) for the po
 
 Usage: python3 make_pins.py [slug ...]     (no slugs = all products missing a pin)
 "gift-finder" renders the Gift Finder pin, which links to gift-finder.html.
+"guides" renders every gift-guide listicle pin (or name one: guide-<guide slug>).
 `python3 make_pins.py --thumbs` only rebuilds the small WebP copies the site shows.
 Needs Playwright + Chrome (available in the Claude workspace, not needed on Netlify).
 """
@@ -105,6 +106,46 @@ li b{{font-family:Anton;font-weight:400;background:#ff6a2b;width:92px;height:92p
 </div></body></html>"""
 
 
+def guide_page(g):
+    """Listicle pin for a gift guide: big title plus the numbered list of picks."""
+    from build import guide_items, guide_title
+    items = guide_items(g)
+    shown = items[:6]
+    rows = "".join(f'<li><b>{i}</b><span>{e(p["name"])}</span></li>' for i, p in enumerate(shown, 1))
+    if len(items) > len(shown):
+        rows += f'<li class="more"><b>+{len(items) - len(shown)}</b><span>more in the guide</span></li>'
+    words = guide_title(g).split(" ", 1)
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{{font-family:Anton;src:url(file://{FONT_DIR}/anton/Anton-Regular.ttf)}}
+@font-face{{font-family:DMSans;src:url("file://{FONT_DIR}/dmsans/DMSans[opsz,wght].ttf");font-weight:100 1000}}
+*{{box-sizing:border-box}}body{{margin:0}}
+.pin{{width:1000px;height:1500px;background:#13233d;color:#fff;font-family:DMSans,sans-serif;display:flex;flex-direction:column;padding:70px 72px 60px;overflow:hidden}}
+.top{{display:flex;justify-content:space-between;align-items:center}}
+.top svg{{height:60px;width:auto}}
+.tag{{background:#c9f25c;color:#13233d;font-family:Anton;font-size:30px;letter-spacing:.04em;padding:8px 18px;transform:skewX(-10deg)}}
+.big{{display:flex;align-items:flex-end;gap:28px;margin-top:52px}}
+.num{{font-family:Anton;font-size:300px;line-height:.8;color:#ff6a2b;transform:skewX(-8deg)}}
+h1{{font-family:Anton;font-weight:400;font-size:84px;line-height:1.0;margin:0;text-transform:uppercase;transform:skewX(-8deg);transform-origin:left bottom}}
+ol{{list-style:none;padding:0;margin:60px 0 0;flex:1;display:flex;flex-direction:column;justify-content:space-evenly}}
+li{{display:flex;align-items:center;gap:26px;font-size:46px;font-weight:700;line-height:1.1}}
+li b{{font-family:Anton;font-weight:400;background:#c9f25c;color:#13233d;width:78px;height:78px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:42px;flex:none}}
+li.more b{{background:#ff6a2b;color:#fff;font-size:34px}}
+li.more span{{color:#c9f25c}}
+.foot{{border-top:8px dashed #ff6a2b;padding-top:30px;margin-top:30px;display:flex;justify-content:space-between;align-items:center;font-size:34px;font-weight:700}}
+.foot span{{color:#c9f25c}}
+</style></head><body><div class="pin">
+<div class="top">{HEADER_SVG}<div class="tag">GIFT GUIDE</div></div>
+<div class="big"><div class="num">{e(words[0])}</div><h1>{e(words[1])}</h1></div>
+<ol>{rows}</ol>
+<div class="foot"><div>Save this list for later</div><span>Tap for the guide &rarr;</span></div>
+</div></body></html>"""
+
+
+def guide_pins():
+    from build import GUIDES, guide_items
+    return [g for g in GUIDES if len(guide_items(g)) >= 3]
+
+
 def description(p):
     tags = " ".join("#" + t for t in p.get("tags", [])) if p.get("tags") else ""
     text = f"{p['summary'].split('. ')[0]}. {p['who'][0]}? Here's what to look for before you buy."
@@ -121,6 +162,10 @@ def render(slugs):
         jobs = [(p["slug"], page(p)) for p in todo]
         if ("gift-finder" in slugs) if slugs else not (PINS / "gift-finder.png").exists():
             jobs.insert(0, ("gift-finder", finder_page()))
+        for g in guide_pins():
+            name = f"guide-{g['slug']}"
+            if (name in slugs or "guides" in slugs) if slugs else not (PINS / f"{name}.png").exists():
+                jobs.append((name, guide_page(g)))
         for slug, src in jobs:
             f = Path(tmp) / f"{slug}.html"
             f.write_text(src)
@@ -152,6 +197,22 @@ def write_queue():
         queue.append({**FINDER_PIN,
                       "link": f"{base}/gift-finder.html?utm_source=pinterest&utm_medium=social",
                       "image_url": f"{base}/pins/gift-finder.png"})
+    from build import guide_title, guide_items
+    for g in guide_pins():
+        name = f"guide-{g['slug']}"
+        if not (PINS / f"{name}.png").exists():
+            continue
+        names = ", ".join(p["name"] for p in guide_items(g)[:4])
+        queue.append({
+            "slug": name,
+            "title": guide_title(g)[:100],
+            "description": (f"{g['intro']} Inside: {names} and more. #giftideas #sportsgifts #giftguide "
+                            "#affiliate · As an Amazon Associate I earn from qualifying purchases.")[:500],
+            "link": f"{base}/guides/{g['slug']}.html?utm_source=pinterest&utm_medium=social",
+            "board": g.get("board", "Sports Gift Ideas"),
+            "image_url": f"{base}/pins/{name}.png",
+            "season": "Gift season through December 24",
+        })
     for p in data["products"]:
         if not (PINS / f"{p['slug']}.png").exists():
             continue

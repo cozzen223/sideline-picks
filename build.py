@@ -133,6 +133,48 @@ footer.site .disc{margin-top:14px;color:#8d9ab0}
 .gf-actions button{font:inherit;cursor:pointer;border:0}
 .gf-note{color:#aab6c8;font-size:.82rem;margin-top:18px}
 .js .gf-nojs{display:none}
+.guides{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.guide-card{display:flex;flex-direction:column;text-decoration:none;background:var(--navy);color:#fff;border-radius:18px;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.guide-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(15,27,45,.2)}
+.guide-stack{position:relative;height:170px;background:linear-gradient(160deg,#1f3a63,var(--navy))}
+.guide-stack img{position:absolute;top:22px;width:96px;height:auto;border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,.35);left:50%}
+.guide-stack img:nth-child(1){transform:translateX(-140%) rotate(-9deg);top:30px}
+.guide-stack img:nth-child(2){transform:translateX(-50%);z-index:2;top:16px}
+.guide-stack img:nth-child(3){transform:translateX(40%) rotate(9deg);top:30px}
+.guide-meta{padding:16px 18px 18px}
+.guide-n{display:inline-block;background:var(--lime);color:var(--navy);font-weight:800;font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;padding:3px 9px;border-radius:99px}
+.guide-meta h3{margin:8px 0 6px;font-size:1.15rem;line-height:1.25}
+.guide-go{color:var(--lime);font-weight:700;font-size:.9rem}
+.guide-hero{background:linear-gradient(135deg,var(--navy),#1f3a63);color:#fff;padding:30px 0 44px;overflow:hidden}
+.guide-hero .wrap{display:grid;grid-template-columns:1fr 300px;gap:30px;align-items:center}
+.guide-hero .crumbs a,.guide-hero .crumbs{color:#aab6c8}
+.guide-hero .kicker{display:inline-block;background:var(--lime);color:var(--navy);font-weight:700;font-size:.78rem;padding:4px 10px;border-radius:99px;text-transform:uppercase;letter-spacing:.06em}
+.guide-hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.05;letter-spacing:-.03em;margin:14px 0 12px}
+.guide-hero p{color:#cdd6e4;font-size:1.1rem;margin:0;max-width:600px}
+.guide-hero-stack{position:relative;height:300px}
+.guide-hero-stack img{position:absolute;width:150px;height:auto;border-radius:14px;box-shadow:0 14px 34px rgba(0,0,0,.4);left:50%;top:20px}
+.guide-hero-stack img:nth-child(1){transform:translateX(-120%) rotate(-8deg);top:36px}
+.guide-hero-stack img:nth-child(2){transform:translateX(-50%);z-index:2}
+.guide-hero-stack img:nth-child(3){transform:translateX(20%) rotate(8deg);top:36px}
+@media(max-width:760px){.guide-hero .wrap{grid-template-columns:1fr}.guide-hero-stack{height:190px;order:-1}.guide-hero-stack img{width:100px}}
+.guide-wrap{max-width:860px}
+.gi-jump{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 8px}
+.gi-jump a{font-size:.85rem;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:5px 12px;color:var(--ink)}
+.gi-jump a:hover{border-color:var(--accent)}
+.gi-list{list-style:none;padding:0;margin:20px 0 0;counter-reset:none}
+.gi{position:relative;display:grid;grid-template-columns:180px 1fr;gap:24px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;margin:0 0 22px;scroll-margin-top:16px}
+.gi-n{position:absolute;top:-14px;left:-10px;width:48px;height:48px;border-radius:50%;background:var(--accent);color:#fff;font-weight:900;font-size:1.35rem;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 14px rgba(255,106,43,.4);z-index:2}
+.gi-art{display:block;border-radius:14px;overflow:hidden;background:var(--navy);align-self:start}
+.gi-art img{display:block;width:100%;height:auto}
+.gi-art .tile{aspect-ratio:2/3}
+.gi-body .cat{font-size:.72rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:700}
+.gi-body h2{font-size:1.45rem;margin:2px 0 8px;letter-spacing:-.02em}
+.gi-body h2 a{text-decoration:none}
+.gi-body p{margin:0 0 10px}
+.gi-for span{color:var(--muted)}
+.gi-check{background:var(--bg);border-radius:12px;padding:10px 14px;font-size:.92rem}
+.gi-check ul{margin:4px 0 0;padding-left:1.1em}
+@media(max-width:600px){.gi{grid-template-columns:1fr;gap:14px;padding:16px}.gi-art{max-width:200px}.gi-jump{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;margin-right:-20px}.gi-jump a{white-space:nowrap}}
 .mylist{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.1);padding:2px 12px;border-radius:99px}
 .mylist b{background:var(--accent);color:#fff;font-size:.75rem;min-width:20px;height:20px;border-radius:99px;display:inline-flex;align-items:center;justify-content:center;padding:0 5px}
 .mylist b[hidden]{display:none}
@@ -540,6 +582,81 @@ def list_page():
 """
 
 
+GUIDES = data.get("guides", [])
+
+
+def guide_items(g):
+    """Products matching a guide's filter, e.g. {"size": "small"} or {"for": "golf"}."""
+    out = []
+    for p in products:
+        t = finder_tags(p)
+        ok = all((v in t[k]) if isinstance(t[k], list) else (t[k] == v) for k, v in g["filter"].items())
+        if ok:
+            out.append(p)
+    return out
+
+
+def guide_title(g):
+    return g["title"].replace("{n}", str(len(guide_items(g))))
+
+
+def guide_card(g, prefix):
+    items = guide_items(g)
+    stack = "".join(f'<img src="{prefix}{thumb(p["slug"])}" width="500" height="750" alt="" loading="lazy" decoding="async">'
+                    for p in items[:3] if thumb(p["slug"]))
+    return (f'<a class="guide-card" href="{prefix}guides/{g["slug"]}.html"><div class="guide-stack" aria-hidden="true">{stack}</div>'
+            f'<div class="guide-meta"><span class="guide-n">{len(items)} picks</span><h3>{e(guide_title(g))}</h3>'
+            f'<span class="guide-go">Read the guide &rarr;</span></div></a>')
+
+
+def guides_row(prefix, skip=""):
+    cards = "".join(guide_card(g, prefix) for g in GUIDES if g["slug"] != skip and len(guide_items(g)) >= 3)
+    return f'<div class="guides">{cards}</div>' if cards else ""
+
+
+def guide_page(g):
+    items = guide_items(g)
+    prefix = "../"
+    stack = "".join(f'<img src="{prefix}{thumb(p["slug"])}" width="500" height="750" alt="" decoding="async">'
+                    for p in items[:3] if thumb(p["slug"]))
+    entries = ""
+    for i, p in enumerate(items, 1):
+        c = cats[p["category"]]
+        why = p["summary"].split(". ")[0].rstrip(".") + "."
+        checks = "".join(f"<li>{e(x)}</li>" for x in p["look_for"][:2])
+        entries += f"""
+<li class="gi" id="{p['slug']}">
+<div class="gi-n" aria-hidden="true">{i}</div>
+<a class="gi-art" href="{prefix}picks/{p['slug']}.html" tabindex="-1" aria-hidden="true">{art(p['slug'], c, prefix)}</a>
+<div class="gi-body">
+<span class="cat">{c['icon']} {e(c['name'])}</span>
+<h2><a href="{prefix}picks/{p['slug']}.html">{e(p['name'])}</a></h2>
+<p class="gi-for"><strong>Perfect for:</strong> {e(p['who'][0].rstrip('.'))}. <span>{e(p['season'])}.</span></p>
+<p>{e(why)}</p>
+<div class="gi-check"><strong>Check before you buy</strong><ul>{checks}</ul></div>
+<div class="cta-row">{cta(p, 'See it on Amazon')}{heart(p, off='Add to gift list', on='On your gift list')}</div>
+</div></li>"""
+    jump = "".join(f'<a href="#{p["slug"]}">{i}. {e(p["name"])}</a>' for i, p in enumerate(items, 1))
+    return f"""
+<div class="guide-hero"><div class="wrap">
+<div class="guide-hero-text">
+<div class="crumbs" style="padding:0 0 14px"><a href="../index.html">Home</a> / Gift guides</div>
+<span class="kicker">Gift guide &middot; Updated {e(cfg['updated'])}</span>
+<h1>{e(guide_title(g))}</h1>
+<p>{e(g['intro'])}</p>
+</div>
+<div class="guide-hero-stack" aria-hidden="true">{stack}</div>
+</div></div>
+<div class="wrap guide-wrap">
+<div class="callout">{DISCLOSURE} If you buy through the links in this guide, we may earn a small commission at no extra cost to you. Prices and availability are shown on Amazon and may change.</div>
+<nav class="gi-jump" aria-label="In this guide">{jump}</nav>
+<ol class="gi-list">{entries}</ol>
+<section style="padding:8px 0 0">{finder_band(prefix, '', 'Still not sure?')}</section>
+<section style="padding-bottom:56px"><h2>More gift guides</h2>{guides_row(prefix, g['slug'])}</section>
+</div>
+"""
+
+
 def build():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -561,7 +678,8 @@ def build():
 <p>We follow what athletes, gym-goers and sports fans are searching for, then pick the gear that fits – from pickleball and golf to home workouts and winter game days.</p>
 <div class="ctas"><a class="btn btn-lime" href="gift-finder.html">Find their gift in 3 taps &rarr;</a><a class="btn btn-ghost" href="#latest">Browse every pick</a></div>
 </div></div>
-<section><div class="wrap"><h2>Browse by sport</h2><div class="grid">{catcards}</div></div></section>
+<section><div class="wrap"><div class="board-head"><h2>Gift guides</h2><p>Quick lists for the person you're shopping for.</p></div>{guides_row('')}</div></section>
+<section style="padding-top:0"><div class="wrap"><h2>Browse by sport</h2><div class="grid">{catcards}</div></div></section>
 <section style="padding-top:0" id="latest"><div class="wrap"><div class="board-head"><h2>The board</h2><p>Every pick, Pinterest-style. Tap <b>Save</b> to pin it for later, or jump straight to Amazon.</p></div>{board(list(reversed(products)), '')}</div></section>
 <section style="padding-top:0"><div class="wrap"><div class="callout"><strong>How we pick:</strong> we start with what people are searching for right now, look at what's popular and well-reviewed, and explain who each item is for and what to check before you buy. Prices and availability change often, so always confirm the details on Amazon.</div></div></section>
 """
@@ -621,6 +739,11 @@ def build():
         write(f"picks/{p['slug']}.html", layout(f"{p['headline']} – {cfg['site_name']}", body, "../", p["summary"][:155],
                                                  pin_image_url(p["slug"]), f"picks/{p['slug']}.html"))
 
+    for g in GUIDES:
+        if len(guide_items(g)) < 3:
+            continue
+        write(f"guides/{g['slug']}.html", layout(f"{guide_title(g)} – {cfg['site_name']}", guide_page(g), "../",
+                                                 g["intro"][:155], pin_image_url(f"guide-{g['slug']}"), f"guides/{g['slug']}.html"))
     write("list.html", layout(f"My gift list – {cfg['site_name']}", list_page(), "",
                               "Save the sports gifts you'd love and text the list to family."))
     write("gift-finder.html", layout(f"Gift Finder: the right sports gift in 3 taps – {cfg['site_name']}",
@@ -676,6 +799,7 @@ def build():
         urls = ["index.html", "gift-finder.html", "about.html", "disclosure.html", "privacy.html", "contact.html"]
         urls += [f"category/{c['slug']}.html" for c in data["categories"]]
         urls += [f"picks/{p['slug']}.html" for p in products]
+        urls += [f"guides/{g['slug']}.html" for g in GUIDES if len(guide_items(g)) >= 3]
         sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         sm += "".join(f"  <url><loc>{base}/{u}</loc></url>\n" for u in urls) + "</urlset>\n"
         write("sitemap.xml", sm)
