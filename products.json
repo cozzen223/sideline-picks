@@ -660,5 +660,132 @@
       "board": "Sports Gift Ideas",
       "intro": "Gym bag, sneakers, water bottle, repeat. These everyday picks fit the person whose calendar is all practices, workouts and weekend games."
     }
+  ],
+  "seasons": [
+    {
+      "key": "holiday",
+      "start": "11-01",
+      "end": "12-24",
+      "countdown": "12-25",
+      "kicker": "Gift season",
+      "headline": "Sports gifts they'll actually use.",
+      "sub": "Skip the guesswork. Every pick is something athletes, gym-goers and fans really ask for, and the Gift Finder narrows it to one in three taps.",
+      "cta": [
+        "Find their gift in 3 taps",
+        "gift-finder.html"
+      ],
+      "cta2": [
+        "Stocking stuffers",
+        "guides/stocking-stuffers-for-athletes.html"
+      ],
+      "boost": {
+        "season_words": [
+          "gift",
+          "stocking",
+          "december",
+          "trending"
+        ]
+      }
+    },
+    {
+      "key": "newyear",
+      "start": "12-25",
+      "end": "02-28",
+      "kicker": "New year, new routine",
+      "headline": "Make this the year the workout sticks.",
+      "sub": "Compact, practical home-gym gear that makes it easy to start in January and still be going in March.",
+      "cta": [
+        "Home gym picks",
+        "guides/home-gym-gifts.html"
+      ],
+      "cta2": [
+        "Just getting started?",
+        "guides/gifts-for-beginners.html"
+      ],
+      "boost": {
+        "categories": [
+          "home-fitness"
+        ],
+        "season_words": [
+          "january"
+        ]
+      }
+    },
+    {
+      "key": "spring",
+      "start": "03-01",
+      "end": "06-21",
+      "kicker": "Courts and courses are open",
+      "headline": "Pickleball and golf season is here.",
+      "sub": "Fresh gear for the first warm weekends, plus Father's Day gifts golfers and players will actually use.",
+      "cta": [
+        "Pickleball picks",
+        "guides/gifts-for-pickleball-players.html"
+      ],
+      "cta2": [
+        "Golf picks",
+        "category/golf.html"
+      ],
+      "boost": {
+        "categories": [
+          "pickleball",
+          "golf"
+        ],
+        "season_words": [
+          "father"
+        ]
+      }
+    },
+    {
+      "key": "summer",
+      "start": "06-22",
+      "end": "08-31",
+      "kicker": "Summer on the court",
+      "headline": "Stay cool, keep playing.",
+      "sub": "Hot-weather essentials for pickleball, tennis and every sideline, from cooling towels to bottles that keep up.",
+      "cta": [
+        "Summer essentials",
+        "category/pickleball.html"
+      ],
+      "cta2": [
+        "Find a gift in 3 taps",
+        "gift-finder.html"
+      ],
+      "boost": {
+        "season_words": [
+          "april",
+          "summer",
+          "year-round"
+        ],
+        "categories": [
+          "pickleball"
+        ]
+      }
+    },
+    {
+      "key": "fall",
+      "start": "09-01",
+      "end": "10-31",
+      "kicker": "Back to the routine",
+      "headline": "Back to the gym, back to the game.",
+      "sub": "Gym bags, bottles and gear for school-year sports and the return to regular workouts.",
+      "cta": [
+        "Everyday gear",
+        "guides/gifts-for-people-on-the-go.html"
+      ],
+      "cta2": [
+        "Find a gift in 3 taps",
+        "gift-finder.html"
+      ],
+      "boost": {
+        "categories": [
+          "gear-and-gifts",
+          "home-fitness"
+        ],
+        "season_words": [
+          "back-to-school"
+        ]
+      }
+    }
   ]
 }

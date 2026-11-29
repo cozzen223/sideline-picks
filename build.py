@@ -133,6 +133,30 @@ footer.site .disc{margin-top:14px;color:#8d9ab0}
 .gf-actions button{font:inherit;cursor:pointer;border:0}
 .gf-note{color:#aab6c8;font-size:.82rem;margin-top:18px}
 .js .gf-nojs{display:none}
+.sh{background:radial-gradient(circle at 85% 30%,#2b4f84 0,transparent 55%),linear-gradient(135deg,var(--navy),#1f3a63);color:#fff;overflow:hidden}
+.sh[hidden]{display:none}
+.sh .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding-top:48px;padding-bottom:56px}
+.sh .kicker{display:inline-block;background:var(--lime);color:var(--navy);font-weight:700;font-size:.8rem;padding:4px 10px;border-radius:99px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:16px}
+.sh h1{font-size:clamp(2.2rem,5.4vw,3.6rem);line-height:1.02;letter-spacing:-.035em;margin:0 0 14px}
+.sh p{font-size:1.15rem;color:#cdd6e4;max-width:560px;margin:0}
+.sh-art{position:relative;height:360px}
+.sh-stack a{position:absolute;top:24px;left:50%;width:170px;border-radius:16px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.45);transition:transform .3s}
+.sh-stack img{display:block;width:100%;height:auto}
+.sh-stack a:nth-child(1){transform:translateX(-125%) rotate(-9deg);top:48px}
+.sh-stack a:nth-child(2){transform:translateX(-50%);z-index:2}
+.sh-stack a:nth-child(3){transform:translateX(25%) rotate(9deg);top:48px}
+.sh-art:hover .sh-stack a:nth-child(1){transform:translateX(-140%) rotate(-13deg)}
+.sh-art:hover .sh-stack a:nth-child(3){transform:translateX(40%) rotate(13deg)}
+.sh-count{position:absolute;z-index:3;right:0;bottom:6px;background:#ff6a2b;color:#fff;border-radius:20px;padding:12px 18px;display:flex;align-items:center;gap:12px;box-shadow:0 12px 28px rgba(255,106,43,.45);transform:rotate(4deg)}
+.sh-count[hidden]{display:none}
+.sh-count b{font-size:2.6rem;line-height:1;font-weight:900}
+.sh-count span{font-size:.82rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;line-height:1.15}
+.sh-newyear{background:radial-gradient(circle at 85% 30%,#ff6a2b55 0,transparent 55%),linear-gradient(135deg,var(--navy),#1f3a63)}
+.sh-spring{background:radial-gradient(circle at 85% 30%,#c9f25c40 0,transparent 55%),linear-gradient(135deg,#13332d,#1f5a4a)}
+.sh-summer{background:radial-gradient(circle at 85% 30%,#ffd16a55 0,transparent 55%),linear-gradient(135deg,#0f3550,#1c6a8a)}
+.sh-fall{background:radial-gradient(circle at 85% 30%,#ff6a2b44 0,transparent 55%),linear-gradient(135deg,#2a1f3d,#4a2f4f)}
+@media(max-width:760px){.sh .wrap{grid-template-columns:1fr;padding-top:26px;padding-bottom:40px;gap:6px}.sh-art{height:220px;order:-1}.sh-stack a{width:106px}.sh-count{right:4px;bottom:0;padding:8px 12px}.sh-count b{font-size:1.9rem}}
+.pinc.in-season .pinc-body .cat:after{content:"In season";margin-left:8px;background:var(--lime);color:var(--navy);padding:2px 7px;border-radius:99px;font-size:.66rem;letter-spacing:.05em}
 .guides{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
 .guide-card{display:flex;flex-direction:column;text-decoration:none;background:var(--navy);color:#fff;border-radius:18px;overflow:hidden;transition:transform .2s,box-shadow .2s}
 .guide-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(15,27,45,.2)}
@@ -334,7 +358,8 @@ def board_card(p, prefix):
     page = f"picks/{p['slug']}.html"
     save = (f'<a class="save" href="{e(save_url(page, p["slug"], p["headline"]))}" target="_blank" rel="noopener" '
             f'aria-label="Save {e(p["name"])} to Pinterest">{SAVE_ICON}Save</a>') if pin_image_url(p["slug"]) else ""
-    return (f'<div class="pinc"><div class="pinc-art"><a href="{prefix}{page}" tabindex="-1" aria-hidden="true">{art(p["slug"], c, prefix)}</a>{heart(p, label=False)}'
+    tags = " ".join(s["key"] for s in data.get("seasons", []) if boosted(p, s))
+    return (f'<div class="pinc" data-seasons="{tags}"><div class="pinc-art"><a href="{prefix}{page}" tabindex="-1" aria-hidden="true">{art(p["slug"], c, prefix)}</a>{heart(p, label=False)}'
             f'<div class="pinc-over">{save}'
             f'<a class="shop" href="{e(amazon_url(p))}" target="_blank" rel="sponsored nofollow noopener">Amazon &rarr;</a></div></div>'
             f'<a class="pinc-body" href="{prefix}{page}"><span class="cat">{c["icon"]} {e(c["name"])}</span>'
@@ -657,6 +682,65 @@ def guide_page(g):
 """
 
 
+SEASONS = data.get("seasons", [])
+
+
+def boosted(p, s):
+    b = s.get("boost", {})
+    season = p["season"].lower()
+    return p["category"] in b.get("categories", []) or any(w in season for w in b.get("season_words", []))
+
+
+def season_for(day):
+    md = day.strftime("%m-%d")
+    for s in SEASONS:
+        a, b = s["start"], s["end"]
+        if (a <= md <= b) if a <= b else (md >= a or md <= b):
+            return s
+    return SEASONS[0] if SEASONS else None
+
+
+def season_heroes():
+    """One hero per season, all in the page. JS shows the one for today's date, so the storefront
+    changes on its own without a redeploy. The build date picks the one shown without JavaScript."""
+    import datetime
+    now = season_for(datetime.date.today())
+    out = ""
+    for s in SEASONS:
+        picks = [p for p in reversed(products) if boosted(p, s) and thumb(p["slug"])][:3]
+        stack = "".join(f'<a href="picks/{p["slug"]}.html" tabindex="-1"><img src="{thumb(p["slug"])}" width="500" height="750" alt="" decoding="async"></a>'
+                        for p in picks)
+        count = (f'<div class="sh-count" data-countdown="{s["countdown"]}" hidden><b>–</b><span>days until<br>Christmas</span></div>'
+                 if s.get("countdown") else "")
+        cta2 = f'<a class="btn btn-ghost" href="{e(s["cta2"][1])}">{e(s["cta2"][0])}</a>' if s.get("cta2") else ""
+        out += f"""<div class="sh sh-{s['key']}" data-start="{s['start']}" data-end="{s['end']}"{'' if s is now else ' hidden'}><div class="wrap">
+<div class="sh-text"><span class="kicker">{e(s['kicker'])}</span>
+<h1>{e(s['headline'])}</h1><p>{e(s['sub'])}</p>
+<div class="ctas"><a class="btn btn-lime" href="{e(s['cta'][1])}">{e(s['cta'][0])} &rarr;</a>{cta2}</div></div>
+<div class="sh-art" aria-hidden="true">{count}<div class="sh-stack">{stack}</div></div>
+</div></div>"""
+    return out
+
+
+SEASON_JS = r"""
+(function(){
+var hs=[].slice.call(document.querySelectorAll('.sh'));if(!hs.length)return;
+var d=new Date(),md=('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
+function inR(a,b){return a<=b?(md>=a&&md<=b):(md>=a||md<=b);}
+var cur=hs.filter(function(h){return inR(h.dataset.start,h.dataset.end);})[0]||hs[0];
+hs.forEach(function(h){h.hidden=h!==cur;});
+var c=cur.querySelector('[data-countdown]');
+if(c){var p=c.dataset.countdown.split('-'),t=new Date(d.getFullYear(),+p[0]-1,+p[1]),t0=new Date(d.getFullYear(),d.getMonth(),d.getDate());
+ var n=Math.round((t-t0)/864e5);if(n>0){c.querySelector('b').textContent=n;if(n===1)c.querySelector('span').innerHTML='day until<br>Christmas';c.hidden=false;}}
+var key=cur.className.match(/sh-(\w+)/)[1],board=document.querySelector('#latest .board');
+if(board){var cards=[].slice.call(board.children),fixed=cards.filter(function(x){return !x.dataset.seasons;});
+ var on=cards.filter(function(x){return x.dataset.seasons&&x.dataset.seasons.split(' ').indexOf(key)>-1;}),off=cards.filter(function(x){return x.dataset.seasons!==undefined&&on.indexOf(x)<0;});
+ on.forEach(function(x){x.classList.add('in-season');});
+ fixed.concat(on,off).forEach(function(x){board.appendChild(x);});}
+})();
+"""
+
+
 def build():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -665,22 +749,21 @@ def build():
     (OUT / "site.js").write_text(SITE_JS.strip() + "\n")
     shutil.copytree(ROOT / "brand" / "out", OUT / "assets")
     if (ROOT / "pins").exists():
-        shutil.copytree(ROOT / "pins", OUT / "pins")
+        # Publish only the pin images (Pinterest and the site load them). queue.json, the posting
+        # schedule, and anything else in pins/ stay private to the repo.
+        shutil.copytree(ROOT / "pins", OUT / "pins",
+                        ignore=lambda d, names: [n for n in names if not (n.endswith((".png", ".webp")) or n == "thumbs")])
 
     # Home
     catcards = "".join(
         f'<a class="card catcard" href="category/{c["slug"]}.html"><div class="tile t-{c["slug"]}" aria-hidden="true">{c["icon"]}</div>'
         f'<div class="body"><h3>{e(c["name"])}</h3><p>{e(c["blurb"])}</p></div></a>' for c in data["categories"])
     home = f"""
-<div class="hero"><div class="wrap">
-<span class="kicker">Updated {e(cfg['updated'])}</span>
-<h1>Sports gear and gift ideas that are actually worth it.</h1>
-<p>We follow what athletes, gym-goers and sports fans are searching for, then pick the gear that fits – from pickleball and golf to home workouts and winter game days.</p>
-<div class="ctas"><a class="btn btn-lime" href="gift-finder.html">Find their gift in 3 taps &rarr;</a><a class="btn btn-ghost" href="#latest">Browse every pick</a></div>
-</div></div>
+{season_heroes()}
 <section><div class="wrap"><div class="board-head"><h2>Gift guides</h2><p>Quick lists for the person you're shopping for.</p></div>{guides_row('')}</div></section>
 <section style="padding-top:0"><div class="wrap"><h2>Browse by sport</h2><div class="grid">{catcards}</div></div></section>
 <section style="padding-top:0" id="latest"><div class="wrap"><div class="board-head"><h2>The board</h2><p>Every pick, Pinterest-style. Tap <b>Save</b> to pin it for later, or jump straight to Amazon.</p></div>{board(list(reversed(products)), '')}</div></section>
+<script>{SEASON_JS}</script>
 <section style="padding-top:0"><div class="wrap"><div class="callout"><strong>How we pick:</strong> we start with what people are searching for right now, look at what's popular and well-reviewed, and explain who each item is for and what to check before you buy. Prices and availability change often, so always confirm the details on Amazon.</div></div></section>
 """
     write("index.html", layout(f"{cfg['site_name']} – {cfg['tagline']}", home, "", path=""))
