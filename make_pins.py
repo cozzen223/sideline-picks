@@ -3,6 +3,7 @@
 and writes ./pins/queue.json (title, description, link, board, image) for the poster.
 
 Usage: python3 make_pins.py [slug ...]     (no slugs = all products missing a pin)
+"gift-finder" renders the Gift Finder pin, which links to gift-finder.html.
 Needs Playwright + Chrome (available in the Claude workspace, not needed on Netlify).
 """
 import json, sys, html, tempfile
@@ -60,6 +61,49 @@ li:before{{content:"";position:absolute;left:0;top:17px;width:24px;height:10px;b
 </div></body></html>"""
 
 
+FINDER_PIN = {
+    "slug": "gift-finder",
+    "title": "Stuck on a Sports Gift? Find the Right One in 3 Taps",
+    "description": ("Pickleball player, golfer, home-gym fan or a kid who never sits still? Answer 3 quick "
+                    "questions and get gift ideas they'll actually use. #giftideas #sportsgifts #giftsforhim "
+                    "#giftsforher #affiliate · As an Amazon Associate I earn from qualifying purchases."),
+    "board": "Sports Gift Ideas",
+    "season": "Gift season through December 24",
+}
+
+
+def finder_page():
+    """Pin for the 3-tap Gift Finder (gift-finder.html), same look as the product pins."""
+    chips = "".join(f'<div class="chip"><svg viewBox="0 0 400 400">{ICONS[k]}</svg></div>' for k in ICONS)
+    taps = "".join(f"<li><b>{n}</b>{e(t)}</li>" for n, t in
+                   [("1", "Who are you shopping for?"), ("2", "Stocking stuffer or big wow?"), ("3", "How into it are they?")])
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{{font-family:Anton;src:url(file://{FONT_DIR}/anton/Anton-Regular.ttf)}}
+@font-face{{font-family:DMSans;src:url("file://{FONT_DIR}/dmsans/DMSans[opsz,wght].ttf");font-weight:100 1000}}
+*{{box-sizing:border-box}}body{{margin:0}}
+.pin{{width:1000px;height:1500px;background:#13233d;color:#fff;font-family:DMSans,sans-serif;display:flex;flex-direction:column;padding:70px 72px 60px;overflow:hidden}}
+.top{{display:flex;justify-content:space-between;align-items:center}}
+.top svg{{height:60px;width:auto}}
+.tag{{background:#c9f25c;color:#13233d;font-family:Anton;font-size:30px;letter-spacing:.04em;padding:8px 18px;transform:skewX(-10deg)}}
+h1{{font-family:Anton;font-weight:400;font-size:150px;line-height:.98;margin:70px 0 0;text-transform:uppercase;transform:skewX(-8deg);transform-origin:left bottom}}
+h1 span{{color:#c9f25c}}
+.chips{{display:flex;justify-content:space-between;margin:90px 0 90px}}
+.chip{{width:150px;height:150px;border-radius:50%;background:#1f3a63;display:flex;align-items:center;justify-content:center}}
+.chip svg{{width:104px;height:104px;fill:#c9f25c}}
+ol{{list-style:none;padding:0;margin:0;flex:1;font-size:52px;font-weight:700;display:flex;flex-direction:column;justify-content:center}}
+li{{display:flex;align-items:center;gap:30px;margin:0 0 40px}}
+li b{{font-family:Anton;font-weight:400;background:#ff6a2b;width:92px;height:92px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:52px;flex:none}}
+.foot{{border-top:8px dashed #ff6a2b;padding-top:30px;display:flex;justify-content:space-between;align-items:center;font-size:34px;font-weight:700}}
+.foot span{{color:#c9f25c}}
+</style></head><body><div class="pin">
+<div class="top">{HEADER_SVG}<div class="tag">GIFT FINDER</div></div>
+<h1>Stuck on a <span>sports gift?</span></h1>
+<div class="chips">{chips}</div>
+<ol>{taps}</ol>
+<div class="foot"><div>Get matched in 3 taps</div><span>Tap to start &rarr;</span></div>
+</div></body></html>"""
+
+
 def description(p):
     tags = " ".join("#" + t for t in p.get("tags", [])) if p.get("tags") else ""
     text = f"{p['summary'].split('. ')[0]}. {p['who'][0]}? Here's what to look for before you buy."
@@ -73,15 +117,27 @@ def render(slugs):
     with sync_playwright() as pw, tempfile.TemporaryDirectory() as tmp:
         b = pw.chromium.launch(executable_path="/usr/bin/google-chrome")
         pg = b.new_page(viewport={"width": 1000, "height": 1500})
-        for p in todo:
-            f = Path(tmp) / f"{p['slug']}.html"
-            f.write_text(page(p))
+        jobs = [(p["slug"], page(p)) for p in todo]
+        if ("gift-finder" in slugs) if slugs else not (PINS / "gift-finder.png").exists():
+            jobs.insert(0, ("gift-finder", finder_page()))
+        for slug, src in jobs:
+            f = Path(tmp) / f"{slug}.html"
+            f.write_text(src)
             pg.goto(f"file://{f}")
             pg.wait_for_timeout(150)
-            pg.screenshot(path=str(PINS / f"{p['slug']}.png"))
+            pg.screenshot(path=str(PINS / f"{slug}.png"))
         b.close()
+    n = write_queue()
+    print(f"rendered {len(jobs)} pins; queue has {n}")
+
+
+def write_queue():
     base = cfg["site_url"].rstrip("/")
     queue = []
+    if (PINS / "gift-finder.png").exists():
+        queue.append({**FINDER_PIN,
+                      "link": f"{base}/gift-finder.html?utm_source=pinterest&utm_medium=social",
+                      "image_url": f"{base}/pins/gift-finder.png"})
     for p in data["products"]:
         if not (PINS / f"{p['slug']}.png").exists():
             continue
@@ -95,7 +151,7 @@ def render(slugs):
             "season": p["season"],
         })
     (PINS / "queue.json").write_text(json.dumps(queue, indent=2, ensure_ascii=False))
-    print(f"rendered {len(todo)} pins; queue has {len(queue)}")
+    return len(queue)
 
 
 if __name__ == "__main__":

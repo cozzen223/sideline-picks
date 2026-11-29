@@ -86,6 +86,54 @@ h2{font-size:1.6rem;letter-spacing:-.02em;margin:0 0 20px}
 footer.site{background:var(--navy);color:#aab6c8;font-size:.88rem;padding:36px 0}
 footer.site a{color:#d7deea;text-decoration:none;margin-right:16px}
 footer.site .disc{margin-top:14px;color:#8d9ab0}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn-lime{background:var(--lime);color:var(--navy)}
+.btn-ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35)}
+.finder-band{background:var(--navy);color:#fff;border-radius:18px;padding:22px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:8px 0 0}
+.finder-band strong{font-size:1.15rem;display:block}
+.finder-band span{color:#cdd6e4;font-size:.95rem}
+.finder-band .btn{margin:0}
+.gf{background:linear-gradient(160deg,var(--navy),#1f3a63 70%);color:#fff;min-height:calc(100vh - 120px);padding:34px 0 56px}
+.gf .wrap{max-width:820px}
+.gf-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}
+.gf-progress{flex:1;height:8px;background:rgba(255,255,255,.14);border-radius:99px;overflow:hidden}
+.gf-progress i{display:block;height:100%;width:0;background:var(--lime);border-radius:99px;transition:width .35s ease}
+.gf-back{background:none;border:0;color:#cdd6e4;font:inherit;font-size:.9rem;cursor:pointer;padding:6px 0;visibility:hidden}
+.gf-back.on{visibility:visible}
+.gf-step{display:none;animation:gfIn .35s ease}
+.gf-step.on{display:block}
+@keyframes gfIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.gf-q{font-size:clamp(1.7rem,4.6vw,2.6rem);line-height:1.1;letter-spacing:-.03em;margin:4px 0 8px}
+.gf-sub{color:#cdd6e4;margin:0 0 24px}
+.gf-opts{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.gf-opt{display:flex;align-items:center;gap:14px;text-align:left;background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.14);color:#fff;border-radius:16px;padding:16px 18px;font:inherit;font-weight:700;font-size:1.05rem;cursor:pointer;transition:transform .12s,border-color .12s,background .12s}
+.gf-opt:hover,.gf-opt:focus-visible{border-color:var(--lime);background:rgba(201,242,92,.1);transform:translateY(-2px);outline:none}
+.gf-opt.picked{border-color:var(--lime);background:var(--lime);color:var(--navy)}
+.gf-opt .em{font-size:1.9rem;line-height:1}
+.gf-opt small{display:block;font-weight:500;font-size:.85rem;opacity:.75}
+.gf-results h1{font-size:clamp(1.7rem,4.4vw,2.5rem);letter-spacing:-.03em;line-height:1.1;margin:0 0 6px}
+.gf-match{display:grid;gap:14px;margin-top:22px}
+.gf-card{background:#fff;color:var(--ink);border-radius:18px;overflow:hidden;display:grid;grid-template-columns:150px 1fr;box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.gf-card[hidden]{display:none}
+.gf-card .tile{aspect-ratio:auto;font-size:3.6rem}
+.gf-card .info{padding:18px 20px 20px}
+.gf-card h3{margin:2px 0 6px;font-size:1.2rem;line-height:1.25}
+.gf-card p{margin:0;color:var(--muted);font-size:.93rem}
+.gf-card .why{display:inline-block;background:#fff4ec;color:#7a3a14;font-size:.78rem;font-weight:700;padding:3px 9px;border-radius:99px;margin-bottom:6px}
+.gf-card .row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:4px}
+.gf-card .more{font-size:.88rem;color:var(--muted);margin-top:12px}
+.gf-card.top{grid-template-columns:1fr;border:3px solid var(--lime)}
+.gf-card.top .tile{font-size:5rem;padding:30px 0}
+.gf-card.top .why{background:var(--lime);color:var(--navy)}
+.gf-card.top h3{font-size:1.5rem}
+.gf-card.top .btn{font-size:1.05rem;padding:14px 22px}
+@media(min-width:700px){.gf-card.top{grid-template-columns:260px 1fr}.gf-card.top .tile{padding:0}}
+@media(max-width:520px){.gf-card{grid-template-columns:96px 1fr}.gf-card .tile{font-size:2.6rem}}
+.gf-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.gf-actions button{font:inherit;cursor:pointer;border:0}
+.gf-note{color:#aab6c8;font-size:.82rem;margin-top:18px}
+.js .gf-nojs{display:none}
+.gf-nojs{margin-top:18px}
 """
 
 
@@ -132,10 +180,131 @@ def product_card(p, prefix):
             f'<h3>{e(p["name"])}</h3><p>{e(p["season"])}</p></div></a>')
 
 
+def finder_band(prefix, preset="", text="Shopping for someone else?"):
+    q = f"?for={preset}" if preset else ""
+    return (f'<div class="finder-band"><div><strong>{e(text)}</strong>'
+            f'<span>Answer 3 quick taps and we\'ll match you with the right gift.</span></div>'
+            f'<a class="btn btn-lime" href="{prefix}gift-finder.html{q}">Take the 3-tap Gift Finder &rarr;</a></div>')
+
+
+CAT_FOR = {"home-fitness": "gym", "pickleball": "pickleball", "golf": "golf",
+           "gear-and-gifts": "everyday", "winter-sports": "winter"}
+
+
+def finder_tags(p):
+    f = p.get("finder") or {}
+    return {"for": f.get("for") or [CAT_FOR.get(p["category"], "everyday")],
+            "size": f.get("size", "everyday"),
+            "level": f.get("level") or ["new", "regular", "serious"]}
+
+
 def write(path, content):
     path = OUT / path
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(content, encoding="utf-8")
+
+
+FINDER_QS = [
+    ("for", "Who are you shopping for?", "Pick the one that sounds most like them.", [
+        ("pickleball", "🏓", "Pickleball player", "Court regulars and newbies"),
+        ("golf", "⛳", "Golfer", "On the course or stuck indoors"),
+        ("gym", "🏋️", "Home-workout fan", "New Year goals, home gym"),
+        ("winter", "❄️", "Skier or cold-weather fan", "Slopes, stands and sidelines"),
+        ("kids", "🛼", "Active kid or teen", "Growing fast, always moving"),
+        ("everyday", "👟", "Just always on the go", "Gym bag, sneakers, water bottle"),
+    ]),
+    ("size", "What kind of gift?", "No wrong answers. This just sets the vibe.", [
+        ("small", "🧦", "Stocking stuffer", "Small, useful, easy win"),
+        ("everyday", "🎒", "Everyday essential", "Something they'll use all the time"),
+        ("big", "🎁", "The big wow gift", "The one they open last"),
+    ]),
+    ("level", "How into it are they?", "We'll skip the gear they've already outgrown.", [
+        ("new", "🌱", "Just getting started", "First season or first try"),
+        ("regular", "🔁", "A weekly regular", "It's part of their routine"),
+        ("serious", "🔥", "Seriously obsessed", "They talk about it constantly"),
+    ]),
+]
+SIZE_LABEL = {"small": "Stocking stuffer", "everyday": "Everyday essential", "big": "Big wow gift"}
+
+FINDER_JS = r"""
+(function(){
+var root=document.getElementById('gf');if(!root)return;
+document.documentElement.classList.add('js');
+var steps=[].slice.call(root.querySelectorAll('.gf-step')),bar=root.querySelector('.gf-progress i'),back=root.querySelector('.gf-back');
+var cards=[].slice.call(root.querySelectorAll('.gf-card')),list=root.querySelector('.gf-match');
+var keys=['for','size','level'],ans={},cur=0;
+var labels={};[].forEach.call(root.querySelectorAll('.gf-opt'),function(b){labels[b.dataset.k+':'+b.dataset.v]=b.dataset.label;});
+function show(i){cur=i;steps.forEach(function(s,j){s.classList.toggle('on',j===i);});
+ bar.style.width=Math.min(i,3)/3*100+'%';back.classList.toggle('on',i>0&&i<3);
+ if(i<3){var f=steps[i].querySelector('.gf-opt');if(f&&i>0)f.focus({preventScroll:true});}
+ window.scrollTo({top:0,behavior:'smooth'});}
+function score(c){var s=0,t=JSON.parse(c.dataset.tags);
+ if(t['for'].indexOf(ans['for'])>-1)s+=10;else if(t['for'].indexOf('everyday')>-1)s+=1;
+ if(t.size===ans.size)s+=4;if(t.level.indexOf(ans.level)>-1)s+=2;
+ return s+(+c.dataset.order)/1000;}
+function results(){
+ var ranked=cards.slice().sort(function(a,b){return score(b)-score(a);});
+ cards.forEach(function(c){c.hidden=true;c.classList.remove('top');});
+ ranked.slice(0,3).forEach(function(c,i){c.hidden=false;if(i===0)c.classList.add('top');
+  c.querySelector('.why').textContent=(i===0?'Best match':'Also great')+' · '+(c.dataset.sizeLabel);list.appendChild(c);});
+ root.querySelector('.gf-sum').textContent=[labels['for:'+ans['for']],labels['size:'+ans.size],labels['level:'+ans.level]].join(' · ');
+ show(3);
+ try{history.replaceState(null,'','?for='+ans['for']+'&size='+ans.size+'&level='+ans.level);}catch(e){}}
+root.addEventListener('click',function(ev){var b=ev.target.closest('.gf-opt');
+ if(b){[].forEach.call(b.parentNode.children,function(x){x.classList.remove('picked');});b.classList.add('picked');
+  ans[b.dataset.k]=b.dataset.v;setTimeout(function(){var n=keys.indexOf(b.dataset.k)+1;n<3?show(n):results();},180);return;}
+ if(ev.target.closest('.gf-back')){show(Math.max(0,cur-1));return;}
+ if(ev.target.closest('.gf-restart')){ans={};try{history.replaceState(null,'',location.pathname);}catch(e){}
+  [].forEach.call(root.querySelectorAll('.picked'),function(x){x.classList.remove('picked');});show(0);return;}
+ var sh=ev.target.closest('.gf-share');if(sh){var u=location.href,d={title:document.title,text:'Gift ideas from Sideline Picks',url:u};
+  if(navigator.share){navigator.share(d).catch(function(){});}
+  else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){sh.textContent='Link copied ✓';});}}
+});
+var q=new URLSearchParams(location.search),valid=function(k,v){return !!labels[k+':'+v];};
+keys.forEach(function(k){if(valid(k,q.get(k)))ans[k]=q.get(k);});
+var first=keys.findIndex(function(k){return !ans[k];});
+keys.forEach(function(k){if(ans[k]){var b=root.querySelector('.gf-opt[data-k="'+k+'"][data-v="'+ans[k]+'"]');if(b)b.classList.add('picked');}});
+first===-1?results():show(first);
+})();
+"""
+
+
+def finder_page():
+    steps = ""
+    for i, (key, q, sub, opts) in enumerate(FINDER_QS):
+        btns = "".join(
+            f'<button type="button" class="gf-opt" data-k="{key}" data-v="{v}" data-label="{e(label)}">'
+            f'<span class="em" aria-hidden="true">{em}</span><span>{e(label)}<small>{e(hint)}</small></span></button>'
+            for v, em, label, hint in opts)
+        steps += (f'<div class="gf-step{" on" if i == 0 else ""}"><div class="kicker" style="display:inline-block;background:var(--lime);color:var(--navy);font-weight:700;font-size:.78rem;padding:4px 10px;border-radius:99px;text-transform:uppercase;letter-spacing:.06em">Question {i + 1} of 3</div>'
+                  f'<h1 class="gf-q">{e(q)}</h1><p class="gf-sub">{e(sub)}</p><div class="gf-opts">{btns}</div></div>')
+    cards = ""
+    for i, p in enumerate(products):
+        c = cats[p["category"]]
+        t = finder_tags(p)
+        cards += (f'<div class="gf-card" data-order="{len(products) - i}" data-size-label="{e(SIZE_LABEL[t["size"]])}" '
+                  f'data-tags="{e(json.dumps(t))}">'
+                  f'<div class="tile t-{c["slug"]}" aria-hidden="true">{c["icon"]}</div>'
+                  f'<div class="info"><span class="why">{e(SIZE_LABEL[t["size"]])}</span>'
+                  f'<h3>{e(p["name"])}</h3><p>{e(p["who"][0])}. {e(p["season"])}.</p>'
+                  f'<div class="row">{cta(p, "See it on Amazon")}</div>'
+                  f'<div class="more"><a href="picks/{p["slug"]}.html">What to look for before you buy</a></div></div></div>')
+    return f"""
+<div class="gf" id="gf"><div class="wrap">
+<div class="gf-top"><button type="button" class="gf-back">&larr; Back</button><div class="gf-progress" aria-hidden="true"><i></i></div></div>
+{steps}
+<div class="gf-step gf-results" aria-live="polite">
+<div class="kicker" style="display:inline-block;background:var(--lime);color:var(--navy);font-weight:700;font-size:.78rem;padding:4px 10px;border-radius:99px;text-transform:uppercase;letter-spacing:.06em">Your matches</div>
+<h1>We found their gift.</h1><p class="gf-sub gf-sum" style="margin:0"></p>
+<p class="gf-nojs gf-sub">Every pick is below. Turn on JavaScript to get your top 3 matches.</p>
+<div class="gf-match">{cards}</div>
+<div class="gf-actions"><button type="button" class="btn btn-ghost gf-restart">&#8635; Start over</button><button type="button" class="btn btn-ghost gf-share">Share these picks</button><a class="btn btn-ghost" href="index.html#latest">See every pick</a></div>
+<p class="gf-note">{DISCLOSURE} Paid links. Prices and availability are shown on Amazon and may change.</p>
+</div>
+<noscript><style>.gf-step{{display:none}}.gf-results{{display:block}}.gf-back,.gf-progress,.gf-actions button{{display:none}}</style></noscript>
+</div></div>
+<script>{FINDER_JS}</script>
+"""
 
 
 def build():
@@ -156,9 +325,10 @@ def build():
 <span class="kicker">Updated {e(cfg['updated'])}</span>
 <h1>Sports gear and gift ideas that are actually worth it.</h1>
 <p>We follow what athletes, gym-goers and sports fans are searching for, then pick the gear that fits – from pickleball and golf to home workouts and winter game days.</p>
+<div class="ctas"><a class="btn btn-lime" href="gift-finder.html">Find their gift in 3 taps &rarr;</a><a class="btn btn-ghost" href="#latest">Browse every pick</a></div>
 </div></div>
 <section><div class="wrap"><h2>Browse by sport</h2><div class="grid">{catcards}</div></div></section>
-<section style="padding-top:0"><div class="wrap"><h2>Latest picks</h2><div class="grid">{''.join(product_card(p, '') for p in reversed(products))}</div></div></section>
+<section style="padding-top:0" id="latest"><div class="wrap"><h2>Latest picks</h2><div class="grid">{''.join(product_card(p, '') for p in reversed(products))}</div></div></section>
 <section style="padding-top:0"><div class="wrap"><div class="callout"><strong>How we pick:</strong> we start with what people are searching for right now, look at what's popular and well-reviewed, and explain who each item is for and what to check before you buy. Prices and availability change often, so always confirm the details on Amazon.</div></div></section>
 """
     write("index.html", layout(f"{cfg['site_name']} – {cfg['tagline']}", home, ""))
@@ -170,7 +340,8 @@ def build():
 <div class="hero" style="padding:44px 0 48px"><div class="wrap">
 <span class="kicker">{c['icon']} {e(c['name'])}</span>
 <h1>{e(c['name'])} picks</h1><p>{e(c['blurb'])}</p></div></div>
-<section><div class="wrap"><div class="grid">{''.join(product_card(p, '../') for p in items)}</div></div></section>
+<section><div class="wrap"><div class="grid">{''.join(product_card(p, '../') for p in items)}</div>
+<div style="margin-top:28px">{finder_band('../', CAT_FOR.get(c['slug'], ''), f"Not sure which {c['name'].lower()} pick fits?")}</div></div></section>
 """
         write(f"category/{c['slug']}.html", layout(f"{c['name']} gear and gift ideas – {cfg['site_name']}", body, "../", c["blurb"]))
 
@@ -206,10 +377,14 @@ def build():
 <div class="note">Paid link. Price and availability are shown on Amazon and may change.</div></div>
 </aside>
 </div>
+<section style="padding-top:0">{finder_band('../', finder_tags(p)['for'][0], 'Not quite right for them?')}</section>
 <section style="padding-top:0"><h2>More picks</h2><div class="grid">{''.join(product_card(r, '../') for r in related)}</div></section>
 </div>
 """
         write(f"picks/{p['slug']}.html", layout(f"{p['headline']} – {cfg['site_name']}", body, "../", p["summary"][:155]))
+
+    write("gift-finder.html", layout(f"Gift Finder: the right sports gift in 3 taps – {cfg['site_name']}",
+                                     finder_page(), "", "Answer 3 quick questions and get matched with sports gifts they'll actually use."))
 
     # Static pages
     email = e(cfg["contact_email"])
@@ -257,7 +432,7 @@ def build():
     robots = "User-agent: *\nAllow: /\n"
     base = cfg.get("site_url", "").rstrip("/")
     if base:
-        urls = ["index.html", "about.html", "disclosure.html", "privacy.html", "contact.html"]
+        urls = ["index.html", "gift-finder.html", "about.html", "disclosure.html", "privacy.html", "contact.html"]
         urls += [f"category/{c['slug']}.html" for c in data["categories"]]
         urls += [f"picks/{p['slug']}.html" for p in products]
         sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

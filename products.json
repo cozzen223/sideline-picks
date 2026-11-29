@@ -53,7 +53,18 @@
       ],
       "season": "Gift now, peak use January",
       "hook": "Level Up Your Daily Walk",
-      "board": "New Year Fitness"
+      "board": "New Year Fitness",
+      "finder": {
+        "for": [
+          "gym",
+          "everyday"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular"
+        ]
+      }
     },
     {
       "slug": "under-desk-walking-pad",
@@ -76,7 +87,18 @@
       ],
       "season": "Peak demand in January",
       "hook": "10K Steps Without Leaving Your Desk",
-      "board": "New Year Fitness"
+      "board": "New Year Fitness",
+      "finder": {
+        "for": [
+          "gym",
+          "everyday"
+        ],
+        "size": "big",
+        "level": [
+          "new",
+          "regular"
+        ]
+      }
     },
     {
       "slug": "adjustable-dumbbell-set",
@@ -98,7 +120,18 @@
         "Whether a stand is included or sold separately"
       ],
       "season": "Gift now, peak use January",
-      "board": "Home Gym Ideas"
+      "board": "Home Gym Ideas",
+      "finder": {
+        "for": [
+          "gym"
+        ],
+        "size": "big",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
     },
     {
       "slug": "resistance-band-set",
@@ -120,7 +153,18 @@
         "A carry bag for storage"
       ],
       "season": "Stocking stuffer now, use all year",
-      "board": "Stocking Stuffers for Sports Lovers"
+      "board": "Stocking Stuffers for Sports Lovers",
+      "finder": {
+        "for": [
+          "gym",
+          "everyday"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular"
+        ]
+      }
     },
     {
       "slug": "magnetic-rowing-machine",
@@ -142,7 +186,17 @@
         "Folding or upright storage if space is tight"
       ],
       "season": "Peak demand January–February",
-      "board": "Home Gym Ideas"
+      "board": "Home Gym Ideas",
+      "finder": {
+        "for": [
+          "gym"
+        ],
+        "size": "big",
+        "level": [
+          "regular",
+          "serious"
+        ]
+      }
     },
     {
       "slug": "pickleball-paddle-set",
@@ -165,7 +219,16 @@
       ],
       "season": "Gift season through December 24",
       "hook": "The Pickleball Gift for New Players",
-      "board": "Pickleball Gear & Gifts"
+      "board": "Pickleball Gear & Gifts",
+      "finder": {
+        "for": [
+          "pickleball"
+        ],
+        "size": "big",
+        "level": [
+          "new"
+        ]
+      }
     },
     {
       "slug": "outdoor-pickleballs-12-pack",
@@ -187,7 +250,17 @@
       ],
       "season": "Stocking stuffer, December",
       "hook": "The Stocking Stuffer Every Pickleball Player Uses",
-      "board": "Stocking Stuffers for Sports Lovers"
+      "board": "Stocking Stuffers for Sports Lovers",
+      "finder": {
+        "for": [
+          "pickleball"
+        ],
+        "size": "small",
+        "level": [
+          "regular",
+          "serious"
+        ]
+      }
     },
     {
       "slug": "pickleball-backpack",
@@ -210,7 +283,17 @@
       ],
       "season": "Gift season through December 24",
       "hook": "The Pickleball Bag Upgrade They Want",
-      "board": "Pickleball Gear & Gifts"
+      "board": "Pickleball Gear & Gifts",
+      "finder": {
+        "for": [
+          "pickleball"
+        ],
+        "size": "everyday",
+        "level": [
+          "regular",
+          "serious"
+        ]
+      }
     },
     {
       "slug": "cooling-towels-4-pack",
@@ -232,7 +315,20 @@
         "Machine-washable fabric"
       ],
       "season": "Best April–August",
-      "board": "Pickleball Gear & Gifts"
+      "board": "Pickleball Gear & Gifts",
+      "finder": {
+        "for": [
+          "pickleball",
+          "golf",
+          "everyday"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
     },
     {
       "slug": "premium-golf-balls",
@@ -254,7 +350,17 @@
       ],
       "season": "Gift season and Father's Day",
       "hook": "Golf Gifts He'll Actually Use",
-      "board": "Golf Gifts"
+      "board": "Golf Gifts",
+      "finder": {
+        "for": [
+          "golf"
+        ],
+        "size": "small",
+        "level": [
+          "regular",
+          "serious"
+        ]
+      }
     },
     {
       "slug": "indoor-putting-green",
@@ -277,7 +383,18 @@
       ],
       "season": "Gift season through winter",
       "hook": "Keep Your Putting Sharp All Winter",
-      "board": "Golf Gifts"
+      "board": "Golf Gifts",
+      "finder": {
+        "for": [
+          "golf"
+        ],
+        "size": "big",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
     },
     {
       "slug": "adjustable-roller-skates",
@@ -300,7 +417,17 @@
       ],
       "season": "Gift season through December 24",
       "hook": "The Retro Gift Everyone's Searching For",
-      "board": "Gifts for Active People"
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "kids"
+        ],
+        "size": "big",
+        "level": [
+          "new",
+          "regular"
+        ]
+      }
     },
     {
       "slug": "nike-v5-rnr",
@@ -321,7 +448,19 @@
         "Return policy in case the size is off"
       ],
       "season": "Trending now",
-      "board": "Gifts for Active People"
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "everyday",
+          "kids"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
     },
     {
       "slug": "owala-freesip-water-bottle",
@@ -343,7 +482,21 @@
       ],
       "season": "Year-round",
       "hook": "The Water Bottle Everyone Wants",
-      "board": "Gifts for Active People"
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "gym",
+          "everyday",
+          "pickleball",
+          "kids"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
     },
     {
       "slug": "under-armour-duffle-bag",
@@ -366,7 +519,18 @@
       ],
       "season": "Gift season and back-to-school",
       "hook": "The Gym Bag Gift That Lasts for Years",
-      "board": "Gifts for Active People"
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "gym",
+          "everyday"
+        ],
+        "size": "everyday",
+        "level": [
+          "regular",
+          "serious"
+        ]
+      }
     },
     {
       "slug": "hand-warmers-bulk-pack",
@@ -388,7 +552,19 @@
       ],
       "season": "December–February",
       "hook": "The Game-Day Stocking Stuffer",
-      "board": "Stocking Stuffers for Sports Lovers"
+      "board": "Stocking Stuffers for Sports Lovers",
+      "finder": {
+        "for": [
+          "winter",
+          "everyday"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
     },
     {
       "slug": "ski-mug",
@@ -410,7 +586,17 @@
       ],
       "season": "December–February",
       "hook": "The Cozy Après-Ski Gift",
-      "board": "Stocking Stuffers for Sports Lovers"
+      "board": "Stocking Stuffers for Sports Lovers",
+      "finder": {
+        "for": [
+          "winter"
+        ],
+        "size": "small",
+        "level": [
+          "regular",
+          "serious"
+        ]
+      }
     }
   ]
 }
