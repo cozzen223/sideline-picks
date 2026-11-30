@@ -113,6 +113,44 @@ class BuildTest(unittest.TestCase):
         for c in self.data["categories"]:
             self.assertIn(f"/category/{c['slug']}.html</loc>", sitemap)
 
+    def test_shopper_details_are_valid(self):
+        import json
+        details = json.loads((ROOT / "details.json").read_text())
+        slugs = {p["slug"] for p in self.data["products"]}
+        self.assertEqual(set(details["products"]) - slugs, set(), "details for a product that doesn't exist")
+        for slug, d in details["products"].items():
+            with self.subTest(product=slug):
+                for other, _ in d.get("alts", []):
+                    self.assertIn(other, slugs)
+                    self.assertNotEqual(other, slug)
+                for other in d.get("pairs", []):
+                    self.assertIn(other, slugs)
+                for q, a in d.get("faq", []):
+                    self.assertTrue(q.strip() and a.strip())
+                text = json.dumps(d).lower()
+                for banned in ("$", "stars", "rated 4", "rated 5", "best seller"):
+                    self.assertNotIn(banned, text, "no prices or ratings in shopper details")
+
+    def test_product_pages_show_details_and_faq_schema(self):
+        import json
+        details = json.loads((ROOT / "details.json").read_text())["products"]
+        for slug, d in details.items():
+            page = (self.out / "picks" / f"{slug}.html").read_text(encoding="utf-8")
+            with self.subTest(product=slug):
+                if d.get("specs"):
+                    self.assertIn('id="specs"', page)
+                if d.get("faq"):
+                    self.assertIn('"FAQPage"', page)
+
+    def test_category_pages_have_filters_and_compare_table(self):
+        for c in self.data["categories"]:
+            page = (self.out / "category" / f"{c['slug']}.html").read_text(encoding="utf-8")
+            with self.subTest(category=c["slug"]):
+                self.assertIn('class="shop-tools"', page)
+                self.assertIn('table class="cmp" data-for=', page)
+                n = sum(p["category"] == c["slug"] for p in self.data["products"])
+                self.assertEqual(page.count('<tr data-size='), n, "compare table should list every pick")
+
 
 if __name__ == "__main__":
     unittest.main()

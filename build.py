@@ -375,13 +375,13 @@ def art(slug, c, prefix, eager=False):
 SAVE_ICON = ('<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.3-5.4s-.3-.7-.3-1.6c0-1.5.9-2.7 2-2.7.9 0 1.4.7 1.4 1.6 0 1-.6 2.4-.9 3.7-.3 1.1.6 2 1.7 2 2 0 3.5-2.1 3.5-5.2 0-2.7-2-4.6-4.8-4.6-3.3 0-5.2 2.5-5.2 5 0 1 .4 2.1.9 2.7l.1.4-.3 1.4c0 .2-.2.3-.4.2-1.5-.7-2.4-2.8-2.4-4.6 0-3.7 2.7-7.2 7.9-7.2 4.1 0 7.3 3 7.3 6.9 0 4.1-2.6 7.4-6.2 7.4-1.2 0-2.4-.6-2.8-1.4l-.7 2.9c-.3 1-1 2.3-1.5 3.1A10 10 0 1 0 12 2z"/></svg>')
 
 
-def board_card(p, prefix):
+def board_card(p, prefix, order=0):
     c = cats[p["category"]]
     page = f"picks/{p['slug']}.html"
     save = (f'<a class="save" href="{e(save_url(page, p["slug"], p["headline"]))}" target="_blank" rel="noopener" '
             f'aria-label="Save {e(p["name"])} to Pinterest">{SAVE_ICON}Save</a>') if pin_image_url(p["slug"]) else ""
     tags = " ".join(s["key"] for s in data.get("seasons", []) if boosted(p, s))
-    return (f'<div class="pinc" data-seasons="{tags}"><div class="pinc-art"><a href="{prefix}{page}" tabindex="-1" aria-hidden="true">{art(p["slug"], c, prefix)}</a>{heart(p, label=False)}'
+    return (f'<div class="pinc" data-seasons="{tags}" {shop_attrs(p, order)}><div class="pinc-art"><a href="{prefix}{page}" tabindex="-1" aria-hidden="true">{art(p["slug"], c, prefix)}</a>{heart(p, label=False)}'
             f'<div class="pinc-over">{save}'
             f'<a class="shop" href="{e(amazon_url(p))}" target="_blank" rel="sponsored nofollow noopener">Amazon &rarr;</a></div></div>'
             f'<a class="pinc-body" href="{prefix}{page}"><span class="cat">{c["icon"]} {e(c["name"])}</span>'
@@ -397,8 +397,9 @@ def finder_card(prefix):
             f'<h3>Stuck? Get matched in 3 taps</h3><span class="when">Takes about 10 seconds</span></a></div>')
 
 
-def board(items, prefix, finder=True):
-    return f'<div class="board">{finder_card(prefix) if finder else ""}{"".join(board_card(p, prefix) for p in items)}</div>'
+def board(items, prefix, finder=True, bid=""):
+    idattr = f' id="{bid}"' if bid else ""
+    return f'<div class="board"{idattr}>{finder_card(prefix) if finder else ""}{"".join(board_card(p, prefix, i) for i, p in enumerate(items))}</div>'
 
 
 def finder_band(prefix, preset="", text="Shopping for someone else?"):
@@ -794,12 +795,202 @@ if(board){var cards=[].slice.call(board.children),fixed=cards.filter(function(x)
 """
 
 
+# ---- Shopper details: key specs, fit, who should skip it, comparisons and FAQs (details.json) ----
+_DETAILS = json.loads((ROOT / "details.json").read_text()) if (ROOT / "details.json").exists() else {}
+PDETAILS = _DETAILS.get("products", {})
+CDETAILS = _DETAILS.get("categories", {})
+by_slug = {p["slug"]: p for p in products}
+LEVEL_LABEL = {"new": "Beginner", "regular": "Regular", "serious": "Serious"}
+SIZE_ORDER = {"small": 0, "everyday": 1, "big": 2}
+
+
+def level_text(p):
+    lv = finder_tags(p)["level"]
+    if len(lv) == 3:
+        return "All levels"
+    return " to ".join([LEVEL_LABEL[lv[0]], LEVEL_LABEL[lv[-1]]]) if len(lv) > 1 else LEVEL_LABEL[lv[0]]
+
+
+def size_text(p):
+    return SIZE_LABEL.get(finder_tags(p)["size"], "Everyday essential")
+
+
+def shop_attrs(p, order):
+    """Data attributes the listing filters and sorting read."""
+    t = finder_tags(p)
+    return (f'data-size="{t["size"]}" data-level="{" ".join(t["level"])}" data-cat="{p["category"]}" '
+            f'data-name="{e(p["name"].lower())}" data-order="{order}"')
+
+
+def jsonld(obj):
+    return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+
+
+def faq_block(faqs, heading="Questions shoppers ask"):
+    if not faqs:
+        return ""
+    items = "".join(f'<details class="faq-q"><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in faqs)
+    schema = jsonld({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]})
+    return f'<h2 id="faq">{e(heading)}</h2><div class="faq">{items}</div>{schema}'
+
+
+def crumbs_ld(trail):
+    base = cfg.get("site_url", "").rstrip("/")
+    if not base:
+        return ""
+    return jsonld({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i, "name": n, "item": f"{base}/{u}"} for i, (n, u) in enumerate(trail, 1)]})
+
+
+def glance(p):
+    c = cats[p["category"]]
+    rows = [("Best for", p["who"][0]), ("Gift type", size_text(p)), ("Skill level", level_text(p)),
+            ("Sport", f'{c["icon"]} {c["name"]}'), ("When to buy", p["season"])]
+    return '<dl class="glance">' + "".join(f'<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>' for k, v in rows) + "</dl>"
+
+
+def compare_table(rows, prefix, current="", caption=""):
+    """rows: list of (product, note). Same columns on product and category pages."""
+    head = "<th>Pick</th><th>Best for</th><th>Gift type</th><th>Level</th>" + ("<th>Why pick it</th>" if any(n for _, n in rows) else "<th>When to buy</th>")
+    body = ""
+    for i, (r, note) in enumerate(rows):
+        here = r["slug"] == current
+        name = f'<strong>{e(r["name"])}</strong> <span class="cmp-here">This pick</span>' if here else \
+            f'<a href="{prefix}picks/{r["slug"]}.html"><strong>{e(r["name"])}</strong></a>'
+        last = e(note) if any(n for _, n in rows) else e(r["season"])
+        body += (f'<tr {shop_attrs(r, i)}{" class=here" if here else ""}><th scope="row">{name}</th><td>{e(r["who"][0])}</td>'
+                 f'<td>{e(size_text(r))}</td><td>{e(level_text(r))}</td><td>{last}</td></tr>')
+    cap = f"<caption>{e(caption)}</caption>" if caption else ""
+    return f'<div class="cmp-wrap"><table class="cmp">{cap}<thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
+
+
+def shop_tools(target, items, sports=False):
+    """Filter chips and a sort menu for a board. Works without JS (everything just shows)."""
+    def group(key, label, opts):
+        btns = "".join(f'<button type="button" class="chip{" on" if v == "" else ""}" data-f="{key}" data-v="{v}" aria-pressed="{"true" if v == "" else "false"}">{e(t)}</button>'
+                       for v, t in opts)
+        return f'<div class="chips" role="group" aria-label="{e(label)}"><span class="chips-l">{e(label)}</span>{btns}</div>'
+    have = {finder_tags(p)["size"] for p in items}
+    sizes = [("", "Any")] + [(k, {"small": "Stocking stuffers", "everyday": "Everyday", "big": "Big gifts"}[k]) for k in SIZE_ORDER if k in have]
+    out = group("size", "Gift type", sizes)
+    out += group("level", "Level", [("", "Any"), ("new", "Beginner"), ("regular", "Regular"), ("serious", "Serious")])
+    if sports:
+        out += group("cat", "Sport", [("", "All")] + [(c["slug"], c["name"]) for c in data["categories"]])
+    sort = ('<label class="sortby"><span>Sort</span><select data-sort>'
+            '<option value="order">Our picks</option><option value="name">Name A to Z</option>'
+            '<option value="small">Smallest gifts first</option><option value="big">Biggest gifts first</option></select></label>')
+    return (f'<div class="shop-tools" data-target="{target}">{out}<div class="tools-foot">{sort}'
+            f'<span class="shown" aria-live="polite">{len(items)} picks</span>'
+            f'<button type="button" class="reset" hidden>Clear filters</button></div></div>'
+            f'<p class="no-match" data-for="{target}" hidden>Nothing matches all of those. <button type="button" class="reset">Clear filters</button></p>')
+
+
+FILTER_JS = r"""
+(function(){
+[].forEach.call(document.querySelectorAll('.shop-tools'),function(tools){
+ var id=tools.dataset.target,board=document.getElementById(id);if(!board)return;
+ var table=document.querySelector('table[data-for="'+id+'"] tbody'),none=document.querySelector('.no-match[data-for="'+id+'"]');
+ var cards=[].slice.call(board.querySelectorAll('[data-order]')),rows=table?[].slice.call(table.querySelectorAll('tr')):[];
+ cards.forEach(function(c,i){c.dataset.dom=i;});
+ var lead=[].slice.call(board.children).filter(function(c){return !c.dataset.order;});
+ var st={size:'',level:'',cat:''},sort='order',total=cards.length,shown=tools.querySelector('.shown'),sel=tools.querySelector('[data-sort]');
+ var SZ={small:0,everyday:1,big:2};
+ function ok(x){return (!st.size||x.dataset.size===st.size)&&(!st.level||x.dataset.level.split(' ').indexOf(st.level)>-1)&&(!st.cat||x.dataset.cat===st.cat);}
+ function cmp(a,b){if(sort==='name')return a.dataset.name<b.dataset.name?-1:1;
+  if(sort==='small'||sort==='big'){var d=SZ[a.dataset.size]-SZ[b.dataset.size];if(d)return sort==='small'?d:-d;}
+  return a.dataset.dom-b.dataset.dom;}
+ function apply(push){var n=0,any=st.size||st.level||st.cat;
+  cards.slice().sort(cmp).forEach(function(c){var v=ok(c);c.hidden=!v;if(v)n++;board.appendChild(c);});
+  lead.forEach(function(c){c.hidden=!!any||sort!=='order';});
+  if(table){rows.slice().sort(cmp).forEach(function(r){r.hidden=!ok(r);table.appendChild(r);});}
+  shown.textContent=any?n+' of '+total+' picks':total+' picks';
+  [].forEach.call(document.querySelectorAll('.reset'),function(b){if(b.closest('.shop-tools')===tools)b.hidden=!any;});
+  if(none)none.hidden=n>0;
+  [].forEach.call(tools.querySelectorAll('.chip'),function(b){var on=st[b.dataset.f]===b.dataset.v;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);});
+  if(push){try{var q=new URLSearchParams(location.search);['size','level','cat'].forEach(function(k){st[k]?q.set(k,st[k]):q.delete(k);});
+   sort!=='order'?q.set('sort',sort):q.delete('sort');var s=q.toString();history.replaceState(null,'',location.pathname+(s?'?'+s:'')+location.hash);}catch(e){}}}
+ tools.addEventListener('click',function(ev){var b=ev.target.closest('.chip');if(b){st[b.dataset.f]=b.dataset.v;apply(true);}
+  if(ev.target.closest('.reset'))reset();});
+ function reset(){st={size:'',level:'',cat:''};apply(true);}
+ if(none)none.addEventListener('click',function(ev){if(ev.target.closest('.reset'))reset();});
+ sel.addEventListener('change',function(){sort=sel.value;apply(true);});
+ var q=new URLSearchParams(location.search);
+ ['size','level','cat'].forEach(function(k){var v=q.get(k);if(v&&tools.querySelector('.chip[data-f="'+k+'"][data-v="'+v+'"]'))st[k]=v;});
+ if(q.get('sort')&&sel.querySelector('option[value="'+q.get('sort')+'"]')){sort=q.get('sort');sel.value=sort;}
+ tools.classList.add('live');apply(false);
+});
+})();
+"""
+
+DETAIL_CSS = """
+.post>article,.post>aside{min-width:0}
+.glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:10px;margin:18px 0 6px;padding:0}
+.glance div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.glance dt{font-size:.72rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:700}
+.glance dd{margin:2px 0 0;font-weight:600;font-size:.93rem;line-height:1.35}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.jump a{font-size:.85rem;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:5px 12px}
+.jump a:hover{border-color:var(--accent)}
+.post h2{scroll-margin-top:16px}
+.specs{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:.95rem}
+.specs th,.specs td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid var(--line)}
+.specs tr:last-child th,.specs tr:last-child td{border-bottom:0}
+.specs th{width:34%;font-weight:700;background:var(--bg)}
+.small-note{font-size:.82rem;color:var(--muted);margin:8px 0 0}
+.skip{list-style:none;padding:0 !important}
+.skip li{position:relative;padding-left:28px}
+.skip li:before{content:"\\2715";position:absolute;left:4px;top:0;color:#c0392b;font-weight:800}
+.protip{background:#f3fbe3;border:1px solid #d8efa8;border-radius:12px;padding:12px 16px;margin:22px 0 0}
+.protip strong{display:block;font-size:.75rem;text-transform:uppercase;letter-spacing:.07em;color:#3d5a0a}
+.cmp-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.cmp{width:100%;border-collapse:collapse;font-size:.92rem;min-width:620px}
+.cmp caption{text-align:left;padding:10px 14px 0;color:var(--muted);font-size:.85rem}
+.cmp th,.cmp td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid var(--line)}
+.cmp thead th{font-size:.72rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);background:var(--bg)}
+.cmp tbody tr:last-child th,.cmp tbody tr:last-child td{border-bottom:0}
+.cmp tbody th{font-weight:400;min-width:160px}.cmp a{text-decoration:none}.cmp a:hover strong{text-decoration:underline}
+.cmp tr.here{background:#fff8f3}.cmp tr[hidden]{display:none}
+.cmp-here{display:inline-block;background:var(--accent);color:#fff;font-size:.68rem;font-weight:800;border-radius:99px;padding:1px 7px;margin-left:4px;text-transform:uppercase;letter-spacing:.04em}
+.faq{display:grid;gap:10px}
+.faq-q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 16px}
+.faq-q summary{cursor:pointer;font-weight:700;padding:12px 0;list-style:none;position:relative;padding-right:26px}
+.faq-q summary::-webkit-details-marker{display:none}
+.faq-q summary:after{content:"+";position:absolute;right:0;top:9px;font-size:1.3rem;color:var(--accent)}
+.faq-q[open] summary:after{content:"\\2212"}
+.faq-q p{margin:0 0 14px;color:var(--ink)}
+.choose{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));margin:0;padding:0;list-style:none}
+.choose li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.choose strong{display:block;margin-bottom:2px}
+.choose span{color:var(--muted);font-size:.93rem}
+.shop-tools{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin:0 0 20px;display:none}
+.shop-tools.live{display:block}
+.chips{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:4px 0}
+.chips-l{font-size:.72rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:700;min-width:74px}
+.chip{font:inherit;font-size:.86rem;cursor:pointer;background:var(--bg);border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:5px 12px}
+.chip:hover{border-color:var(--ink)}
+.chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.tools-foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:8px;padding-top:10px;border-top:1px solid var(--line)}
+.sortby{display:flex;align-items:center;gap:8px;font-size:.86rem}
+.sortby span{font-size:.72rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:700}
+.sortby select{font:inherit;font-size:.9rem;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
+.shown{color:var(--muted);font-size:.88rem}
+.reset,.no-match .reset{font:inherit;font-size:.86rem;background:none;border:0;color:var(--accent);font-weight:700;cursor:pointer;padding:0;margin-left:auto}
+.no-match{background:var(--card);border:2px dashed var(--line);border-radius:14px;padding:16px;text-align:center}
+.no-match .reset{margin:0 0 0 6px}
+.board>[hidden]{display:none}
+.cat-count{display:inline-block;margin-top:14px;color:#cdd6e4;font-size:.95rem}
+.cat-count b{color:#fff}
+@media(max-width:520px){.chips-l{min-width:100%}.glance{grid-template-columns:1fr 1fr}.specs th{width:40%}}
+"""
+
+
 def build():
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir()
-    (OUT / "style.css").write_text(CSS.strip() + "\n")
-    (OUT / "site.js").write_text(SITE_JS.strip() + "\n")
+    (OUT / "style.css").write_text(CSS.strip() + "\n" + DETAIL_CSS.strip() + "\n")
+    (OUT / "site.js").write_text(SITE_JS.strip() + "\n" + FILTER_JS.strip() + "\n")
     shutil.copytree(ROOT / "brand" / "out", OUT / "assets")
     if (ROOT / "pins").exists():
         # Publish only the pin images (Pinterest and the site load them). queue.json, the posting
@@ -817,7 +1008,7 @@ def build():
 {season_heroes()}
 <section><div class="wrap"><div class="board-head"><h2>Gift guides</h2><p>Quick lists for the person you're shopping for.</p></div>{guides_row('')}</div></section>
 <section style="padding-top:0"><div class="wrap"><h2>Browse by sport</h2><div class="grid">{catcards}</div></div></section>
-<section style="padding-top:0" id="latest"><div class="wrap"><div class="board-head"><h2>The board</h2><p>Every pick, Pinterest-style. Tap <b>Save</b> to pin it for later, or jump straight to Amazon.</p></div>{board(list(reversed(products)), '')}</div></section>
+<section style="padding-top:0" id="latest"><div class="wrap"><div class="board-head"><h2>The board</h2><p>Every pick, Pinterest-style. Filter by sport, gift type or level, tap <b>Save</b> to pin it, or jump straight to Amazon.</p></div>{shop_tools('all-picks', products, sports=True)}{board(list(reversed(products)), '', bid='all-picks')}</div></section>
 <script>{SEASON_JS}</script>
 <section style="padding-top:0"><div class="wrap"><div class="callout"><strong>How we pick:</strong> we start with what people are searching for right now, look at what's popular and well-reviewed, and explain who each item is for and what to check before you buy. Prices and availability change often, so always confirm the details on Amazon.</div></div></section>
 """
@@ -826,24 +1017,64 @@ def build():
     # Categories
     for c in data["categories"]:
         items = [p for p in products if p["category"] == c["slug"]]
+        cd = CDETAILS.get(c["slug"], {})
+        page = f"category/{c['slug']}.html"
+        choose = ("<section style=\"padding-bottom:0\"><div class=\"wrap\"><h2>How to choose " + e(cd.get("noun", c["name"].lower() + " gear")) + "</h2><ul class=\"choose\">"
+                  + "".join(f"<li><strong>{e(t)}</strong><span>{e(d)}</span></li>" for t, d in cd["choose"])
+                  + "</ul></div></section>") if cd.get("choose") else ""
+        bid = f"picks-{c['slug']}"
+        faq_html = (f'<section style="padding-top:0"><div class="wrap">'
+                    f'{faq_block(cd["faq"], c["name"] + " gift questions")}</div></section>') if cd.get("faq") else ""
+        table = compare_table([(p, "") for p in items], "../").replace('<table class="cmp">', f'<table class="cmp" data-for="{bid}">', 1)
         body = f"""
 <div class="hero" style="padding:44px 0 48px"><div class="wrap">
 <span class="kicker">{c['icon']} {e(c['name'])}</span>
-<h1>{e(c['name'])} picks</h1><p>{e(c['blurb'])}</p></div></div>
-<section><div class="wrap">{board(items, '../')}
+<h1>{e(c['name'])} picks</h1><p>{e(cd.get('intro', c['blurb']))}</p>
+<span class="cat-count"><b>{len(items)} picks</b> &middot; {sum(finder_tags(p)['size'] == 'small' for p in items)} stocking stuffers &middot; {sum(finder_tags(p)['size'] == 'big' for p in items)} big gifts</span></div></div>
+{choose}
+<section><div class="wrap"><div class="board-head"><h2>All {e(c['name'].lower())} picks</h2><p>Narrow it down by gift type or how into it they are.</p></div>
+{shop_tools(bid, items)}{board(items, '../', bid=bid)}
 <div style="margin-top:28px">{finder_band('../', CAT_FOR.get(c['slug'], ''), f"Not sure which {c['name'].lower()} pick fits?")}</div></div></section>
+<section style="padding-top:0"><div class="wrap"><h2 id="compare">Compare {e(c['name'].lower())} picks at a glance</h2>
+{table}
+<p class="small-note">Gift type and level are our guide to who each pick suits. Prices and availability are shown on Amazon and change often.</p></div></section>
+{faq_html}
+{crumbs_ld([("Home", "index.html"), (c["name"], page)])}
 """
-        write(f"category/{c['slug']}.html", layout(f"{c['name']} gear and gift ideas – {cfg['site_name']}", body, "../", c["blurb"],
-                                                    path=f"category/{c['slug']}.html"))
+        write(page, layout(f"{c['name']} gear and gift ideas – {cfg['site_name']}", body, "../", cd.get("intro", c["blurb"])[:155],
+                           path=page))
 
     # Products
     for p in products:
         c = cats[p["category"]]
-        side_save = (f'<a class="save" href="{e(save_url("picks/" + p["slug"] + ".html", p["slug"], p["headline"]))}" '
+        d = PDETAILS.get(p["slug"], {})
+        page = f"picks/{p['slug']}.html"
+        side_save = (f'<a class="save" href="{e(save_url(page, p["slug"], p["headline"]))}" '
                      f'target="_blank" rel="noopener">{SAVE_ICON}Save</a>') if pin_image_url(p["slug"]) else ""
-        related = [r for r in products if r["category"] == p["category"] and r["slug"] != p["slug"]][:3]
-        if len(related) < 3:
-            related += [r for r in products if r["category"] != p["category"]][: 3 - len(related)]
+        alts = [(by_slug[s_], why) for s_, why in d.get("alts", []) if s_ in by_slug]
+        pairs = [by_slug[s_] for s_ in d.get("pairs", []) if s_ in by_slug and s_ != p["slug"]][:3]
+        seen = {p["slug"]} | {r["slug"] for r in pairs} | {r["slug"] for r, _ in alts}
+        more = [r for r in products if r["category"] == p["category"] and r["slug"] not in seen][:4]
+        sections = []
+        if d.get("specs"):
+            sections.append(("specs", "Key details"))
+        if d.get("fit"):
+            sections.append(("fit", "Sizing and fit"))
+        if d.get("skip"):
+            sections.append(("skip", "Who should skip it"))
+        if alts:
+            sections.append(("compare", "How it compares"))
+        if d.get("faq"):
+            sections.append(("faq", "FAQ"))
+        jump = ('<nav class="jump" aria-label="On this page">' + "".join(f'<a href="#{k}">{e(t)}</a>' for k, t in sections) + "</nav>") if sections else ""
+        specs = (f'<h2 id="specs">Key details to compare</h2><table class="specs"><tbody>'
+                 + "".join(f'<tr><th scope="row">{e(k)}</th><td>{e(v)}</td></tr>' for k, v in d["specs"])
+                 + '</tbody></table><p class="small-note">Typical features for this kind of product. Models and listings vary, so confirm the details on Amazon before you order.</p>') if d.get("specs") else ""
+        fit = f'<h2 id="fit">Sizing and fit</h2><p>{e(d["fit"])}</p>' if d.get("fit") else ""
+        skip = (f'<h2 id="skip">Who should skip it</h2><ul class="skip">' + "".join(f"<li>{e(x)}</li>" for x in d["skip"]) + "</ul>") if d.get("skip") else ""
+        tip = f'<div class="protip"><strong>Pro tip</strong>{e(d["tip"])}</div>' if d.get("tip") else ""
+        compare = (f'<h2 id="compare">How it compares</h2><p>Not sure this is the one? Here\'s how it stacks up against similar picks.</p>'
+                   + compare_table([(p, "The pick on this page")] + alts, "../", current=p["slug"])) if alts else ""
         body = f"""
 <div class="wrap">
 <div class="crumbs"><a href="../index.html">Home</a> / <a href="../category/{c['slug']}.html">{e(c['name'])}</a> / {e(p['name'])}</div>
@@ -853,29 +1084,40 @@ def build():
 <div class="meta">{e(c['name'])} &middot; Updated {e(cfg['updated'])} &middot; By {e(cfg['owner_name'])}</div>
 <div class="callout">{DISCLOSURE} If you buy through the links on this page, we may earn a small commission at no extra cost to you.</div>
 <p class="lead">{e(p['summary'])}</p>
+{glance(p)}
 <div class="cta-row">{cta(p)}{heart(p, off="Add to my gift list", on="On your gift list")}</div>
+{jump}
 <h2>Who it's for</h2>
 <ul>{''.join(f'<li>{e(x)}</li>' for x in p['who'])}</ul>
+{skip}
 <h2>What to look for before you buy</h2>
 <ul>{''.join(f'<li>{e(x)}</li>' for x in p['look_for'])}</ul>
+{specs}
+{fit}
+{tip}
+{compare}
 <h2>When to buy</h2>
 <p>{e(p['season'])}. Prices and availability on Amazon change often, so check the current listing, reviews and return policy before you order.</p>
 {cta(p, 'See options on Amazon')}
+{faq_block(d.get('faq'))}
 </article>
 <aside class="side">
 <div class="side-art">{art(p['slug'], c, '../', eager=True)}{side_save}</div>
 <div class="inner"><h3>{e(p['name'])}</h3>
-<div class="meta" style="margin:0">{e(p['season'])}</div>
+<div class="meta" style="margin:0">{e(size_text(p))} &middot; {e(level_text(p))}</div>
 {cta(p)}{heart(p, off="Add to my gift list", on="On your gift list")}
 <div class="note">Paid link. Price and availability are shown on Amazon and may change.</div></div>
 </aside>
 </div>
 <section style="padding-top:0">{finder_band('../', finder_tags(p)['for'][0], 'Not quite right for them?')}</section>
-<section style="padding-top:0"><h2>More picks</h2>{board(related, '../', finder=False)}</section>
+{f'<section style="padding-top:0"><h2>Goes well with</h2><p class="small-note" style="margin:-12px 0 16px">Bundle one of these for a fuller gift.</p>{board(pairs, "../", finder=False)}</section>' if pairs else ''}
+<section style="padding-top:0"><h2>More {e(c['name'].lower())} picks</h2>{board(more or [r for r in products if r['slug'] not in seen][:4], '../', finder=False)}
+<p style="margin-top:18px"><a href="../category/{c['slug']}.html#compare">Compare all {e(c['name'].lower())} picks &rarr;</a></p></section>
 </div>
+{crumbs_ld([("Home", "index.html"), (c["name"], f"category/{c['slug']}.html"), (p["name"], page)])}
 """
-        write(f"picks/{p['slug']}.html", layout(f"{p['headline']} – {cfg['site_name']}", body, "../", p["summary"][:155],
-                                                 pin_image_url(p["slug"]), f"picks/{p['slug']}.html"))
+        write(page, layout(f"{p['headline']} – {cfg['site_name']}", body, "../", p["summary"][:155],
+                           pin_image_url(p["slug"]), page))
 
     for g in GUIDES:
         if len(guide_items(g)) < 3:

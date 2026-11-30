@@ -1,0 +1,4674 @@
+{
+ "_about": "Shopper details shown on product and category pages. Keys are product or category slugs. Write these from general product knowledge: no prices, star ratings or text copied from Amazon.",
+ "categories": {
+  "home-fitness": {
+   "intro": "Compact, practical gear for working out at home, from a first set of bands to a full rowing setup. Every pick says who it suits, how much room it needs and what to check before you buy.",
+   "noun": "home workout gear",
+   "choose": [
+    [
+     "Measure the space first",
+     "Rowers need about 8 to 9 ft of floor; dumbbells, bands and a mat fit almost anywhere. Check storage too, since gear that lives under a bed gets used less."
+    ],
+    [
+     "Match it to how they like to train",
+     "Weights and benches suit strength fans, rowers and walking pads suit cardio people, and bands or a TRX suit anyone who travels or likes body-weight work."
+    ],
+    [
+     "Buy adjustable when you can",
+     "Adjustable dumbbells, kettlebells and vests grow with them, so a beginner doesn't outgrow the gift in a month."
+    ],
+    [
+     "Think about noise and neighbors",
+     "Magnetic rowers and walking pads are quiet. Jump ropes, air rowers and dropped weights aren't, which matters in apartments."
+    ]
+   ],
+   "faq": [
+    [
+     "What's the best home gym gift for a beginner?",
+     "A resistance band set, a thick mat or an adjustable weighted vest. They're easy to start with, don't need much space and still work once they get fitter."
+    ],
+    [
+     "What home workout gear takes the least space?",
+     "Resistance bands, a TRX, a jump rope and an ab wheel all fit in a drawer. Adjustable dumbbells replace a whole rack."
+    ],
+    [
+     "When is the best time to buy home gym gear?",
+     "Late November and December for gifts. Demand spikes in early January with New Year goals, so popular items can sell out or ship slower then."
+    ]
+   ]
+  },
+  "pickleball": {
+   "intro": "Gear and gifts for the fastest-growing sport in the US, from first paddle sets to court-day essentials. We note which picks suit brand-new players and which are for regulars.",
+   "noun": "pickleball gear",
+   "choose": [
+    [
+     "Ask indoor or outdoor",
+     "Balls, shoes and even paddle wear differ. Outdoor balls are harder with smaller holes; indoor balls are softer and slower."
+    ],
+    [
+     "New players need a forgiving paddle",
+     "A starter set gets a group playing. Save premium carbon paddles for people who play every week."
+    ],
+    [
+     "Little extras win stockings",
+     "Overgrips, ball holders, eyewear and cooling towels are small, useful and easy to wrap."
+    ],
+    [
+     "Check approval if they play leagues",
+     "Look for USA Pickleball approval on paddles and balls used in organized play."
+    ]
+   ],
+   "faq": [
+    [
+     "What's a good pickleball gift for a beginner?",
+     "A paddle set with balls, so they can play with friends right away, or court shoes if they already borrow paddles."
+    ],
+    [
+     "What do serious pickleball players actually want?",
+     "A premium paddle, a proper pickleball bag, fresh balls of the type their club uses, and new overgrips."
+    ],
+    [
+     "Can you play pickleball in running shoes?",
+     "It's not ideal. Court shoes are built for side-to-side movement and reduce the risk of rolling an ankle."
+    ]
+   ]
+  },
+  "golf": {
+   "intro": "Golf gifts for the course and for the long months off it, from stocking stuffers to launch monitors. Each pick explains who it suits, from first-season golfers to low handicaps.",
+   "noun": "golf gifts",
+   "choose": [
+    [
+     "Ask what they already play",
+     "Golfers are particular about balls and gear. If you can find out their ball, you can't go wrong."
+    ],
+    [
+     "Rangefinder or GPS watch",
+     "A rangefinder gives an exact number to the flag; a watch gives quick front, middle and back yardages hands-free."
+    ],
+    [
+     "Winter practice is a big gift window",
+     "Putting mats, chipping nets, swing trainers and launch monitors keep them sharp until spring."
+    ],
+    [
+     "Small gifts get used every round",
+     "Towels, divot tools and headcovers are small and live in the bag all season."
+    ]
+   ],
+   "faq": [
+    [
+     "What's a good golf gift if I know nothing about golf?",
+     "A magnetic towel, a divot tool with a ball marker, or a fun headcover. They suit every golfer and don't depend on skill level."
+    ],
+    [
+     "Is a rangefinder or GPS watch better?",
+     "Rangefinders are more exact to the flag; watches are quicker and easier. Many golfers who walk prefer a watch."
+    ],
+    [
+     "What golf gear helps in winter?",
+     "An indoor putting green, a chipping net for the yard, a swing trainer, or a launch monitor for simulator practice."
+    ]
+   ]
+  },
+  "gear-and-gifts": {
+   "intro": "Everyday active-lifestyle gear and easy gifts for people who are always on the go, from bottles and bags to recovery tools.",
+   "noun": "everyday active gifts",
+   "choose": [
+    [
+     "Pick something they'll use daily",
+     "Water bottles, slides and bags get used every day, which makes them feel more personal than a one-off gadget."
+    ],
+    [
+     "Size matters for bottles and shoes",
+     "Check cup-holder fit for big bottles, and get a gift receipt for anything sized like sneakers or slides."
+    ],
+    [
+     "Recovery gifts suit busy athletes",
+     "Massage guns, compression boots and recovery slides help after hard days, at any fitness level."
+    ],
+    [
+     "Stocking stuffers that aren't junk",
+     "Hydration mixes, sneaker balls and trivia books are small and actually get used."
+    ]
+   ],
+   "faq": [
+    [
+     "What's a good gift for someone who's always at the gym?",
+     "A good water bottle, a duffle with a shoe pocket or a mini massage gun. They're used every session."
+    ],
+    [
+     "What sports gift works for anyone?",
+     "A quality insulated bottle or tumbler. Almost everyone uses one, whatever their sport."
+    ],
+    [
+     "Are recovery gifts good for beginners?",
+     "Yes. Slides and foam rollers suit everyone; bigger tools like compression massagers are better for people training a lot."
+    ]
+   ]
+  },
+  "winter-sports": {
+   "intro": "Warm gear for skiers, sledders and cold-weather sports fans, plus small comforts for long days in the stands.",
+   "noun": "winter gear",
+   "choose": [
+    [
+     "Layer from the skin out",
+     "A merino base layer and a neck gaiter keep people warmer than one heavy coat."
+    ],
+    [
+     "Heated gear needs charged batteries",
+     "Heated vests, gloves and socks run for hours, not days. Check if batteries come in the box and how they charge."
+    ],
+    [
+     "Fit is everything for warmth",
+     "Gloves and socks that are too tight cut circulation and feel colder. Use the size chart."
+    ],
+    [
+     "Small comforts for fans",
+     "Hand warmers, a stadium seat and a neck gaiter make cold games much more fun."
+    ]
+   ],
+   "faq": [
+    [
+     "What's the best winter gift for someone who's always cold?",
+     "Rechargeable heated gloves or a heated vest. For a smaller gift, a bulk pack of hand warmers."
+    ],
+    [
+     "Are heated clothes safe?",
+     "They're designed for regular use. Follow the charging instructions and remove batteries before washing."
+    ],
+    [
+     "What do skiers actually want?",
+     "Goggles that suit their light conditions, a good base layer, and something to dry boots overnight."
+    ]
+   ]
+  },
+  "running": {
+   "intro": "Running gear and gifts for new runners, daily milers and race-day regulars, from GPS watches to the small things that stop blisters.",
+   "noun": "running gear",
+   "choose": [
+    [
+     "Gear that solves a real problem",
+     "Chafing, bouncing phones, dark mornings and blisters all have a simple fix. Those gifts get used every run."
+    ],
+    [
+     "Safety for winter running",
+     "A reflective vest and headlamp matter more than speed gear when days are short."
+    ],
+    [
+     "A watch is the big gift",
+     "A GPS watch tracks pace and distance without a phone. Beginners benefit as much as racers."
+    ],
+    [
+     "Don't guess on shoes",
+     "Running shoes are personal. Socks, recovery slides and accessories are safer gift bets."
+    ]
+   ],
+   "faq": [
+    [
+     "What's a good gift for a new runner?",
+     "Good running socks, a running belt for the phone and anti-chafe balm. A GPS watch if you want to go big."
+    ],
+    [
+     "What do marathon runners want?",
+     "Energy gels they like, anti-chafe balm, a watch that tracks training, and recovery gear."
+    ],
+    [
+     "Is it safe to run with headphones?",
+     "Open-ear headphones like bone-conduction models let runners hear traffic while listening."
+    ]
+   ]
+  },
+  "team-sports": {
+   "intro": "Basketball, soccer, football and baseball gear for kids and athletes who play on a team, plus ways to practice at home.",
+   "noun": "team sports gear",
+   "choose": [
+    [
+     "Match the ball size to the league",
+     "Basketballs, soccer balls and footballs come in youth sizes. Check what their league uses."
+    ],
+    [
+     "Practice at home",
+     "Nets, goals and agility ladders let them practice skills between team sessions."
+    ],
+    [
+     "Indoor vs outdoor",
+     "Indoor basketballs wear out fast on asphalt. Pick the right ball for where they play."
+    ],
+    [
+     "Kids grow fast",
+     "Avoid sized gear unless you know the current size. Balls and training tools are safer bets."
+    ]
+   ],
+   "faq": [
+    [
+     "What size basketball for kids?",
+     "Size 7 for boys about 12 and up and men; size 6 for women, girls 12 and up and boys about 9 to 11; size 5 for younger kids. Leagues list the size they use."
+    ],
+    [
+     "What's a good gift for a soccer player?",
+     "A match-quality ball in the right size or pop-up goals for backyard games."
+    ],
+    [
+     "What helps young athletes improve?",
+     "Practice tools they can use alone, like a hitting net, agility ladder or a good ball."
+    ]
+   ]
+  },
+  "outdoors": {
+   "intro": "Hiking, camping and road-trip gear for people who love time outside, from trail socks to camp chairs.",
+   "noun": "outdoor gear",
+   "choose": [
+    [
+     "Think about how they get outside",
+     "Day hikers need light, packable gear. Car campers can go bigger and comfier."
+    ],
+    [
+     "Safety and comfort first",
+     "A headlamp, water filter and good socks make every trip better."
+    ],
+    [
+     "Check weight and pack size",
+     "For backpackers, every ounce counts. Check how small gear packs down."
+    ],
+    [
+     "Gifts that last",
+     "Some outdoor brands offer long warranties or guarantees, which makes them great gifts."
+    ]
+   ],
+   "faq": [
+    [
+     "What's a good gift for a hiker?",
+     "Merino hiking socks, trekking poles or a rechargeable headlamp."
+    ],
+    [
+     "What's a good camping gift?",
+     "A hammock, camp chair or water filter."
+    ],
+    [
+     "What gear is good for emergency kits?",
+     "A personal water filter and a headlamp."
+    ]
+   ]
+  }
+ },
+ "products": {
+  "adjustable-weighted-vest": {
+   "specs": [
+    [
+     "Weight range",
+     "Adjustable vests usually start around 10 lb and go up to 20 to 40 lb in small blocks or bags"
+    ],
+    [
+     "Fit style",
+     "Plate-carrier style sits high and tight; full-wrap styles spread weight around the torso"
+    ],
+    [
+     "Closure",
+     "Side straps or a front buckle plus hook-and-loop wrap"
+    ],
+    [
+     "Care",
+     "Weights come out so the shell can be hand washed"
+    ]
+   ],
+   "fit": "A walking vest should sit snug on the upper torso without bouncing, and it shouldn't press on the lower back. Start with about 5 to 10 percent of body weight and build up over a few weeks. If you're between sizes, pick the one with more strap adjustment rather than the bigger shell.",
+   "skip": [
+    "They have back, neck or joint problems and haven't checked with a doctor",
+    "They want weight for running; a walking vest isn't built for the bounce"
+   ],
+   "tip": "Wear it on flat, familiar routes for the first two weeks. Hills add a lot of load fast.",
+   "alts": [
+    [
+     "rucking-backpack",
+     "Pick this if they'd rather carry weight in a pack they can also use for errands and hikes"
+    ]
+   ],
+   "pairs": [
+    "fitness-tracker",
+    "running-socks",
+    "owala-freesip-water-bottle"
+   ],
+   "faq": [
+    [
+     "How heavy should a beginner's vest be?",
+     "Most coaches suggest starting around 5 to 10 percent of body weight and adding a little at a time once walks feel easy."
+    ],
+    [
+     "Can you wear a weighted vest every day?",
+     "Many people walk with one several times a week. Taking easy days without it gives the back and joints a break."
+    ],
+    [
+     "Is a weighted vest good for strength workouts too?",
+     "Yes. It adds load to push-ups, squats, lunges and step-ups, which is why adjustable vests suit home workouts."
+    ]
+   ]
+  },
+  "under-desk-walking-pad": {
+   "specs": [
+    [
+     "Speed",
+     "Most walking pads top out around 3 to 4 mph; a few fold out a rail for slow jogging"
+    ],
+    [
+     "Deck size",
+     "Compact decks are about 15 to 17 in wide and 40 in long; wider decks feel steadier"
+    ],
+    [
+     "Height",
+     "Usually 5 to 7 in tall, low enough to slide under a bed or sofa"
+    ],
+    [
+     "Controls",
+     "Remote, app or both"
+    ],
+    [
+     "Noise",
+     "Quieter motors matter if they take calls while walking"
+    ]
+   ],
+   "fit": "Check the user weight limit and the deck length against the walker's stride. Taller walkers (over about 6 ft) do better on a longer, wider deck. For desk use it needs a standing desk or a desk riser, since a seated desk is too low.",
+   "skip": [
+    "They want to run; walking pads are built for walking speeds",
+    "They don't have a standing desk or room to store it flat"
+   ],
+   "tip": "Start at a slow speed like 1.5 to 2 mph while typing. Faster speeds make it hard to use a mouse.",
+   "alts": [
+    [
+     "magnetic-rowing-machine",
+     "Pick this if they want a full-body workout rather than steps while they work"
+    ],
+    [
+     "adjustable-weighted-vest",
+     "Pick this for a much smaller gift that makes their usual walks harder"
+    ]
+   ],
+   "pairs": [
+    "fitness-tracker",
+    "oofos-recovery-slides",
+    "insulated-tumbler-40-oz"
+   ],
+   "faq": [
+    [
+     "Do you need a standing desk to use a walking pad?",
+     "For working while walking, yes, or a desk riser. Without one it's still useful as a compact treadmill for walks while watching TV."
+    ],
+    [
+     "Are walking pads loud?",
+     "They're quieter than full treadmills, but they still hum. On upper floors a mat underneath helps."
+    ],
+    [
+     "How much room does a walking pad need?",
+     "Roughly the size of a yoga mat while in use, plus clearance behind it. Most slide under a bed or sofa when you're done."
+    ]
+   ]
+  },
+  "adjustable-dumbbell-set": {
+   "specs": [
+    [
+     "Weight range",
+     "Common sets go from about 5 to 50 lb per hand; bigger sets reach 70 to 90 lb"
+    ],
+    [
+     "Change system",
+     "Dial, pin or twist handle; dials are fastest, pin selectors tend to be sturdiest"
+    ],
+    [
+     "Increments",
+     "Usually 2.5 to 5 lb jumps"
+    ],
+    [
+     "Footprint",
+     "A pair plus trays takes about the space of a small side table"
+    ]
+   ],
+   "fit": "Match the top weight to their strongest lift, usually a row or a goblet squat. For most beginners and regular lifters, a set that tops out around 50 lb per hand is plenty for years. Adjustable dumbbells are longer than fixed ones, so try overhead presses carefully at first.",
+   "skip": [
+    "They do a lot of fast-paced moves like swings or snatches; fixed weights or a kettlebell handle those better",
+    "Two people want to lift different weights at the same time"
+   ],
+   "tip": "Put the trays on a stand or a bench so they don't bend to the floor every time they change weight.",
+   "alts": [
+    [
+     "adjustable-kettlebell",
+     "Pick this if they like swings and full-body conditioning more than curls and presses"
+    ],
+    [
+     "resistance-band-set",
+     "Pick this for a small starter that fits in a drawer"
+    ]
+   ],
+   "pairs": [
+    "adjustable-weight-bench",
+    "thick-yoga-mat",
+    "foam-roller"
+   ],
+   "faq": [
+    [
+     "Is 50 lb per hand enough?",
+     "For most people training at home, yes. Very strong lifters may want a set that goes higher for presses and rows."
+    ],
+    [
+     "Can you drop adjustable dumbbells?",
+     "It's best not to. The selector parts can break, so set them down in the tray."
+    ],
+    [
+     "Are adjustable dumbbells good for beginners?",
+     "Yes. They let you start light and add weight without buying a rack of fixed dumbbells."
+    ]
+   ]
+  },
+  "resistance-band-set": {
+   "specs": [
+    [
+     "Band types",
+     "Tube bands with handles, flat loop bands, and long power bands each suit different moves"
+    ],
+    [
+     "Resistance levels",
+     "Sets usually include 3 to 5 colour-coded levels"
+    ],
+    [
+     "Extras",
+     "Door anchor, ankle straps and a carry bag are common"
+    ],
+    [
+     "Material",
+     "Latex is stretchier; fabric loops don't roll up on the legs"
+    ]
+   ],
+   "fit": "One size fits most, since resistance comes from how far you stretch. Fabric booty bands come in sizes, so check the chart if that's what they want. Anyone with a latex allergy should look for latex-free bands.",
+   "skip": [
+    "They want to build heavy strength; bands top out well below a barbell",
+    "They have a latex allergy and the set is latex"
+   ],
+   "tip": "Check the bands for nicks before each workout and keep them out of direct sun, which wears latex out faster.",
+   "alts": [
+    [
+     "trx-suspension-trainer",
+     "Pick this for a sturdier body-weight system with more exercise options"
+    ],
+    [
+     "adjustable-dumbbell-set",
+     "Pick this as the big gift if they're ready for real weights"
+    ]
+   ],
+   "pairs": [
+    "thick-yoga-mat",
+    "doorway-pull-up-bar",
+    "foam-roller"
+   ],
+   "faq": [
+    [
+     "Are resistance bands good for building muscle?",
+     "Yes, especially for beginners and for high-rep work. Stronger lifters usually use them alongside weights."
+    ],
+    [
+     "Which bands should a beginner get?",
+     "A set with handles and a door anchor covers the most moves, and the lighter levels are easy to start with."
+    ],
+    [
+     "Can you travel with resistance bands?",
+     "Yes. They weigh very little and fit in a carry-on, which is one of their biggest advantages."
+    ]
+   ]
+  },
+  "magnetic-rowing-machine": {
+   "specs": [
+    [
+     "Resistance",
+     "Magnetic resistance is quiet and set with a knob or levels, usually 8 to 16"
+    ],
+    [
+     "Footprint",
+     "About 7 to 8 ft long in use; many fold upright"
+    ],
+    [
+     "Monitor",
+     "Shows time, strokes and distance; some pair with apps"
+    ],
+    [
+     "User limits",
+     "Check the weight limit and the inseam range for tall rowers"
+    ]
+   ],
+   "fit": "Taller rowers (over about 6 ft 2 in) should check the rail length so they can fully extend their legs. Leave a little space at the back of the rail and on both sides. A floor mat protects floors and cuts vibration.",
+   "skip": [
+    "They have little floor space and can't store it upright",
+    "They're a serious rower who wants racing data; an air rower like the Concept2 fits better"
+   ],
+   "tip": "Legs, then body, then arms on the drive. Most beginners pull with their arms first and tire out fast.",
+   "alts": [
+    [
+     "concept2-rowerg",
+     "Pick this if they want the gym-standard rower with comparable data and long-term resale value"
+    ],
+    [
+     "under-desk-walking-pad",
+     "Pick this if they'd rather add easy steps through the day"
+    ]
+   ],
+   "pairs": [
+    "oofos-recovery-slides",
+    "fitness-tracker",
+    "insulated-tumbler-40-oz"
+   ],
+   "faq": [
+    [
+     "Is a magnetic rower quiet enough for an apartment?",
+     "Magnetic rowers are among the quietest home cardio machines. Most of the noise is the seat rolling."
+    ],
+    [
+     "Magnetic vs air rower: what's the difference?",
+     "Magnetic resistance is set by a knob and stays quiet. Air resistance gets harder the faster you pull and feels more like real rowing, but it's louder."
+    ],
+    [
+     "Is rowing a full-body workout?",
+     "Yes. It works the legs, back, core and arms, and it's low impact on the joints."
+    ]
+   ]
+  },
+  "pickleball-paddle-set": {
+   "specs": [
+    [
+     "In the box",
+     "Usually 2 or 4 paddles, a few balls and a carry bag"
+    ],
+    [
+     "Paddle face",
+     "Fiberglass is more forgiving; graphite or carbon gives more control"
+    ],
+    [
+     "Paddle weight",
+     "Most beginner paddles are mid-weight, about 7.5 to 8.3 oz"
+    ],
+    [
+     "Approval",
+     "Look for USA Pickleball approval if they'll play in leagues"
+    ]
+   ],
+   "fit": "Grip size matters more than looks. Most adults use a grip around 4 to 4.5 in around. Smaller hands or players who like to switch grips go smaller; you can always add an overgrip.",
+   "skip": [
+    "They already play weekly and have a favorite paddle",
+    "They want a tournament paddle; starter sets are built for learning"
+   ],
+   "tip": "A set with four paddles means they can host doubles right away, which is how most people learn.",
+   "alts": [
+    [
+     "joola-perseus-paddle",
+     "Pick this if they're past the beginner stage and want a premium carbon paddle"
+    ],
+    [
+     "portable-pickleball-net",
+     "Pick this if they already have paddles but nowhere to play"
+    ]
+   ],
+   "pairs": [
+    "outdoor-pickleballs-12-pack",
+    "pickleball-court-shoes",
+    "pickleball-backpack"
+   ],
+   "faq": [
+    [
+     "Is a paddle set good for beginners?",
+     "Yes. It's the easiest way to get two to four people playing without everyone buying their own gear."
+    ],
+    [
+     "Indoor or outdoor balls?",
+     "Many sets include outdoor balls. If they'll play in a gym, add indoor balls, which are softer with bigger holes."
+    ],
+    [
+     "Will they outgrow a starter paddle?",
+     "Regular players often upgrade within a season or two, but starter paddles stay useful for guests and casual games."
+    ]
+   ]
+  },
+  "outdoor-pickleballs-12-pack": {
+   "specs": [
+    [
+     "Holes",
+     "Outdoor balls have about 40 smaller holes for wind resistance"
+    ],
+    [
+     "Hardness",
+     "Harder plastic than indoor balls, which plays faster"
+    ],
+    [
+     "Approval",
+     "Look for USA Pickleball approval for league play"
+    ],
+    [
+     "Colors",
+     "Neon yellow, green and orange are easiest to see"
+    ]
+   ],
+   "fit": "Pick a ball color that contrasts with their usual court surface. Many clubs use one specific approved ball, so ask what their group plays if you can.",
+   "skip": [
+    "They mostly play indoors; get indoor balls instead",
+    "Their club supplies balls"
+   ],
+   "tip": "Outdoor balls crack faster in cold weather. A spare pack in winter is a smart gift.",
+   "alts": [
+    [
+     "indoor-pickleballs",
+     "Pick this if they play in a gym or rec center"
+    ]
+   ],
+   "pairs": [
+    "pickleball-ball-holder",
+    "pickleball-overgrips",
+    "pickleball-backpack"
+   ],
+   "faq": [
+    [
+     "How long do outdoor pickleballs last?",
+     "It depends on play and temperature. Regular players often go through balls in a few weeks, and cold weather speeds up cracking."
+    ],
+    [
+     "What's the difference between indoor and outdoor pickleballs?",
+     "Outdoor balls are harder with smaller holes. Indoor balls are softer and lighter with larger holes."
+    ],
+    [
+     "Do they need a specific brand?",
+     "Not for casual play. For leagues, check what the club uses."
+    ]
+   ]
+  },
+  "pickleball-backpack": {
+   "specs": [
+    [
+     "Paddle capacity",
+     "Most fit 2 to 4 paddles in a padded sleeve"
+    ],
+    [
+     "Shoe pocket",
+     "Separate vented pocket keeps dirty shoes away from clothes"
+    ],
+    [
+     "Extras",
+     "Fence hook, water bottle pockets, valuables pocket"
+    ],
+    [
+     "Style",
+     "Backpack or sling; slings suit lighter loads"
+    ]
+   ],
+   "fit": "Check the paddle sleeve fits elongated paddles, which are longer than standard. If they bring a big water bottle, look for a deep side pocket.",
+   "skip": [
+    "They walk out with one paddle and their keys",
+    "They already use a gym duffle they love"
+   ],
+   "tip": "The fence hook is the underrated feature. It keeps the bag off wet courts.",
+   "alts": [
+    [
+     "under-armour-duffle-bag",
+     "Pick this if they also play other sports or go to the gym"
+    ]
+   ],
+   "pairs": [
+    "pickleball-paddle-set",
+    "cooling-towels-4-pack",
+    "owala-freesip-water-bottle"
+   ],
+   "faq": [
+    [
+     "Do pickleball bags fit elongated paddles?",
+     "Many do, but check the sleeve dimensions against the paddle's length."
+    ],
+    [
+     "Backpack or sling?",
+     "Backpacks hold more and are easier with a few paddles. Slings work for one or two paddles and a bottle."
+    ],
+    [
+     "Is a pickleball bag a good gift?",
+     "Yes, especially for regulars who still use a tote or a backpack that crushes their paddle."
+    ]
+   ]
+  },
+  "cooling-towels-4-pack": {
+   "specs": [
+    [
+     "How it works",
+     "Soak, wring out and snap it; evaporation pulls heat away from the skin"
+    ],
+    [
+     "Size",
+     "Usually about 12 x 40 in, long enough to drape around the neck"
+    ],
+    [
+     "Material",
+     "Thin mesh or microfiber that dries fast and doesn't drip"
+    ],
+    [
+     "Pack",
+     "Four towels, so one can live in each bag or go to a playing partner"
+    ]
+   ],
+   "fit": "One size fits everyone, kids included. They work best in dry heat; in very humid weather the cooling effect is milder, though a cold-water soak still helps.",
+   "skip": [
+    "They mostly play indoors with air conditioning",
+    "They want something to dry off sweat; these are meant to stay damp"
+   ],
+   "tip": "Keep one soaking in a zip bag in the cooler. Pulling out a cold towel at a changeover feels amazing.",
+   "alts": [
+    [
+     "liquid-iv-hydration",
+     "Pick this for another small hot-weather gift that helps with long, sweaty sessions"
+    ]
+   ],
+   "pairs": [
+    "owala-freesip-water-bottle",
+    "goodr-sunglasses",
+    "pickleball-backpack"
+   ],
+   "faq": [
+    [
+     "Do cooling towels really work?",
+     "Yes, by evaporation. They feel noticeably cooler in dry heat and a bit less so in muggy weather."
+    ],
+    [
+     "How long do they stay cold?",
+     "Usually 20 minutes or more depending on heat and wind. Re-wet and snap to bring the chill back."
+    ],
+    [
+     "Can you machine wash them?",
+     "Most can go in a normal wash. Skip fabric softener, which can coat the fibers."
+    ]
+   ]
+  },
+  "premium-golf-balls": {
+   "specs": [
+    [
+     "Construction",
+     "Multi-layer balls with a urethane cover give more spin around the green"
+    ],
+    [
+     "Compression",
+     "Lower compression suits slower swings; tour balls are firmer"
+    ],
+    [
+     "Pack",
+     "Usually a dozen; personalized printing is available for some balls"
+    ],
+    [
+     "Color",
+     "White plus high-visibility yellow on many models"
+    ]
+   ],
+   "fit": "Premium tour balls suit golfers with faster swing speeds who want greenside spin. Newer or slower-swinging golfers often do better with a softer, lower-compression ball and won't notice the difference in spin.",
+   "skip": [
+    "They lose a ball every few holes",
+    "They're new to the game; a softer two-piece ball is a better fit"
+   ],
+   "tip": "Know what they already play. Golfers are loyal, and the right ball is a guaranteed win.",
+   "alts": [
+    [
+     "golf-divot-tool",
+     "Pick this for a small golf gift that won't get lost in the water"
+    ],
+    [
+     "magnetic-golf-towel",
+     "Pick this for a small, useful bag accessory"
+    ]
+   ],
+   "pairs": [
+    "golf-divot-tool",
+    "magnetic-golf-towel",
+    "golf-headcovers"
+   ],
+   "faq": [
+    [
+     "Are tour balls worth it for average golfers?",
+     "For many mid-handicap players, a softer mid-range ball performs just as well. Better players notice the extra spin around the green."
+    ],
+    [
+     "What does compression mean on a golf ball?",
+     "It's how much the ball squashes at impact. Slower swings generally get more from lower-compression balls."
+    ],
+    [
+     "Can you personalize golf balls?",
+     "Many brands offer custom printing; allow extra shipping time."
+    ]
+   ]
+  },
+  "indoor-putting-green": {
+   "specs": [
+    [
+     "Length",
+     "Common mats run from about 9 to 12 ft"
+    ],
+    [
+     "Surface",
+     "Turf that rolls close to a real green; some show a stated speed"
+    ],
+    [
+     "Features",
+     "Alignment lines, multiple cup sizes or a ball return"
+    ],
+    [
+     "Backing",
+     "Rubber backing stops the mat sliding"
+    ]
+   ],
+   "fit": "Measure the room first. A longer mat gives more realistic putts but needs clear floor. Mats with a slight ramp at the cup are fine for practice; flat cups are more realistic.",
+   "skip": [
+    "They don't have a clear stretch of floor at least 10 ft long",
+    "They already have a putting mat they use"
+   ],
+   "tip": "Practice 3 to 6 ft putts most. That's where strokes are won.",
+   "alts": [
+    [
+     "golf-chipping-net",
+     "Pick this if they'd rather work on chipping in the backyard"
+    ],
+    [
+     "garmin-approach-r10",
+     "Pick this as the big gift for full-swing practice"
+    ]
+   ],
+   "pairs": [
+    "premium-golf-balls",
+    "golf-swing-trainer",
+    "golf-headcovers"
+   ],
+   "faq": [
+    [
+     "How long should a putting mat be?",
+     "Around 9 to 12 ft covers the putts that matter most for practice."
+    ],
+    [
+     "Do putting mats roll like real greens?",
+     "Good ones come close. The stated speed helps match the courses they play."
+    ],
+    [
+     "Can you leave a putting mat out?",
+     "Yes, but roll it rather than fold it when storing so it stays flat."
+    ]
+   ]
+  },
+  "adjustable-roller-skates": {
+   "specs": [
+    [
+     "Adjustment",
+     "Expands about 3 to 4 shoe sizes with a button or dial"
+    ],
+    [
+     "Wheels",
+     "Softer wheels roll smoother on sidewalks; harder wheels suit rinks"
+    ],
+    [
+     "Brake",
+     "Toe stop at the front"
+    ],
+    [
+     "Boot",
+     "High-top boot for ankle support"
+    ]
+   ],
+   "fit": "Buy so their current shoe size sits in the lower half of the range, leaving room to grow. Thick socks help the fit early on.",
+   "skip": [
+    "They don't have a helmet and pads yet; add those to the gift",
+    "They're already at the top of the size range"
+   ],
+   "tip": "Add a helmet, wrist guards and knee pads. Most first falls are backward onto the wrists.",
+   "alts": [
+    [
+     "over-the-door-basketball-hoop",
+     "Pick this for an active gift that works indoors all winter"
+    ]
+   ],
+   "pairs": [
+    "sneaker-balls",
+    "owala-freesip-water-bottle",
+    "sports-trivia-book"
+   ],
+   "faq": [
+    [
+     "How many sizes do adjustable skates cover?",
+     "Usually 3 to 4 shoe sizes."
+    ],
+    [
+     "Are they good for beginners?",
+     "Yes, with protective gear and a smooth, flat place to learn."
+    ],
+    [
+     "Indoor or outdoor wheels?",
+     "Softer wheels for outdoor pavement; harder wheels for rinks."
+    ]
+   ]
+  },
+  "nike-v5-rnr": {
+   "specs": [
+    [
+     "Style",
+     "Retro running-inspired lifestyle sneaker"
+    ],
+    [
+     "Upper",
+     "Layered mesh and synthetic overlays"
+    ],
+    [
+     "Sizes",
+     "Men's, women's and kids' sizes"
+    ],
+    [
+     "Best use",
+     "Everyday wear, school and casual walks"
+    ]
+   ],
+   "fit": "Check Nike's size chart. If you're unsure, go with their usual Nike size, and ask for a gift receipt.",
+   "skip": [
+    "They need a performance running shoe for training",
+    "You don't know their shoe size"
+   ],
+   "tip": "Bundle with a pack of fresh socks to make it a complete gift.",
+   "alts": [
+    [
+     "oofos-recovery-slides",
+     "Pick this for comfy footwear with simpler sizing"
+    ]
+   ],
+   "pairs": [
+    "running-socks",
+    "sneaker-balls",
+    "owala-freesip-water-bottle"
+   ],
+   "faq": [
+    [
+     "Is the V5 RNR a running shoe?",
+     "It's a lifestyle sneaker with a retro running look. For real training runs, a dedicated running shoe is better."
+    ],
+    [
+     "Does it run true to size?",
+     "Many people wear their usual Nike size. Check the chart to be safe."
+    ],
+    [
+     "Are there kids' sizes?",
+     "Yes, in many colorways."
+    ]
+   ]
+  },
+  "owala-freesip-water-bottle": {
+   "specs": [
+    [
+     "Sizes",
+     "Common sizes include 24, 32 and 40 oz"
+    ],
+    [
+     "Lid",
+     "FreeSip spout lets you sip upright or tilt to swig"
+    ],
+    [
+     "Insulation",
+     "Stainless steel, double-wall for cold drinks"
+    ],
+    [
+     "Lock",
+     "Push-button lid with a lock"
+    ]
+   ],
+   "fit": "24 oz is best for kids and cup holders. 32 oz is the all-day favorite. 40 oz is for long practices and hot days, but may not fit car cup holders.",
+   "skip": [
+    "They want a bottle for hot drinks; the FreeSip is made for cold drinks",
+    "They need something that goes in the dishwasher"
+   ],
+   "tip": "Check the care instructions. Hand washing keeps the lid and finish in good shape.",
+   "alts": [
+    [
+     "insulated-tumbler-40-oz",
+     "Pick this for a big tumbler with a handle and straw"
+    ]
+   ],
+   "pairs": [
+    "liquid-iv-hydration",
+    "under-armour-duffle-bag",
+    "cooling-towels-4-pack"
+   ],
+   "faq": [
+    [
+     "Which Owala size is best?",
+     "32 oz for most people; 24 oz for kids; 40 oz for long days."
+    ],
+    [
+     "Is the Owala leak-proof?",
+     "With the lid locked, it's designed to be leak-proof in a bag."
+    ],
+    [
+     "Can you put hot drinks in it?",
+     "It's built for cold drinks; hot liquids aren't recommended in the FreeSip lid."
+    ]
+   ]
+  },
+  "under-armour-duffle-bag": {
+   "specs": [
+    [
+     "Sizes",
+     "Extra small through large"
+    ],
+    [
+     "Finish",
+     "Water-resistant coating"
+    ],
+    [
+     "Shoe pocket",
+     "Vented end pocket for shoes or dirty clothes"
+    ],
+    [
+     "Straps",
+     "Padded shoulder strap and grab handles"
+    ]
+   ],
+   "fit": "Small or medium suits a gym trip. Large is better for team gear or a weekend away.",
+   "skip": [
+    "They prefer a backpack",
+    "They only carry a water bottle and keys"
+   ],
+   "tip": "Drop a sneaker ball or dryer sheet in the shoe pocket to keep the bag fresh.",
+   "alts": [
+    [
+     "pickleball-backpack",
+     "Pick this for pickleball players who carry paddles"
+    ],
+    [
+     "running-belt-bag",
+     "Pick this for a small everyday bag"
+    ]
+   ],
+   "pairs": [
+    "owala-freesip-water-bottle",
+    "sneaker-balls",
+    "mini-massage-gun"
+   ],
+   "faq": [
+    [
+     "Which size is best for the gym?",
+     "Small or medium for most people. Go large if they carry pads, shoes and a change of clothes."
+    ],
+    [
+     "Is it waterproof?",
+     "It's water-resistant, so it handles rain and wet locker room floors."
+    ],
+    [
+     "Does it work as a team bag?",
+     "Yes, the larger sizes are a popular team and travel bag."
+    ]
+   ]
+  },
+  "hand-warmers-bulk-pack": {
+   "specs": [
+    [
+     "Heat time",
+     "Many last up to about 10 hours"
+    ],
+    [
+     "Activation",
+     "Air-activated: open the pack and shake"
+    ],
+    [
+     "Pack",
+     "Bulk boxes of many pairs"
+    ],
+    [
+     "Use",
+     "Gloves, pockets, and stadium seats"
+    ]
+   ],
+   "fit": "Fits in most gloves and pockets. Toe warmers have a different shape for boots.",
+   "skip": [
+    "They'd rather have rechargeable heat",
+    "They'd put them directly on skin; they belong in a pocket or glove"
+   ],
+   "tip": "Seal a half-used warmer in an airtight zip bag to pause it for later.",
+   "alts": [
+    [
+     "heated-gloves",
+     "Pick this for rechargeable heat"
+    ]
+   ],
+   "pairs": [
+    "fleece-neck-gaiter",
+    "stadium-seat",
+    "heated-socks"
+   ],
+   "faq": [
+    [
+     "How long do they last?",
+     "Many last up to about 10 hours."
+    ],
+    [
+     "Can you reuse them?",
+     "No, air-activated warmers are single-use."
+    ],
+    [
+     "Are they safe?",
+     "Yes when used as directed. Don't put them directly on skin or use them while sleeping."
+    ]
+   ]
+  },
+  "ski-mug": {
+   "specs": [
+    [
+     "Design",
+     "Ski-themed mug for après-ski drinks"
+    ],
+    [
+     "Material",
+     "Ceramic or insulated stainless steel, depending on the design"
+    ],
+    [
+     "Use",
+     "Hot cocoa, coffee or cider"
+    ],
+    [
+     "Care",
+     "Check the listing for dishwasher and microwave guidance"
+    ]
+   ],
+   "fit": "One size fits all. Pick a design that matches their style.",
+   "skip": [
+    "They don't drink hot drinks"
+   ],
+   "tip": "Add a packet of good hot cocoa and a pair of hand warmers for an easy après-ski bundle.",
+   "alts": [
+    [
+     "hand-warmers-bulk-pack",
+     "Pick this for a more practical winter stocking stuffer"
+    ]
+   ],
+   "pairs": [
+    "hand-warmers-bulk-pack",
+    "fleece-neck-gaiter",
+    "merino-base-layer"
+   ],
+   "faq": [
+    [
+     "Is it microwave-safe?",
+     "Depends on the mug. Metal or metallic designs usually aren't; check the listing."
+    ],
+    [
+     "Is it a good gift for skiers?",
+     "Yes, it's a fun, low-risk gift for anyone who loves ski trips."
+    ],
+    [
+     "Is it dishwasher-safe?",
+     "Check the care instructions on the listing."
+    ]
+   ]
+  },
+  "mini-massage-gun": {
+   "specs": [
+    [
+     "Size",
+     "Palm-sized and light, made for bags and travel"
+    ],
+    [
+     "Speeds",
+     "Usually 3 to 5"
+    ],
+    [
+     "Heads",
+     "Several attachments for different muscles"
+    ],
+    [
+     "Charging",
+     "Rechargeable, often by USB-C"
+    ]
+   ],
+   "fit": "Mini guns are great for calves, arms, shoulders and feet. Full-size guns hit harder on big muscles like quads and glutes.",
+   "skip": [
+    "They want deep pressure on large muscles",
+    "They have a condition where massage isn't advised; check with a doctor"
+   ],
+   "tip": "Keep it moving and stay off bones, joints and the front of the neck.",
+   "alts": [
+    [
+     "foam-roller",
+     "Pick this for recovery with no batteries"
+    ],
+    [
+     "leg-compression-massager",
+     "Pick this for a bigger recovery gift"
+    ]
+   ],
+   "pairs": [
+    "foam-roller",
+    "under-armour-duffle-bag",
+    "oofos-recovery-slides"
+   ],
+   "faq": [
+    [
+     "Is a mini massage gun strong enough?",
+     "For everyday tight spots, yes. Full-size guns go deeper."
+    ],
+    [
+     "Can you fly with it?",
+     "Usually in carry-on. Check the airline's rules on lithium batteries."
+    ],
+    [
+     "How long should you use it?",
+     "Around 30 seconds to two minutes per muscle."
+    ]
+   ]
+  },
+  "heated-vest": {
+   "specs": [
+    [
+     "Heat zones",
+     "Usually chest and back panels"
+    ],
+    [
+     "Heat levels",
+     "Usually three"
+    ],
+    [
+     "Battery",
+     "Rechargeable power bank; check whether it's included"
+    ],
+    [
+     "Fit",
+     "Slim enough to layer under a coat"
+    ]
+   ],
+   "fit": "A heated vest should fit close to the body for the warmth to reach. If between sizes, size down for heat or up for thick layers underneath.",
+   "skip": [
+    "The battery isn't included and they don't have one",
+    "They run hot and are rarely cold"
+   ],
+   "tip": "Start on high for a few minutes, then drop to low to save battery.",
+   "alts": [
+    [
+     "heated-gloves",
+     "Pick this for cold hands"
+    ],
+    [
+     "merino-base-layer",
+     "Pick this for warmth without batteries"
+    ]
+   ],
+   "pairs": [
+    "heated-gloves",
+    "stadium-seat",
+    "fleece-neck-gaiter"
+   ],
+   "faq": [
+    [
+     "Is the battery included?",
+     "Often, but not always. Check the listing."
+    ],
+    [
+     "Can you wash it?",
+     "Most can be washed once the battery is removed."
+    ],
+    [
+     "How long does it stay warm?",
+     "Several hours, depending on heat setting and battery."
+    ]
+   ]
+  },
+  "golf-rangefinder": {
+   "specs": [
+    [
+     "Range",
+     "Most reach several hundred yards, with flag lock at a shorter range"
+    ],
+    [
+     "Slope",
+     "Slope mode adjusts for uphill and downhill; it must be turned off for most tournaments"
+    ],
+    [
+     "Magnification",
+     "Usually about 6x"
+    ],
+    [
+     "Extras",
+     "Flag-lock vibration, magnetic cart mount, rechargeable battery"
+    ]
+   ],
+   "fit": "Look for a rangefinder with a slope on/off switch if they play in tournaments. A magnet mount on the side is handy for cart riders.",
+   "skip": [
+    "They'd rather have distances on their wrist without aiming; a GPS watch is easier",
+    "They play mostly short par-3 courses"
+   ],
+   "tip": "Aim at the flag, then hold the button and sweep. The vibration confirms it locked on the pin, not the trees behind.",
+   "alts": [
+    [
+     "golf-gps-watch",
+     "Pick this for front, middle and back distances without pulling anything out of the bag"
+    ]
+   ],
+   "pairs": [
+    "golf-trunk-organizer",
+    "magnetic-golf-towel",
+    "premium-golf-balls"
+   ],
+   "faq": [
+    [
+     "Rangefinder or GPS watch?",
+     "A rangefinder gives the exact distance to the flag or a target you aim at. A GPS watch gives quick front, middle and back numbers without aiming."
+    ],
+    [
+     "Are rangefinders legal in tournaments?",
+     "Most allow distance-measuring devices, but slope must be turned off. Check local rules."
+    ],
+    [
+     "Do you need slope?",
+     "It helps on hilly courses. If they mostly play flat courses, it's a nice extra, not essential."
+    ]
+   ]
+  },
+  "weighted-jump-rope": {
+   "specs": [
+    [
+     "Weight",
+     "Ropes or handles with about 0.5 to 2 lb of added weight"
+    ],
+    [
+     "Length",
+     "Adjustable ropes can be cut or clipped to height"
+    ],
+    [
+     "Bearing",
+     "Ball-bearing handles spin smoother"
+    ],
+    [
+     "Surface",
+     "Coated cables last longer on concrete"
+    ]
+   ],
+   "fit": "Stand on the middle of the rope; the handles should reach roughly the armpits. Shorter is better for speed, longer is easier for beginners. Heavier ropes are slower and easier to learn on.",
+   "skip": [
+    "They have knee or ankle problems that make jumping painful",
+    "They only have low ceilings or a cramped room to jump in"
+   ],
+   "tip": "Jump on a mat or wood floor rather than concrete to save the rope and the joints.",
+   "alts": [
+    [
+     "resistance-band-set",
+     "Pick this for a low-impact small gift"
+    ],
+    [
+     "agility-ladder-set",
+     "Pick this for footwork drills that suit team-sport athletes"
+    ]
+   ],
+   "pairs": [
+    "thick-yoga-mat",
+    "fitness-tracker",
+    "running-socks"
+   ],
+   "faq": [
+    [
+     "Is a weighted jump rope better than a speed rope?",
+     "For beginners and conditioning, yes. The weight makes the rope easier to feel and works the shoulders. Speed ropes are for fast tricks and double-unders."
+    ],
+    [
+     "How long should you jump rope each day?",
+     "Even 5 to 10 minutes of intervals is a solid workout when starting out."
+    ],
+    [
+     "Do you need special shoes?",
+     "Cushioned training shoes help. Avoid jumping barefoot on hard floors."
+    ]
+   ]
+  },
+  "pickleball-overgrips": {
+   "specs": [
+    [
+     "Thickness",
+     "Thin, usually about 0.5 to 0.75 mm, adding little bulk"
+    ],
+    [
+     "Feel",
+     "Tacky grips feel sticky; dry grips soak up sweat"
+    ],
+    [
+     "Pack",
+     "Usually 3 or more"
+    ],
+    [
+     "Fit",
+     "Wraps over the paddle's existing handle"
+    ]
+   ],
+   "fit": "Each overgrip makes the handle slightly thicker, so it's a good fix for a grip that feels too small. If the handle is already big, choose the thinnest option.",
+   "skip": [
+    "Their handle already feels too big",
+    "They just replaced their grip"
+   ],
+   "tip": "Change it every few weeks if they play often. A fresh overgrip makes an old paddle feel new.",
+   "alts": [
+    [
+     "pickleball-ball-holder",
+     "Pick this for another small pickleball stocking stuffer"
+    ]
+   ],
+   "pairs": [
+    "pickleball-ball-holder",
+    "outdoor-pickleballs-12-pack",
+    "pickleball-eyewear"
+   ],
+   "faq": [
+    [
+     "How often should you change an overgrip?",
+     "Regular players often replace it every few weeks or once it gets slick."
+    ],
+    [
+     "Tacky or dry?",
+     "Tacky for a sticky hold; dry if their hands sweat a lot."
+    ],
+    [
+     "Do tennis overgrips work on paddles?",
+     "Yes, most tennis overgrips fit pickleball paddles fine."
+    ]
+   ]
+  },
+  "concept2-rowerg": {
+   "specs": [
+    [
+     "Resistance",
+     "Air flywheel with a damper lever; harder the faster you pull"
+    ],
+    [
+     "Monitor",
+     "PM5 performance monitor with Bluetooth and ANT+"
+    ],
+    [
+     "Storage",
+     "Separates into two pieces and can stand upright"
+    ],
+    [
+     "Options",
+     "Standard legs or tall legs for a higher seat"
+    ],
+    [
+     "Space",
+     "Concept2 suggests about 9 ft by 4 ft for use"
+    ]
+   ],
+   "fit": "The rail suits a wide range of heights, including very tall rowers. The tall-legs version raises the seat, which is easier to get on and off for people with stiff knees or hips.",
+   "skip": [
+    "They need near-silent cardio; the fan makes a whoosh",
+    "They don't have about 9 ft of floor length for it"
+   ],
+   "tip": "Set the damper around 3 to 5. Higher isn't a better workout, just a heavier stroke.",
+   "alts": [
+    [
+     "magnetic-rowing-machine",
+     "Pick this for a quieter rower that takes less space"
+    ],
+    [
+     "leg-compression-massager",
+     "Pick this if the gift is about recovery rather than training"
+    ]
+   ],
+   "pairs": [
+    "oofos-recovery-slides",
+    "garmin-forerunner-165",
+    "foam-roller"
+   ],
+   "faq": [
+    [
+     "Why is the Concept2 so popular?",
+     "It's the rower used in many gyms and indoor rowing races, and the data is comparable across machines, so workouts and times carry over."
+    ],
+    [
+     "Is it loud?",
+     "It makes a steady fan whoosh. Most people find it fine with music or a TV, but it isn't silent."
+    ],
+    [
+     "Does it need power?",
+     "No. The monitor runs on batteries and is powered partly by rowing."
+    ]
+   ]
+  },
+  "trx-suspension-trainer": {
+   "specs": [
+    [
+     "Anchor",
+     "Includes a door anchor; can also loop over a beam, tree or post"
+    ],
+    [
+     "Adjustment",
+     "Straps lengthen and shorten with cam buckles"
+    ],
+    [
+     "Exercises",
+     "Rows, presses, squats, lunges and core work using body weight"
+    ],
+    [
+     "Storage",
+     "Packs into a small mesh bag"
+    ]
+   ],
+   "fit": "Difficulty changes with body angle, so one setup works for beginners and athletes. They'll need a solid door that closes on the hinge side, or a sturdy overhead anchor.",
+   "skip": [
+    "They don't have a solid door or anchor point",
+    "They want to lift heavy for maximum strength"
+   ],
+   "tip": "Anchor it on the side of the door that closes away from you, so a pull never opens it.",
+   "alts": [
+    [
+     "resistance-band-set",
+     "Pick this for a smaller, simpler body-weight setup"
+    ],
+    [
+     "doorway-pull-up-bar",
+     "Pick this if pull-ups are the goal"
+    ]
+   ],
+   "pairs": [
+    "thick-yoga-mat",
+    "foam-roller",
+    "under-armour-duffle-bag"
+   ],
+   "faq": [
+    [
+     "Is TRX good for beginners?",
+     "Yes. Standing more upright makes moves easier, so beginners can build up gradually."
+    ],
+    [
+     "Can you use TRX outdoors?",
+     "Yes. The straps loop around a tree branch, pole or playground bar, which makes it a good travel gym."
+    ],
+    [
+     "Does it damage doors?",
+     "The padded door anchor is designed to sit on the hinge side of a closed door without damaging it, but check the door is solid."
+    ]
+   ]
+  },
+  "adjustable-kettlebell": {
+   "specs": [
+    [
+     "Weight range",
+     "Common ranges are about 10 to 40 lb or 12 to 40 lb"
+    ],
+    [
+     "Change system",
+     "Dial, pin or plates that click into the shell"
+    ],
+    [
+     "Handle",
+     "A smooth, wide handle matters for two-hand swings"
+    ],
+    [
+     "Shape",
+     "Some adjustable bells are bulkier than cast iron ones"
+    ]
+   ],
+   "fit": "For swings, most beginners start around 15 to 25 lb, and stronger lifters move to 35 lb or more. For presses and Turkish get-ups the weight needs to be lighter, which is where an adjustable bell helps.",
+   "skip": [
+    "They want to do kettlebell juggling or drop the bell; stick to cast iron",
+    "They want an extremely heavy bell for advanced swings"
+   ],
+   "tip": "Learn the swing as a hip hinge, not a squat. A short session with a coach or a good video saves the back.",
+   "alts": [
+    [
+     "adjustable-dumbbell-set",
+     "Pick this if they prefer presses, curls and rows"
+    ],
+    [
+     "weighted-jump-rope",
+     "Pick this for a smaller conditioning gift"
+    ]
+   ],
+   "pairs": [
+    "thick-yoga-mat",
+    "foam-roller",
+    "fitness-tracker"
+   ],
+   "faq": [
+    [
+     "What kettlebell weight should a beginner use?",
+     "Many beginners start swings around 15 to 25 lb. An adjustable bell lets them go lighter for presses."
+    ],
+    [
+     "Are adjustable kettlebells as good as cast iron?",
+     "For most home workouts, yes, and they save space. Cast iron is still better for heavy drops and advanced moves."
+    ],
+    [
+     "Can kettlebells replace dumbbells?",
+     "They overlap a lot. Kettlebells shine for swings and full-body work; dumbbells are easier for presses and curls."
+    ]
+   ]
+  },
+  "foam-roller": {
+   "specs": [
+    [
+     "Length",
+     "The GRID standard is 13 in; a 26 in version covers the back more easily"
+    ],
+    [
+     "Core",
+     "Hollow, rigid core that keeps its shape"
+    ],
+    [
+     "Surface",
+     "Raised grid pattern with different densities"
+    ],
+    [
+     "Firmness",
+     "Firmer than plain foam; there's a softer version too"
+    ]
+   ],
+   "fit": "The 13 in roller is easy to carry to the gym or pack for a trip. The longer roller is easier for beginners doing the upper back. Anyone new to rolling may prefer the softer option.",
+   "skip": [
+    "They want a gentle, soft roll; this one is on the firm side",
+    "They have an injury that hasn't been checked out"
+   ],
+   "tip": "Roll slowly, about an inch per second, and pause on tight spots. Avoid rolling directly on the lower back.",
+   "alts": [
+    [
+     "mini-massage-gun",
+     "Pick this for targeted recovery that's easy to use on the couch"
+    ],
+    [
+     "leg-compression-massager",
+     "Pick this as a big recovery gift for runners"
+    ]
+   ],
+   "pairs": [
+    "thick-yoga-mat",
+    "resistance-band-set",
+    "running-socks"
+   ],
+   "faq": [
+    [
+     "Is the GRID foam roller too hard for beginners?",
+     "It's firm. Many beginners are fine on it, but there's a softer version if they're sensitive."
+    ],
+    [
+     "Can you use a foam roller every day?",
+     "Yes, short sessions before or after workouts are common."
+    ],
+    [
+     "Is 13 inches long enough?",
+     "For legs and most of the back, yes. A longer roller is easier for the upper back and for balance work."
+    ]
+   ]
+  },
+  "thick-yoga-mat": {
+   "specs": [
+    [
+     "Thickness",
+     "Thick mats are about 10 to 15 mm (around half an inch); standard yoga mats are 4 to 6 mm"
+    ],
+    [
+     "Material",
+     "NBR foam is soft and cushy; TPE is lighter and grippier"
+    ],
+    [
+     "Size",
+     "Most are about 72 in long and 24 in wide"
+    ],
+    [
+     "Extras",
+     "A carry strap is common"
+    ]
+   ],
+   "fit": "Thick mats are best for floor workouts, stretching and Pilates where the knees and spine need padding. Taller people may want an extra-long mat.",
+   "skip": [
+    "They do balance-heavy yoga; a thick mat can feel wobbly in standing poses",
+    "They want a mat to carry to studio classes every day"
+   ],
+   "tip": "Wipe it down after sweaty workouts and let it dry flat before rolling it up.",
+   "alts": [
+    [
+     "foam-roller",
+     "Pick this as a small recovery gift that pairs well with a mat"
+    ]
+   ],
+   "pairs": [
+    "resistance-band-set",
+    "ab-roller-wheel",
+    "foam-roller"
+   ],
+   "faq": [
+    [
+     "Is a thick mat good for yoga?",
+     "It's great for gentle yoga and floor work. For balance poses, many people prefer a thinner, firmer mat."
+    ],
+    [
+     "Will a thick mat smell when new?",
+     "Some foam mats have a smell out of the box that fades after airing out for a few days."
+    ],
+    [
+     "How do you clean a yoga mat?",
+     "Mild soap and water or a mat spray, then air dry."
+    ]
+   ]
+  },
+  "doorway-pull-up-bar": {
+   "specs": [
+    [
+     "Mounting",
+     "Leverage bars hang on the door trim with no screws; screw-in bars mount inside the frame"
+    ],
+    [
+     "Door fit",
+     "Most fit standard frames about 24 to 32 in wide; check the trim depth"
+    ],
+    [
+     "Grips",
+     "Wide, narrow and neutral grip positions on many bars"
+    ],
+    [
+     "Weight limit",
+     "Check the listed limit and include any added weight"
+    ]
+   ],
+   "fit": "Measure the door width and check the trim. No-screw bars need solid moulding around the frame. Some can also come down to the floor for push-ups and dips.",
+   "skip": [
+    "Their door frames have thin or decorative trim",
+    "They're renting and the bar needs screws"
+   ],
+   "tip": "Can't do a pull-up yet? Loop a resistance band over the bar and put a knee or foot in it for support.",
+   "alts": [
+    [
+     "trx-suspension-trainer",
+     "Pick this for more exercise variety from the same door"
+    ],
+    [
+     "resistance-band-set",
+     "Pick this as a small add-on to help build up to pull-ups"
+    ]
+   ],
+   "pairs": [
+    "resistance-band-set",
+    "ab-roller-wheel",
+    "thick-yoga-mat"
+   ],
+   "faq": [
+    [
+     "Will a doorway pull-up bar damage the door frame?",
+     "Leverage bars put pressure on the trim, so they can mark it. Foam pads help. Very thin trim can crack."
+    ],
+    [
+     "What if they can't do a pull-up yet?",
+     "Start with hangs, negatives (slow lowering) and band-assisted pull-ups."
+    ],
+    [
+     "Can it be removed between uses?",
+     "Yes, no-screw bars lift off in seconds."
+    ]
+   ]
+  },
+  "adjustable-weight-bench": {
+   "specs": [
+    [
+     "Positions",
+     "Flat, incline and often decline; more positions give more exercise options"
+    ],
+    [
+     "Weight capacity",
+     "Check the total for person plus weights"
+    ],
+    [
+     "Pad",
+     "A small gap between seat and back pad is normal; smaller gaps feel better"
+    ],
+    [
+     "Storage",
+     "Some fold or stand on end"
+    ]
+   ],
+   "fit": "Look for a stable base with wide feet and a seat height that lets them plant their feet flat. Taller lifters should check the back pad length.",
+   "skip": [
+    "They only do body-weight or band workouts",
+    "They have no room to keep it out or stand it up"
+   ],
+   "tip": "Use the incline for presses and the flat setting for rows and step-ups. It makes a set of dumbbells feel like a full gym.",
+   "alts": [
+    [
+     "adjustable-dumbbell-set",
+     "Pick this first if they don't have weights yet; the bench works best alongside them"
+    ]
+   ],
+   "pairs": [
+    "adjustable-dumbbell-set",
+    "adjustable-kettlebell",
+    "foam-roller"
+   ],
+   "faq": [
+    [
+     "Do you need a bench with adjustable dumbbells?",
+     "It's not required, but it adds incline presses, supported rows and step-ups, which roughly doubles the exercise list."
+    ],
+    [
+     "Is a decline setting necessary?",
+     "Not for most people. Flat and incline cover nearly all home workouts."
+    ],
+    [
+     "How much space does a weight bench need?",
+     "About 4 to 5 ft long, plus room to move dumbbells on each side."
+    ]
+   ]
+  },
+  "ab-roller-wheel": {
+   "specs": [
+    [
+     "Wheel",
+     "Single or double wheel; wider wheels are more stable"
+    ],
+    [
+     "Handles",
+     "Foam or rubber grips"
+    ],
+    [
+     "Extras",
+     "Many come with a knee pad"
+    ],
+    [
+     "Size",
+     "Small enough for a drawer or gym bag"
+    ]
+   ],
+   "fit": "Beginners should roll from their knees, only as far as they can keep a flat back, and come back. Standing rollouts are an advanced move.",
+   "skip": [
+    "They have lower-back pain",
+    "They're brand new to core work; planks are a better place to start"
+   ],
+   "tip": "Roll toward a wall so it stops you at a safe distance while you build strength.",
+   "alts": [
+    [
+     "resistance-band-set",
+     "Pick this for a small gift with more variety"
+    ]
+   ],
+   "pairs": [
+    "thick-yoga-mat",
+    "doorway-pull-up-bar",
+    "weighted-jump-rope"
+   ],
+   "faq": [
+    [
+     "Is the ab wheel hard?",
+     "Yes, it's one of the toughest core moves. Starting from the knees with short rolls makes it manageable."
+    ],
+    [
+     "Is it bad for your back?",
+     "Done with a sagging lower back it can strain it. Keep the ribs down and stop before the back arches."
+    ],
+    [
+     "Double or single wheel?",
+     "A double or wide wheel is more stable and better for beginners."
+    ]
+   ]
+  },
+  "rucking-backpack": {
+   "specs": [
+    [
+     "Weight",
+     "Carries a ruck plate or weights, often 10 to 30 lb"
+    ],
+    [
+     "Plate pocket",
+     "A dedicated sleeve keeps the weight high and tight against the back"
+    ],
+    [
+     "Straps",
+     "Padded shoulder straps; a sternum strap and hip belt help with heavier loads"
+    ],
+    [
+     "Build",
+     "Heavy-duty fabric and reinforced handles"
+    ]
+   ],
+   "fit": "Plate weight is usually sold separately, so check what's included. The weight should sit high on the back between the shoulder blades. Beginners often start around 10 to 20 lb.",
+   "skip": [
+    "They have back or shoulder issues that haven't been checked",
+    "They want a regular hiking daypack; ruck packs are heavier"
+   ],
+   "tip": "Start on flat ground for 20 to 30 minutes and add time before you add weight.",
+   "alts": [
+    [
+     "adjustable-weighted-vest",
+     "Pick this if they want the load spread across the chest and back"
+    ],
+    [
+     "trekking-poles",
+     "Pick this for hikers who want support rather than extra load"
+    ]
+   ],
+   "pairs": [
+    "darn-tough-hiking-socks",
+    "owala-freesip-water-bottle",
+    "rechargeable-headlamp"
+   ],
+   "faq": [
+    [
+     "What is rucking?",
+     "Walking with a weighted backpack. It turns a walk into a strength and cardio workout with low impact."
+    ],
+    [
+     "How heavy should a ruck be?",
+     "Many people start with 10 to 20 lb and add weight slowly."
+    ],
+    [
+     "Rucking vs weighted vest: which is better?",
+     "A ruck is easier to add and remove and doubles as a bag. A vest spreads load more evenly and moves less."
+    ]
+   ]
+  },
+  "joola-perseus-paddle": {
+   "specs": [
+    [
+     "Face",
+     "Carbon friction surface for spin"
+    ],
+    [
+     "Core",
+     "Polymer honeycomb, with thickness options such as 14 mm and 16 mm"
+    ],
+    [
+     "Shape",
+     "Elongated shape for reach and power"
+    ],
+    [
+     "Approval",
+     "Listed as USA Pickleball approved"
+    ]
+   ],
+   "fit": "Thicker cores (16 mm) feel softer and more controlled; thinner cores (14 mm) feel more powerful. The elongated shape gives reach but a smaller sweet spot than a wide body paddle.",
+   "skip": [
+    "They're new to pickleball; a forgiving paddle is better to learn on",
+    "They prefer a wide-body paddle for blocking at the kitchen"
+   ],
+   "tip": "Add a lead tape or overgrip only after a few sessions. Most players adjust to a new paddle within a week.",
+   "alts": [
+    [
+     "pickleball-paddle-set",
+     "Pick this for a beginner or for a group to share"
+    ]
+   ],
+   "pairs": [
+    "pickleball-overgrips",
+    "pickleball-backpack",
+    "pickleball-court-shoes"
+   ],
+   "faq": [
+    [
+     "Is the JOOLA Perseus good for beginners?",
+     "It's built for experienced players. Beginners usually do better with a more forgiving paddle."
+    ],
+    [
+     "14 mm or 16 mm?",
+     "16 mm for control and soft play at the kitchen; 14 mm for more pop and power."
+    ],
+    [
+     "Is it tournament legal?",
+     "It's listed as USA Pickleball approved. Check the current approved list for the exact model."
+    ]
+   ]
+  },
+  "pickleball-court-shoes": {
+   "specs": [
+    [
+     "Sole",
+     "Flat, non-marking outsole for side-to-side movement"
+    ],
+    [
+     "Support",
+     "Stable sides and a wider base than running shoes"
+    ],
+    [
+     "Court type",
+     "Indoor and outdoor soles differ; outdoor soles are tougher"
+    ],
+    [
+     "Fit",
+     "Snug heel and room at the toes"
+    ]
+   ],
+   "fit": "Court shoes should fit snug at the heel with about a thumb's width at the toe. Try them on in the afternoon when feet are slightly bigger.",
+   "skip": [
+    "They already play in tennis court shoes they like",
+    "You're not sure of their size and can't return them"
+   ],
+   "tip": "Don't play in running shoes. They aren't built for lateral movement and can roll an ankle.",
+   "alts": [
+    [
+     "pickleball-paddle-set",
+     "Pick this as the starter gift if they don't play yet"
+    ]
+   ],
+   "pairs": [
+    "running-socks",
+    "pickleball-backpack",
+    "sneaker-balls"
+   ],
+   "faq": [
+    [
+     "Can you use tennis shoes for pickleball?",
+     "Yes. Tennis court shoes are built for the same side-to-side movement."
+    ],
+    [
+     "Why not running shoes?",
+     "Running shoes are built for forward motion, not quick lateral moves, so they're less stable on court."
+    ],
+    [
+     "Indoor vs outdoor court shoes?",
+     "Indoor soles are softer and grippier on gym floors; outdoor soles last longer on hard courts."
+    ]
+   ]
+  },
+  "portable-pickleball-net": {
+   "specs": [
+    [
+     "Width",
+     "Regulation nets are 22 ft wide"
+    ],
+    [
+     "Height",
+     "Regulation is 36 in at the posts and 34 in at the center"
+    ],
+    [
+     "Frame",
+     "Metal frame that folds into a carry bag"
+    ],
+    [
+     "Setup",
+     "Usually a few minutes once they've done it once"
+    ]
+   ],
+   "fit": "A full regulation court needs about 20 x 44 ft of flat ground, plus some room around it. Driveways, cul-de-sacs and old tennis courts work well.",
+   "skip": [
+    "They play at a club with permanent nets",
+    "They don't have a flat surface big enough to play on"
+   ],
+   "tip": "Add a pack of court line tape or sidewalk chalk so they can mark the kitchen line.",
+   "alts": [
+    [
+     "pickleball-paddle-set",
+     "Pick this if they also need paddles and balls"
+    ]
+   ],
+   "pairs": [
+    "pickleball-paddle-set",
+    "outdoor-pickleballs-12-pack",
+    "pickleball-ball-holder"
+   ],
+   "faq": [
+    [
+     "Are portable nets regulation size?",
+     "Many are 22 ft wide and set to regulation height. Check the listing."
+    ],
+    [
+     "Can you play on a driveway?",
+     "Yes, if it's flat. Mark the lines with chalk or tape."
+    ],
+    [
+     "How sturdy are they?",
+     "Good ones stay up in light wind; add weight to the feet on gusty days."
+    ]
+   ]
+  },
+  "pickleball-ball-holder": {
+   "specs": [
+    [
+     "Type",
+     "Clips onto a waistband, belt or bag strap"
+    ],
+    [
+     "Capacity",
+     "Holds one or two balls"
+    ],
+    [
+     "Ball fit",
+     "Standard indoor and outdoor pickleballs"
+    ],
+    [
+     "Build",
+     "Plastic or silicone, light enough to forget it's there"
+    ]
+   ],
+   "fit": "Fits most waistbands. Check that it grips leggings and skirts securely if that's what they play in.",
+   "skip": [
+    "They play with deep pockets and never miss a serve"
+   ],
+   "tip": "Keeping the second ball on the hip speeds up serving and cuts down on ball chasing between points.",
+   "alts": [
+    [
+     "pickleball-overgrips",
+     "Pick this for another small pickleball gift"
+    ]
+   ],
+   "pairs": [
+    "outdoor-pickleballs-12-pack",
+    "pickleball-overgrips",
+    "cooling-towels-4-pack"
+   ],
+   "faq": [
+    [
+     "Does it fit all pickleballs?",
+     "Most fit standard indoor and outdoor balls."
+    ],
+    [
+     "Does it fall off?",
+     "A good clip stays put on most waistbands. Check reviews for leggings."
+    ],
+    [
+     "Is it a good stocking stuffer?",
+     "Yes, it's tiny and handy every game."
+    ]
+   ]
+  },
+  "pickleball-eyewear": {
+   "specs": [
+    [
+     "Lens",
+     "Impact-resistant polycarbonate"
+    ],
+    [
+     "Shape",
+     "Wraparound to protect from the side"
+    ],
+    [
+     "Tint",
+     "Clear for indoors, tinted or polarized for outdoors"
+    ],
+    [
+     "Extras",
+     "Anti-fog coating and rubber nose pads on many"
+    ]
+   ],
+   "fit": "Look for a snug fit that doesn't slide when they lunge. People who wear prescription glasses can find over-the-glasses styles.",
+   "skip": [
+    "They already wear impact-rated sports glasses"
+   ],
+   "tip": "Eye injuries happen most at the kitchen line during fast exchanges. Eyewear is smart even for casual players.",
+   "alts": [
+    [
+     "goodr-sunglasses",
+     "Pick this for sunglasses with style that also suit outdoor play"
+    ]
+   ],
+   "pairs": [
+    "pickleball-overgrips",
+    "cooling-towels-4-pack",
+    "pickleball-ball-holder"
+   ],
+   "faq": [
+    [
+     "Is eyewear required in pickleball?",
+     "Not usually, but it's recommended because balls travel fast at close range."
+    ],
+    [
+     "Can you wear it over glasses?",
+     "Some styles are made to fit over prescription glasses."
+    ],
+    [
+     "Clear or tinted?",
+     "Clear indoors, tinted outdoors."
+    ]
+   ]
+  },
+  "indoor-pickleballs": {
+   "specs": [
+    [
+     "Holes",
+     "About 26 larger holes"
+    ],
+    [
+     "Feel",
+     "Softer and lighter than outdoor balls, so they play slower"
+    ],
+    [
+     "Approval",
+     "Look for USA Pickleball approval for league play"
+    ],
+    [
+     "Colors",
+     "Bright colors that stand out against gym floors"
+    ]
+   ],
+   "fit": "Best for gyms and rec centers. They're slower and easier to control, which makes them nice for beginners and kids.",
+   "skip": [
+    "They mostly play outside",
+    "Their club supplies balls"
+   ],
+   "tip": "The slower speed also makes indoor balls good for driveway practice with kids.",
+   "alts": [
+    [
+     "outdoor-pickleballs-12-pack",
+     "Pick this if they play outside"
+    ]
+   ],
+   "pairs": [
+    "pickleball-ball-holder",
+    "pickleball-overgrips",
+    "pickleball-paddle-set"
+   ],
+   "faq": [
+    [
+     "Can you use indoor balls outside?",
+     "You can, but they're slower, blow around in wind and wear faster on rough courts."
+    ],
+    [
+     "Indoor vs outdoor balls?",
+     "Indoor balls are softer with bigger holes; outdoor balls are harder with smaller holes."
+    ],
+    [
+     "How long do they last?",
+     "Usually longer than outdoor balls, because gym floors are smoother."
+    ]
+   ]
+  },
+  "golf-chipping-net": {
+   "specs": [
+    [
+     "Setup",
+     "Spring frame pops open in seconds and twists down into a flat bag"
+    ],
+    [
+     "Targets",
+     "One large hoop or several target rings with different scores"
+    ],
+    [
+     "Size",
+     "Often around 2 to 3 ft across, light enough to move around the yard"
+    ],
+    [
+     "Shots",
+     "Chips, pitches and short lobs; not full swings"
+    ]
+   ],
+   "fit": "Fits any small yard or open garage. Indoors, use foam or limited-flight balls. For full swings with irons or a driver, they'll need a proper hitting net instead.",
+   "skip": [
+    "They want to hit full shots at home",
+    "They have no yard and no space indoors for foam-ball practice"
+   ],
+   "tip": "Turn it into a game: 10 balls from 3 different distances, keep score, and try to beat it next week.",
+   "alts": [
+    [
+     "indoor-putting-green",
+     "Pick this for short-game practice that works in the living room"
+    ],
+    [
+     "golf-swing-trainer",
+     "Pick this for swing practice without needing to hit balls"
+    ]
+   ],
+   "pairs": [
+    "premium-golf-balls",
+    "golf-swing-trainer",
+    "indoor-putting-green"
+   ],
+   "faq": [
+    [
+     "Can you use a chipping net indoors?",
+     "With foam or practice balls, yes. Real golf balls belong outside."
+    ],
+    [
+     "Will it stop full swings?",
+     "No. Chipping nets are for short shots; full swings need a hitting net."
+    ],
+    [
+     "Is it good for kids learning golf?",
+     "Very. Target games make short-game practice feel like play."
+    ]
+   ]
+  },
+  "golf-swing-trainer": {
+   "specs": [
+    [
+     "Type",
+     "A weighted or whippy shaft with a real-style grip"
+    ],
+    [
+     "Length",
+     "Full-length trainers mimic a driver or iron; shorter ones are easier indoors"
+    ],
+    [
+     "What it trains",
+     "Tempo, sequencing and lag, plus a pre-round warm-up"
+    ],
+    [
+     "Feedback",
+     "Some click or bend when the timing is right"
+    ]
+   ],
+   "fit": "Check ceiling height and room to swing before indoor use. Shorter trainers suit smaller rooms and juniors.",
+   "skip": [
+    "They want numbers on real shots; a launch monitor does that",
+    "They have nowhere safe to make a full swing"
+   ],
+   "tip": "Ten slow swings before the first tee loosens the hips and shoulders better than a few rushed range balls.",
+   "alts": [
+    [
+     "garmin-approach-r10",
+     "Pick this for data on every real shot"
+    ],
+    [
+     "golf-chipping-net",
+     "Pick this for hitting real balls in the yard"
+    ]
+   ],
+   "pairs": [
+    "indoor-putting-green",
+    "golf-chipping-net",
+    "premium-golf-balls"
+   ],
+   "faq": [
+    [
+     "Do swing trainers really help?",
+     "Used regularly, they help with tempo and sequencing, two of the most common faults for amateurs."
+    ],
+    [
+     "Can you use one indoors?",
+     "Yes if there's room for a full swing. Check the ceiling and furniture first."
+    ],
+    [
+     "Are they good for beginners?",
+     "Yes. They build feel for a good swing without the frustration of watching where the ball goes."
+    ]
+   ]
+  },
+  "garmin-approach-r10": {
+   "specs": [
+    [
+     "What it does",
+     "Portable launch monitor that measures shots and shows data on a phone or tablet"
+    ],
+    [
+     "Data",
+     "Club speed, ball speed, launch angle, carry distance and more"
+    ],
+    [
+     "Simulation",
+     "Can play virtual courses at home through the Garmin Golf app with a membership"
+    ],
+    [
+     "Setup",
+     "Sits on a small tripod behind the ball"
+    ],
+    [
+     "Battery",
+     "Rechargeable, roughly a full range session per charge"
+    ]
+   ],
+   "fit": "It needs space behind the ball and a net or open range in front. Check Garmin's setup distances before buying for indoor use.",
+   "skip": [
+    "They have no room for a hitting net and only play on the course",
+    "They want precise spin data like a pro studio monitor"
+   ],
+   "tip": "Use it on the driving range first to learn real carry distances for each club.",
+   "alts": [
+    [
+     "golf-swing-trainer",
+     "Pick this for a smaller swing gift"
+    ],
+    [
+     "golf-gps-watch",
+     "Pick this if they'd rather have help on the course"
+    ]
+   ],
+   "pairs": [
+    "golf-chipping-net",
+    "premium-golf-balls",
+    "golf-trunk-organizer"
+   ],
+   "faq": [
+    [
+     "Does the Approach R10 work indoors?",
+     "Yes, with enough room and a hitting net. Check Garmin's setup guidance."
+    ],
+    [
+     "Do you need a subscription?",
+     "Shot data works with the app. Home virtual course play uses a Garmin Golf membership."
+    ],
+    [
+     "Is it accurate?",
+     "It's popular with golfers for its value. Spin is estimated, so it's not as precise as studio launch monitors."
+    ]
+   ]
+  },
+  "magnetic-golf-towel": {
+   "specs": [
+    [
+     "Attachment",
+     "Strong magnet sticks to cart frames and the metal of iron heads"
+    ],
+    [
+     "Material",
+     "Waffle-weave microfiber that grabs dirt from grooves"
+    ],
+    [
+     "Size",
+     "Typically around 16 x 24 in"
+    ],
+    [
+     "Backup",
+     "Some also have a carabiner clip for push carts and carry bags"
+    ]
+   ],
+   "fit": "One size fits all. If they walk with a carry bag, choose a towel that also has a clip, since there's less metal for the magnet.",
+   "skip": [
+    "They already have a large tour-style towel they love",
+    "They carry their bag and the towel has no clip"
+   ],
+   "tip": "Wet one corner for the clubface and keep the rest dry for grips and hands.",
+   "alts": [
+    [
+     "golf-divot-tool",
+     "Pick this for another small gift they'll use every round"
+    ]
+   ],
+   "pairs": [
+    "golf-divot-tool",
+    "premium-golf-balls",
+    "golf-headcovers"
+   ],
+   "faq": [
+    [
+     "Does the magnet stick to a golf cart?",
+     "Yes, to the metal frame by the bag well. It also sticks to iron heads."
+    ],
+    [
+     "Is it machine washable?",
+     "Most are. Skip fabric softener so the microfiber stays grippy."
+    ],
+    [
+     "Is it a good stocking stuffer?",
+     "One of the best. Every golfer needs a towel, and it's easy to wrap."
+    ]
+   ]
+  },
+  "golf-trunk-organizer": {
+   "specs": [
+    [
+     "Compartments",
+     "Separate bays for shoes, balls, gloves and a change of clothes"
+    ],
+    [
+     "Shoe bay",
+     "Vented so wet shoes can air out"
+    ],
+    [
+     "Storage",
+     "Folds flat when they need the whole trunk"
+    ],
+    [
+     "Size",
+     "Compact and large versions; check against the trunk and bag"
+    ]
+   ],
+   "fit": "Measure the trunk first. In smaller cars, a compact organizer leaves room for the golf bag to lie flat.",
+   "skip": [
+    "Their golf bag barely fits in the car already",
+    "They keep everything in their bag and like it that way"
+   ],
+   "tip": "Stock it with a spare glove, a rain layer and a sleeve of balls, so a forgotten item never ruins a round.",
+   "alts": [
+    [
+     "under-armour-duffle-bag",
+     "Pick this for a bag they can carry into the clubhouse or locker room"
+    ]
+   ],
+   "pairs": [
+    "magnetic-golf-towel",
+    "premium-golf-balls",
+    "golf-rangefinder"
+   ],
+   "faq": [
+    [
+     "Will it fit a sedan?",
+     "Compact versions fit most sedans with room left for a golf bag. Check the dimensions."
+    ],
+    [
+     "Does it hold golf shoes?",
+     "Yes, most have a separate, vented shoe space."
+    ],
+    [
+     "Who's it best for?",
+     "Golfers who drive straight from work or play several times a week and live out of their trunk."
+    ]
+   ]
+  },
+  "golf-gps-watch": {
+   "specs": [
+    [
+     "Distances",
+     "Front, middle and back of the green, plus hazards and layups"
+    ],
+    [
+     "Courses",
+     "Most come with tens of thousands of preloaded courses that update through an app"
+    ],
+    [
+     "Battery",
+     "Usually several rounds per charge; more on dedicated golf watches"
+    ],
+    [
+     "Extras",
+     "Score keeping and shot tracking on many; some double as fitness watches"
+    ]
+   ],
+   "fit": "Look at case size if they have small wrists. Decide whether it'll be an everyday watch or golf-only, since that changes which model makes sense.",
+   "skip": [
+    "They want an exact number to the flag; a rangefinder is more precise",
+    "They don't like wearing a watch"
+   ],
+   "tip": "Turn on auto hole advance so it's ready on every tee without touching it.",
+   "alts": [
+    [
+     "golf-rangefinder",
+     "Pick this for exact yardages to the pin"
+    ]
+   ],
+   "pairs": [
+    "magnetic-golf-towel",
+    "premium-golf-balls",
+    "golf-trunk-organizer"
+   ],
+   "faq": [
+    [
+     "Do golf watches need a subscription?",
+     "Basic distances usually don't. Some advanced features in companion apps may cost extra."
+    ],
+    [
+     "Golf watch or rangefinder?",
+     "A watch is quick and hands-free. A rangefinder gives the exact distance to the flag."
+    ],
+    [
+     "Will it have my course?",
+     "Most watches preload a huge list of courses worldwide. Check the brand's course finder if they play somewhere remote."
+    ]
+   ]
+  },
+  "golf-divot-tool": {
+   "specs": [
+    [
+     "Use",
+     "Repairs pitch marks on greens and holds a ball marker"
+    ],
+    [
+     "Build",
+     "Metal body with a removable magnetic ball marker"
+    ],
+    [
+     "Styles",
+     "Fixed prongs or switchblade style that folds away"
+    ],
+    [
+     "Personalizing",
+     "Many can be engraved with initials or a club logo"
+    ]
+   ],
+   "fit": "One size fits everyone. A switchblade style is safer in a pocket.",
+   "skip": [
+    "They already carry a favorite tool they've used for years"
+   ],
+   "tip": "Push the prongs in at the edge of the mark and ease the turf toward the center. Don't lift up, which tears the roots.",
+   "alts": [
+    [
+     "magnetic-golf-towel",
+     "Pick this for another useful stocking stuffer"
+    ],
+    [
+     "golf-headcovers",
+     "Pick this for a gift with more personality"
+    ]
+   ],
+   "pairs": [
+    "golf-headcovers",
+    "premium-golf-balls",
+    "magnetic-golf-towel"
+   ],
+   "faq": [
+    [
+     "What does a divot tool do?",
+     "It fixes the small dents a ball makes landing on the green, and most hold a ball marker too."
+    ],
+    [
+     "Can you engrave one?",
+     "Many are sold engraved or engravable, which makes it a nice keepsake gift."
+    ],
+    [
+     "Is it a good gift for beginners?",
+     "Yes. Fixing pitch marks is good etiquette at every level."
+    ]
+   ]
+  },
+  "golf-headcovers": {
+   "specs": [
+    [
+     "Club fit",
+     "Sold for drivers, fairway woods or hybrids; driver covers are most common"
+    ],
+    [
+     "Material",
+     "Plush or knit with an elastic or long sock neck"
+    ],
+    [
+     "Style",
+     "Animal and novelty designs"
+    ],
+    [
+     "Job",
+     "Protects club heads and shafts from scuffs in the bag"
+    ]
+   ],
+   "fit": "Check which club it's for. Most driver covers fit modern 460cc heads; fairway and hybrid covers are smaller.",
+   "skip": [
+    "They prefer a matching set from their club maker",
+    "They like plain, understated gear"
+   ],
+   "tip": "A novelty driver cover is a great conversation starter on the first tee and makes their bag easy to spot.",
+   "alts": [
+    [
+     "golf-divot-tool",
+     "Pick this for a smaller gift they'll use every round"
+    ]
+   ],
+   "pairs": [
+    "golf-divot-tool",
+    "magnetic-golf-towel",
+    "premium-golf-balls"
+   ],
+   "faq": [
+    [
+     "Will it fit my driver?",
+     "Most novelty driver covers fit standard modern drivers. Check the listing for the size."
+    ],
+    [
+     "Do headcovers protect clubs?",
+     "Yes. They stop scratches, dings and rattling in the bag."
+    ],
+    [
+     "Are they a good gift?",
+     "Yes, especially for golfers who like a bit of personality on the course."
+    ]
+   ]
+  },
+  "fitness-tracker": {
+   "specs": [
+    [
+     "Tracks",
+     "Steps, heart rate, sleep and workouts"
+    ],
+    [
+     "Display",
+     "Small touchscreen on most bands"
+    ],
+    [
+     "Battery",
+     "Often about a week, depending on model"
+    ],
+    [
+     "App",
+     "Phone app for trends; some brands charge for premium insights"
+    ]
+   ],
+   "fit": "Check the band size and that it works with their phone. Slimmer bands suit smaller wrists.",
+   "skip": [
+    "They want built-in GPS for running without a phone",
+    "They hate wearing anything to bed"
+   ],
+   "tip": "Turn on move reminders. A nudge every hour is the feature people stick with.",
+   "alts": [
+    [
+     "garmin-forerunner-165",
+     "Pick this for runners who want built-in GPS and training plans"
+    ]
+   ],
+   "pairs": [
+    "owala-freesip-water-bottle",
+    "adjustable-weighted-vest",
+    "running-socks"
+   ],
+   "faq": [
+    [
+     "Does it work with iPhone and Android?",
+     "Most trackers do. Check the listing."
+    ],
+    [
+     "Is a subscription needed?",
+     "Basic tracking is free with most brands. Some offer paid extras."
+    ],
+    [
+     "Tracker or smartwatch?",
+     "Trackers are slimmer with longer battery; smartwatches run more apps."
+    ]
+   ]
+  },
+  "oofos-recovery-slides": {
+   "specs": [
+    [
+     "Foam",
+     "OOfoam, designed to absorb more impact than standard footwear foam"
+    ],
+    [
+     "Styles",
+     "Slides, sandals and clogs"
+    ],
+    [
+     "Sizing",
+     "Whole sizes"
+    ],
+    [
+     "Care",
+     "Hand or machine wash cold, then air dry away from heat"
+    ]
+   ],
+   "fit": "OOFOS come in whole sizes. If they're between sizes, check the brand's chart for which way to go.",
+   "skip": [
+    "You don't know their shoe size",
+    "They want a sandal for long hikes"
+   ],
+   "tip": "Leave them by the door for after runs and long shifts on their feet.",
+   "alts": [
+    [
+     "leg-compression-massager",
+     "Pick this for a bigger recovery gift"
+    ]
+   ],
+   "pairs": [
+    "running-socks",
+    "foam-roller",
+    "mini-massage-gun"
+   ],
+   "faq": [
+    [
+     "Do OOFOS run big or small?",
+     "They come in whole sizes. Use the brand's size chart if they're between sizes."
+    ],
+    [
+     "Are they good for runners?",
+     "Yes, they're a popular post-run recovery shoe."
+    ],
+    [
+     "Can you leave them in the sun?",
+     "Keep them out of high heat, like a hot car, which can warp the foam."
+    ]
+   ]
+  },
+  "insulated-tumbler-40-oz": {
+   "specs": [
+    [
+     "Capacity",
+     "40 oz"
+    ],
+    [
+     "Handle",
+     "Built-in handle with a tapered base for cup holders"
+    ],
+    [
+     "Lid",
+     "Straw lid, often with a rotating cover"
+    ],
+    [
+     "Insulation",
+     "Double-wall stainless steel for hot or cold drinks"
+    ]
+   ],
+   "fit": "Check that the base fits their car's cup holders. It's big, which is the point for long days.",
+   "skip": [
+    "They need a fully leak-proof bottle to toss in a bag",
+    "They prefer something smaller"
+   ],
+   "tip": "Fill it with ice water for a few minutes before the real drink to keep it cold longest.",
+   "alts": [
+    [
+     "owala-freesip-water-bottle",
+     "Pick this for a leak-proof bottle that rides in a bag"
+    ]
+   ],
+   "pairs": [
+    "liquid-iv-hydration",
+    "owala-freesip-water-bottle",
+    "stadium-seat"
+   ],
+   "faq": [
+    [
+     "Does it fit cup holders?",
+     "Most 40 oz tumblers taper at the base to fit common car cup holders."
+    ],
+    [
+     "Is it leak-proof?",
+     "Straw lids aren't fully leak-proof. Keep it upright."
+    ],
+    [
+     "Hot or cold?",
+     "Both, though most people use it for cold drinks."
+    ]
+   ]
+  },
+  "liquid-iv-hydration": {
+   "specs": [
+    [
+     "Format",
+     "Single-serve powder sticks"
+    ],
+    [
+     "Mixing",
+     "One stick in about 16 oz of water"
+    ],
+    [
+     "Ingredients",
+     "Electrolytes; the original line contains sugar"
+    ],
+    [
+     "Options",
+     "Many flavors plus a sugar-free line"
+    ]
+   ],
+   "fit": "Handy for hot days, long workouts and travel. Anyone watching sugar or sodium should check the label or pick the sugar-free version.",
+   "skip": [
+    "They're on a low-sodium diet",
+    "They don't like flavored drinks"
+   ],
+   "tip": "Stash a few sticks in the gym bag, the car and the golf bag.",
+   "alts": [
+    [
+     "energy-gels",
+     "Pick this for runners who need fuel as well as fluids"
+    ]
+   ],
+   "pairs": [
+    "owala-freesip-water-bottle",
+    "cooling-towels-4-pack",
+    "insulated-tumbler-40-oz"
+   ],
+   "faq": [
+    [
+     "Does Liquid I.V. contain sugar?",
+     "The original does. There's a sugar-free line too."
+    ],
+    [
+     "Who is it for?",
+     "People sweating a lot in heat or long sessions, and travelers."
+    ],
+    [
+     "How much water per stick?",
+     "About 16 oz."
+    ]
+   ]
+  },
+  "sneaker-balls": {
+   "specs": [
+    [
+     "Use",
+     "Freshens shoes, gym bags and lockers"
+    ],
+    [
+     "How it works",
+     "Twist to open the vents, twist to close"
+    ],
+    [
+     "Pack",
+     "Usually three pairs"
+    ],
+    [
+     "Scent",
+     "Fresh scents that vary by pack"
+    ]
+   ],
+   "fit": "Fits most adult and kids' shoes. Close them when not in use to make them last longer.",
+   "skip": [
+    "They're sensitive to fragrance"
+   ],
+   "tip": "One in the gym bag and one in each pair of sports shoes makes a noticeable difference.",
+   "alts": [
+    [
+     "boot-dryer",
+     "Pick this to dry shoes out, which tackles odor at the source"
+    ]
+   ],
+   "pairs": [
+    "running-socks",
+    "under-armour-duffle-bag",
+    "pickleball-court-shoes"
+   ],
+   "faq": [
+    [
+     "Do sneaker balls work?",
+     "They mask and absorb odor well. Drying shoes fully works even better alongside them."
+    ],
+    [
+     "How long do they last?",
+     "Several months with regular use, longer if closed between uses."
+    ],
+    [
+     "Are they a good stocking stuffer?",
+     "Yes, they're small, useful and fun for teens."
+    ]
+   ]
+  },
+  "leg-compression-massager": {
+   "specs": [
+    [
+     "Coverage",
+     "Feet and calves, or full legs on bigger models"
+    ],
+    [
+     "Modes",
+     "Several massage modes and pressure levels"
+    ],
+    [
+     "Power",
+     "Rechargeable or plug-in"
+    ],
+    [
+     "Fit",
+     "Wraps that adjust to leg size; some offer extenders"
+    ]
+   ],
+   "fit": "Check the leg circumference range, especially for larger calves and thighs.",
+   "skip": [
+    "They have circulation problems, blood clots or swelling; check with a doctor first",
+    "They want something small for travel"
+   ],
+   "tip": "A session after a long run or a long day standing is when it feels best.",
+   "alts": [
+    [
+     "mini-massage-gun",
+     "Pick this for a smaller recovery gift"
+    ],
+    [
+     "foam-roller",
+     "Pick this for a simple recovery tool"
+    ]
+   ],
+   "pairs": [
+    "oofos-recovery-slides",
+    "foam-roller",
+    "running-socks"
+   ],
+   "faq": [
+    [
+     "Are leg compression massagers safe?",
+     "For most healthy people, yes. Anyone with circulation problems should ask a doctor first."
+    ],
+    [
+     "Do they fit larger legs?",
+     "Check the size range; some models offer extenders."
+    ],
+    [
+     "How long is a session?",
+     "Usually 15 to 30 minutes."
+    ]
+   ]
+  },
+  "running-belt-bag": {
+   "specs": [
+    [
+     "Holds",
+     "Phone, keys, cards and small items"
+    ],
+    [
+     "Wear",
+     "Adjustable strap for cross-body or waist"
+    ],
+    [
+     "Material",
+     "Water-resistant nylon on many"
+    ],
+    [
+     "Pockets",
+     "Main zip pocket plus a small inner pocket"
+    ]
+   ],
+   "fit": "Adjustable straps fit most. Check the pocket size against bigger phones.",
+   "skip": [
+    "They want something low-bounce for running",
+    "They need to carry a water bottle"
+   ],
+   "tip": "Wear it cross-body at games, concerts and airports, where bags often have size limits.",
+   "alts": [
+    [
+     "spibelt-running-belt",
+     "Pick this for a low-bounce belt made for running"
+    ]
+   ],
+   "pairs": [
+    "owala-freesip-water-bottle",
+    "goodr-sunglasses",
+    "sneaker-balls"
+   ],
+   "faq": [
+    [
+     "Is a belt bag good for running?",
+     "For walks and easy jogs. For real runs, a slimmer running belt bounces less."
+    ],
+    [
+     "Does it fit large phones?",
+     "Most do; check the pocket size."
+    ],
+    [
+     "Cross-body or waist?",
+     "Either, thanks to the adjustable strap."
+    ]
+   ]
+  },
+  "sports-trivia-book": {
+   "specs": [
+    [
+     "Content",
+     "Questions and fun facts across major sports"
+    ],
+    [
+     "Format",
+     "Paperback"
+    ],
+    [
+     "Ages",
+     "Check the age range; many are written for kids and teens"
+    ],
+    [
+     "Use",
+     "Road trips, game nights and halftime"
+    ]
+   ],
+   "fit": "Pick one that matches their age and covers their favorite sports.",
+   "skip": [
+    "They'd rather have gear than a book"
+   ],
+   "tip": "Use it as a quiz on the drive to games. It's a screen-free way to pass the time.",
+   "alts": [
+    [
+     "stadium-seat",
+     "Pick this for fans who go to games"
+    ]
+   ],
+   "pairs": [
+    "stadium-seat",
+    "insulated-tumbler-40-oz",
+    "light-up-basketball"
+   ],
+   "faq": [
+    [
+     "Is it good for kids?",
+     "Many sports trivia books are written for kids and teens; check the age range."
+    ],
+    [
+     "Does it cover all sports?",
+     "Most cover the big ones like football, basketball, baseball and soccer."
+    ],
+    [
+     "Is it a good stocking stuffer?",
+     "Yes, it's flat, easy to wrap and fun for the whole family."
+    ]
+   ]
+  },
+  "ski-goggles": {
+   "specs": [
+    [
+     "Lenses",
+     "Magnetic lenses swap in seconds for sun or flat light"
+    ],
+    [
+     "Lens shape",
+     "Cylindrical or spherical; spherical gives wider view"
+    ],
+    [
+     "Fit",
+     "Helmet-compatible strap"
+    ],
+    [
+     "Extras",
+     "Anti-fog coating and often a spare lens"
+    ]
+   ],
+   "fit": "Check they fit with their helmet and face shape. Glasses wearers should look for over-the-glasses designs.",
+   "skip": [
+    "They already have goggles they like",
+    "They ski once a year and rent everything"
+   ],
+   "tip": "Never wipe the inside of the lens; it can damage the anti-fog coating. Let it air dry.",
+   "alts": [
+    [
+     "fleece-neck-gaiter",
+     "Pick this for a smaller winter gift"
+    ]
+   ],
+   "pairs": [
+    "fleece-neck-gaiter",
+    "merino-base-layer",
+    "hand-warmers-bulk-pack"
+   ],
+   "faq": [
+    [
+     "Which lens color is best?",
+     "Darker lenses for sunny days, lighter lenses for cloudy or flat light."
+    ],
+    [
+     "Do they fit over glasses?",
+     "Some models are designed to; check the listing."
+    ],
+    [
+     "Why magnetic lenses?",
+     "They swap fast without fingerprints, so changing for conditions is easy."
+    ]
+   ]
+  },
+  "heated-socks": {
+   "specs": [
+    [
+     "Heat",
+     "Elements in the toe area, where feet get cold first"
+    ],
+    [
+     "Battery",
+     "Rechargeable packs attach at the cuff"
+    ],
+    [
+     "Levels",
+     "Several heat settings"
+    ],
+    [
+     "Fabric",
+     "Thermal blend"
+    ]
+   ],
+   "fit": "Use the size chart. They should fit snug so the heat reaches the toes. Check the battery packs fit inside their boots.",
+   "skip": [
+    "They have circulation or nerve problems in their feet; ask a doctor first",
+    "They don't want to manage batteries"
+   ],
+   "tip": "Charge them fully the night before. Batteries last longest on low.",
+   "alts": [
+    [
+     "darn-tough-hiking-socks",
+     "Pick this for warm socks with no batteries"
+    ]
+   ],
+   "pairs": [
+    "heated-gloves",
+    "hand-warmers-bulk-pack",
+    "boot-dryer"
+   ],
+   "faq": [
+    [
+     "How long do they stay warm?",
+     "Several hours per charge, depending on the heat level."
+    ],
+    [
+     "Can you wash them?",
+     "Remove the batteries first, then follow the care instructions."
+    ],
+    [
+     "Do they work in ski boots?",
+     "Usually, if the battery pack sits above the boot cuff."
+    ]
+   ]
+  },
+  "merino-base-layer": {
+   "specs": [
+    [
+     "Fabric",
+     "Merino wool or a merino blend"
+    ],
+    [
+     "Weight",
+     "Lightweight, midweight or heavyweight"
+    ],
+    [
+     "Fit",
+     "Close-fitting for layering"
+    ],
+    [
+     "Care",
+     "Cold wash, lay flat or hang to dry"
+    ]
+   ],
+   "fit": "Base layers should fit close without squeezing. Midweight covers most winter activities.",
+   "skip": [
+    "They're allergic to wool"
+   ],
+   "tip": "Merino resists odor, so they can wear it a few times before washing.",
+   "alts": [
+    [
+     "heated-vest",
+     "Pick this for active warmth on very cold days"
+    ]
+   ],
+   "pairs": [
+    "fleece-neck-gaiter",
+    "darn-tough-hiking-socks",
+    "ski-goggles"
+   ],
+   "faq": [
+    [
+     "Is merino itchy?",
+     "Fine merino is soft and usually not itchy."
+    ],
+    [
+     "Which weight should I get?",
+     "Midweight suits most winter activities."
+    ],
+    [
+     "How do you wash merino?",
+     "Cold wash and lay flat to dry. Avoid the dryer."
+    ]
+   ]
+  },
+  "heated-gloves": {
+   "specs": [
+    [
+     "Heat",
+     "Elements along the back of the hand and fingers"
+    ],
+    [
+     "Battery",
+     "Rechargeable packs, often in a cuff pocket"
+    ],
+    [
+     "Levels",
+     "Usually three"
+    ],
+    [
+     "Extras",
+     "Touchscreen fingertips and waterproof shells on many"
+    ]
+   ],
+   "fit": "Measure their hand and use the size chart. Gloves that are too tight cut circulation and feel colder.",
+   "skip": [
+    "They need thin gloves for fine finger work",
+    "They don't want to manage batteries"
+   ],
+   "tip": "Start on high, then drop to low once hands are warm.",
+   "alts": [
+    [
+     "hand-warmers-bulk-pack",
+     "Pick this for a simpler option"
+    ]
+   ],
+   "pairs": [
+    "heated-vest",
+    "heated-socks",
+    "fleece-neck-gaiter"
+   ],
+   "faq": [
+    [
+     "How long do they last?",
+     "Several hours per charge."
+    ],
+    [
+     "Are they waterproof?",
+     "Many are; check the listing."
+    ],
+    [
+     "Can you use a phone?",
+     "Some have touchscreen fingertips."
+    ]
+   ]
+  },
+  "fleece-neck-gaiter": {
+   "specs": [
+    [
+     "Material",
+     "Fleece or fleece-lined"
+    ],
+    [
+     "Use",
+     "Neck warmer or face cover"
+    ],
+    [
+     "Fit",
+     "Stretchy, one size fits most adults"
+    ],
+    [
+     "Care",
+     "Machine washable"
+    ]
+   ],
+   "fit": "One size fits most adults; kids' sizes exist. Thinner gaiters fit better under helmets.",
+   "skip": [
+    "They prefer scarves"
+   ],
+   "tip": "Pull it up over the nose on the chairlift. It's the coldest part of a ski day.",
+   "alts": [
+    [
+     "hand-warmers-bulk-pack",
+     "Pick this for another small winter gift"
+    ]
+   ],
+   "pairs": [
+    "hand-warmers-bulk-pack",
+    "merino-base-layer",
+    "ski-goggles"
+   ],
+   "faq": [
+    [
+     "Is it good for running?",
+     "Yes, on cold days. It's easy to pull down once warm."
+    ],
+    [
+     "Is it washable?",
+     "Yes, most are machine washable."
+    ],
+    [
+     "Does it fit under a helmet?",
+     "Most do."
+    ]
+   ]
+  },
+  "boot-dryer": {
+   "specs": [
+    [
+     "Type",
+     "Electric dryer for boots, shoes and gloves"
+    ],
+    [
+     "Drying",
+     "Gentle warm air or convection heat"
+    ],
+    [
+     "Timer",
+     "Some have timers or shut-off"
+    ],
+    [
+     "Fit",
+     "Extension tubes on some models for tall boots"
+    ]
+   ],
+   "fit": "Works with most boots and shoes. Check whether tall boots fit and whether glove attachments are included.",
+   "skip": [
+    "They rarely get their shoes wet",
+    "They don't have an outlet near where they leave boots"
+   ],
+   "tip": "Run it overnight after a ski day or a wet run so everything's dry by morning.",
+   "alts": [
+    [
+     "sneaker-balls",
+     "Pick this for a smaller odor fix"
+    ]
+   ],
+   "pairs": [
+    "heated-socks",
+    "darn-tough-hiking-socks",
+    "microspikes-traction"
+   ],
+   "faq": [
+    [
+     "Is it safe for leather boots?",
+     "Gentle-heat dryers suit most boots; check the listing."
+    ],
+    [
+     "How long does it take?",
+     "A few hours to overnight."
+    ],
+    [
+     "Does it work for gloves?",
+     "Many include glove attachments."
+    ]
+   ]
+  },
+  "stadium-seat": {
+   "specs": [
+    [
+     "Cushion",
+     "Padded seat with back support"
+    ],
+    [
+     "Fit",
+     "Hooks or clips onto most bleachers"
+    ],
+    [
+     "Carry",
+     "Folds flat with a shoulder strap"
+    ],
+    [
+     "Extras",
+     "Pockets and sometimes a cup holder"
+    ]
+   ],
+   "fit": "Check seat width against the bleachers they sit on. Wider seats are comfier but may not fit tight rows.",
+   "skip": [
+    "Their stadium doesn't allow seat cushions",
+    "They sit in chair seats, not bleachers"
+   ],
+   "tip": "Check the venue's rules before game day; some limit seat size.",
+   "alts": [
+    [
+     "portable-camp-chair",
+     "Pick this for tailgates and fields without bleachers"
+    ]
+   ],
+   "pairs": [
+    "hand-warmers-bulk-pack",
+    "insulated-tumbler-40-oz",
+    "fleece-neck-gaiter"
+   ],
+   "faq": [
+    [
+     "Do stadium seats fit all bleachers?",
+     "Most fit standard bleachers; check the width."
+    ],
+    [
+     "Are they allowed at stadiums?",
+     "Rules vary; check the venue."
+    ],
+    [
+     "Who are they for?",
+     "Sports parents and fans who sit through long games on hard benches."
+    ]
+   ]
+  },
+  "garmin-forerunner-165": {
+   "specs": [
+    [
+     "Screen",
+     "Bright AMOLED touchscreen plus five buttons"
+    ],
+    [
+     "GPS",
+     "Built-in GPS, so they can leave the phone at home"
+    ],
+    [
+     "Training",
+     "Free Garmin Coach plans, daily suggested workouts and recovery time"
+    ],
+    [
+     "Versions",
+     "Standard and Music editions; Music stores playlists for phone-free runs"
+    ],
+    [
+     "Battery",
+     "Garmin lists roughly a week or more in smartwatch mode, less with GPS running"
+    ]
+   ],
+   "fit": "One case size that suits most wrists, with a soft silicone band. If they want to run with music and no phone, get the Music edition and pair it with Bluetooth headphones.",
+   "skip": [
+    "They want maps and turn-by-turn trail navigation; that's in higher-end Garmin models",
+    "They mostly want smart notifications and apps, not running data"
+   ],
+   "tip": "Turn on the Garmin Coach plan for their next race. It adapts week to week and keeps them consistent.",
+   "alts": [
+    [
+     "fitness-tracker",
+     "Pick this for a slimmer, simpler everyday tracker"
+    ],
+    [
+     "shokz-openrun",
+     "Pick this as the audio side of their run instead"
+    ]
+   ],
+   "pairs": [
+    "shokz-openrun",
+    "running-socks",
+    "spibelt-running-belt"
+   ],
+   "faq": [
+    [
+     "Is the Forerunner 165 good for beginners?",
+     "Yes. It's simple to start and the free coaching plans guide new runners from their first 5K."
+    ],
+    [
+     "Standard or Music edition?",
+     "Get Music if they want to leave the phone at home and still have playlists. Otherwise the standard one does all the running features."
+    ],
+    [
+     "Does it work with iPhone?",
+     "Yes, through the Garmin Connect app on iPhone and Android."
+    ]
+   ]
+  },
+  "shokz-openrun": {
+   "specs": [
+    [
+     "Design",
+     "Bone-conduction, open-ear headphones that sit in front of the ears"
+    ],
+    [
+     "Water resistance",
+     "IP67 rated for sweat and rain"
+    ],
+    [
+     "Battery",
+     "Shokz lists about 8 hours, with a quick charge for short runs"
+    ],
+    [
+     "Charging",
+     "Magnetic charging cable, not USB-C"
+    ],
+    [
+     "Sizes",
+     "Standard and Mini for smaller heads"
+    ]
+   ],
+   "fit": "The band wraps behind the head. Smaller heads, kids and teens often do better with the Mini, which has a shorter band.",
+   "skip": [
+    "They want rich bass and noise cancelling for the gym",
+    "They swim laps; that needs a swim-specific model"
+   ],
+   "tip": "Pack the spare magnetic cable in their gym bag. It's the one thing people lose.",
+   "alts": [
+    [
+     "garmin-forerunner-165",
+     "Pick this as the big running gift that tracks the run itself"
+    ]
+   ],
+   "pairs": [
+    "garmin-forerunner-165",
+    "reflective-running-vest",
+    "spibelt-running-belt"
+   ],
+   "faq": [
+    [
+     "Why bone-conduction for running?",
+     "The ears stay open, so they can hear traffic and other runners while listening."
+    ],
+    [
+     "Do they stay on while running?",
+     "Yes, the wraparound band is designed not to bounce."
+    ],
+    [
+     "Standard or Mini?",
+     "Mini suits smaller heads. If the standard band sits loose at the back, Mini is the better fit."
+    ]
+   ]
+  },
+  "spibelt-running-belt": {
+   "specs": [
+    [
+     "Pocket",
+     "Stretchy pocket expands to fit a phone, keys, cards and a gel or two"
+    ],
+    [
+     "Bounce",
+     "Sits flat and close to the body"
+    ],
+    [
+     "Sizes",
+     "Standard, kids' and larger belt lengths"
+    ],
+    [
+     "Extras",
+     "Race-bib toggles on some versions"
+    ]
+   ],
+   "fit": "Check the belt's waist range. Bigger phones may need the large-pocket version.",
+   "skip": [
+    "They need to carry water",
+    "They already run with a hydration vest"
+   ],
+   "tip": "Wear the pocket at the side or front so it's easy to reach without stopping.",
+   "alts": [
+    [
+     "running-belt-bag",
+     "Pick this for walks, travel and errands rather than runs"
+    ]
+   ],
+   "pairs": [
+    "energy-gels",
+    "goodr-sunglasses",
+    "running-socks"
+   ],
+   "faq": [
+    [
+     "Does it fit big phones?",
+     "The standard pocket stretches to fit many phones. Large-pocket versions exist for the biggest ones."
+    ],
+    [
+     "Does it bounce?",
+     "It's designed to sit flat and stay put, which is why runners like it."
+    ],
+    [
+     "Can kids wear it?",
+     "Yes, there are kids' sizes."
+    ]
+   ]
+  },
+  "goodr-sunglasses": {
+   "specs": [
+    [
+     "Lenses",
+     "Polarized with UV protection"
+    ],
+    [
+     "Grip",
+     "Frame coating designed to stop slipping and bouncing"
+    ],
+    [
+     "Styles",
+     "Several frame shapes in bold colors and fun names"
+    ],
+    [
+     "Use",
+     "Running, golf, pickleball and everyday wear"
+    ]
+   ],
+   "fit": "The classic style suits most faces. There are bigger frame options for larger heads.",
+   "skip": [
+    "They need prescription lenses",
+    "They want premium lens tech for high altitude or water sports"
+   ],
+   "tip": "Pick a fun color. goodr's personality is half the appeal.",
+   "alts": [
+    [
+     "pickleball-eyewear",
+     "Pick this if impact protection matters more than style"
+    ]
+   ],
+   "pairs": [
+    "spibelt-running-belt",
+    "running-socks",
+    "cooling-towels-4-pack"
+   ],
+   "faq": [
+    [
+     "Are goodr sunglasses polarized?",
+     "Yes, they're polarized with UV protection."
+    ],
+    [
+     "Do they bounce while running?",
+     "They're designed not to, with a grippy frame."
+    ],
+    [
+     "Are they good for golf?",
+     "Yes, many golfers wear them, and there are golf-specific styles."
+    ]
+   ]
+  },
+  "reflective-running-vest": {
+   "specs": [
+    [
+     "Lights",
+     "LED strips or lights on front and back"
+    ],
+    [
+     "Reflective",
+     "Reflective panels catch headlights"
+    ],
+    [
+     "Power",
+     "Rechargeable, often by USB"
+    ],
+    [
+     "Fit",
+     "Adjustable straps over any layers"
+    ]
+   ],
+   "fit": "One size fits most adults. Adjustable straps fit over a winter jacket or a T-shirt.",
+   "skip": [
+    "They only run on trails in daylight"
+   ],
+   "tip": "Use the flashing mode on roads; drivers notice movement and blinking light faster.",
+   "alts": [
+    [
+     "rechargeable-headlamp",
+     "Pick this to see the path, not just be seen"
+    ]
+   ],
+   "pairs": [
+    "rechargeable-headlamp",
+    "shokz-openrun",
+    "fleece-neck-gaiter"
+   ],
+   "faq": [
+    [
+     "Is it waterproof?",
+     "Most are water-resistant for rain and sweat. Check the listing."
+    ],
+    [
+     "How long does the battery last?",
+     "Usually several hours per charge, longer in flash mode."
+    ],
+    [
+     "Is it good for walking the dog?",
+     "Yes, it works for walkers and cyclists too."
+    ]
+   ]
+  },
+  "energy-gels": {
+   "specs": [
+    [
+     "Fuel",
+     "Quick carbohydrates in a small pouch"
+    ],
+    [
+     "Caffeine",
+     "Some flavors have caffeine, some don't"
+    ],
+    [
+     "Pack",
+     "Variety pack to find a favorite flavor"
+    ],
+    [
+     "Use",
+     "Runs and races longer than about an hour"
+    ]
+   ],
+   "fit": "Many runners take one gel every 30 to 45 minutes on long runs. Try them in training before race day.",
+   "skip": [
+    "They're sensitive to caffeine and you can't pick caffeine-free flavors",
+    "They only run short distances"
+   ],
+   "tip": "Take gels with water to help them go down and absorb.",
+   "alts": [
+    [
+     "liquid-iv-hydration",
+     "Pick this for electrolytes rather than fuel"
+    ]
+   ],
+   "pairs": [
+    "spibelt-running-belt",
+    "body-glide-anti-chafe",
+    "running-socks"
+   ],
+   "faq": [
+    [
+     "When should you take an energy gel?",
+     "Usually every 30 to 45 minutes on long runs, starting before they feel tired."
+    ],
+    [
+     "Do gels have caffeine?",
+     "Some flavors do. Variety packs often mix both."
+    ],
+    [
+     "Why a variety pack?",
+     "Taste and stomach comfort vary, so trying several helps them find what works."
+    ]
+   ]
+  },
+  "running-socks": {
+   "specs": [
+    [
+     "Cushion",
+     "From thin to max cushion"
+    ],
+    [
+     "Material",
+     "Moisture-wicking synthetic or merino blends, not cotton"
+    ],
+    [
+     "Fit",
+     "Arch band and seamless toe to prevent rubbing"
+    ],
+    [
+     "Height",
+     "No-show, quarter or crew"
+    ]
+   ],
+   "fit": "Pick by shoe size. Thick cushioned socks can make snug shoes feel tighter.",
+   "skip": [
+    "They're loyal to one sock brand already"
+   ],
+   "tip": "Socks are the easiest upgrade for fewer blisters, especially on long runs.",
+   "alts": [
+    [
+     "darn-tough-hiking-socks",
+     "Pick this for tough merino socks with a lifetime guarantee"
+    ]
+   ],
+   "pairs": [
+    "body-glide-anti-chafe",
+    "oofos-recovery-slides",
+    "sneaker-balls"
+   ],
+   "faq": [
+    [
+     "Do running socks prevent blisters?",
+     "They help a lot by wicking sweat and reducing friction."
+    ],
+    [
+     "Cotton or synthetic?",
+     "Synthetic or wool blends. Cotton holds sweat and causes rubbing."
+    ],
+    [
+     "What height is best?",
+     "Personal preference. Higher socks help on trails to keep out dirt."
+    ]
+   ]
+  },
+  "body-glide-anti-chafe": {
+   "specs": [
+    [
+     "Format",
+     "Twist-up stick, like deodorant"
+    ],
+    [
+     "Where",
+     "Thighs, underarms, chest, feet; anywhere that rubs"
+    ],
+    [
+     "Feel",
+     "Non-greasy"
+    ],
+    [
+     "Size",
+     "Pocket-size"
+    ]
+   ],
+   "fit": "One stick lasts a long time. Apply before a run, not after chafing starts.",
+   "skip": [
+    "They never get chafing"
+   ],
+   "tip": "Rub it on the feet and between toes before long runs to help prevent blisters.",
+   "alts": [
+    [
+     "running-socks",
+     "Pick this for another way to prevent blisters"
+    ]
+   ],
+   "pairs": [
+    "running-socks",
+    "energy-gels",
+    "spibelt-running-belt"
+   ],
+   "faq": [
+    [
+     "Does Body Glide work?",
+     "It's a long-time runner favorite for preventing chafing."
+    ],
+    [
+     "Does it stain clothes?",
+     "It's designed not to stain."
+    ],
+    [
+     "Is it good for hiking and cycling too?",
+     "Yes, anywhere friction is a problem."
+    ]
+   ]
+  },
+  "microspikes-traction": {
+   "specs": [
+    [
+     "Traction",
+     "Stainless steel spikes linked by chains"
+    ],
+    [
+     "Harness",
+     "Stretchy elastomer harness over shoes or boots"
+    ],
+    [
+     "Sizes",
+     "XS to XL by shoe size"
+    ],
+    [
+     "Best for",
+     "Icy trails and packed snow"
+    ]
+   ],
+   "fit": "Choose the size by shoe size. A snug fit stops the harness shifting on the foot.",
+   "skip": [
+    "They need crampons for mountaineering",
+    "They only walk cleared sidewalks"
+   ],
+   "tip": "Take them off on bare rock and pavement to save the spikes and keep footing safe.",
+   "alts": [
+    [
+     "trekking-poles",
+     "Pick this for extra stability on all trails"
+    ]
+   ],
+   "pairs": [
+    "trekking-poles",
+    "darn-tough-hiking-socks",
+    "merino-base-layer"
+   ],
+   "faq": [
+    [
+     "Microspikes vs crampons?",
+     "Microspikes suit icy trails and packed snow. Crampons are for steep, technical terrain."
+    ],
+    [
+     "Do they fit running shoes?",
+     "Yes, sized by shoe size."
+    ],
+    [
+     "Can you walk on pavement in them?",
+     "Briefly, but it wears the spikes. Take them off when you can."
+    ]
+   ]
+  },
+  "wilson-evolution-basketball": {
+   "specs": [
+    [
+     "Cover",
+     "Composite leather with a soft, grippy feel"
+    ],
+    [
+     "Court",
+     "Made for indoor courts; outdoor asphalt wears the cover quickly"
+    ],
+    [
+     "Sizes",
+     "Size 7 (29.5 in), size 6 (28.5 in) and size 5 (27.5 in)"
+    ],
+    [
+     "Use",
+     "One of the most common balls in high school gyms"
+    ]
+   ],
+   "fit": "Size 7 is for men and boys about 12 and up. Size 6 is the official women's size and also suits girls 12 and up and many boys about 9 to 11. Size 5 is for younger kids. If they play on a team, match the size their league uses.",
+   "skip": [
+    "They mostly play on outdoor courts; get a rubber or outdoor composite ball",
+    "You don't know which size their league plays"
+   ],
+   "tip": "Keep it inside the house in winter. Leather and composite balls lose grip when stored in a cold garage.",
+   "alts": [
+    [
+     "light-up-basketball",
+     "Pick this for kids who play outside after dark"
+    ],
+    [
+     "over-the-door-basketball-hoop",
+     "Pick this for younger kids who want to shoot indoors"
+    ]
+   ],
+   "pairs": [
+    "over-the-door-basketball-hoop",
+    "agility-ladder-set",
+    "sneaker-balls"
+   ],
+   "faq": [
+    [
+     "Can you use the Wilson Evolution outside?",
+     "It's built for indoor courts. Outdoor play wears the soft cover down quickly."
+    ],
+    [
+     "What size basketball for a 10-year-old?",
+     "Usually size 5 or 6, depending on the league. Many youth leagues list the ball size on their website."
+    ],
+    [
+     "Why do players love the Evolution?",
+     "It has a soft, sticky feel that's easy to grip, and many players already use it in school gyms."
+    ]
+   ]
+  },
+  "over-the-door-basketball-hoop": {
+   "specs": [
+    [
+     "Mount",
+     "Hooks over a door with padding to protect it"
+    ],
+    [
+     "Backboard",
+     "Shatter-resistant plastic or polycarbonate"
+    ],
+    [
+     "Rim",
+     "Spring-loaded or breakaway rims on many"
+    ],
+    [
+     "Ball",
+     "Usually includes one or more mini balls"
+    ]
+   ],
+   "fit": "Check the hook fits their door thickness and that there's room to shoot without hitting lights or furniture. Some also mount on a wall.",
+   "skip": [
+    "Their doors are hollow or thin",
+    "They're too old for a mini hoop"
+   ],
+   "tip": "Mount it on a bedroom door, not a busy hallway, so the door can stay closed.",
+   "alts": [
+    [
+     "wilson-evolution-basketball",
+     "Pick this for kids already on a team"
+    ]
+   ],
+   "pairs": [
+    "light-up-basketball",
+    "sports-trivia-book",
+    "sneaker-balls"
+   ],
+   "faq": [
+    [
+     "Will it damage the door?",
+     "Padded hooks protect the door, but heavy dunks can mark it."
+    ],
+    [
+     "Is it good for adults?",
+     "Yes, many adults use them in offices and dorm rooms."
+    ],
+    [
+     "Does it come with a ball?",
+     "Most include at least one mini ball."
+    ]
+   ]
+  },
+  "light-up-basketball": {
+   "specs": [
+    [
+     "Light",
+     "LED lights inside or a glow cover"
+    ],
+    [
+     "Size",
+     "Usually official size 7, with youth sizes"
+    ],
+    [
+     "Power",
+     "Battery or rechargeable"
+    ],
+    [
+     "Use",
+     "Outdoor play after dark"
+    ]
+   ],
+   "fit": "Check the size; many are size 7, with smaller sizes for kids.",
+   "skip": [
+    "They want a ball for team practice or games",
+    "They only play indoors"
+   ],
+   "tip": "Charge it before dark. Evening winter games are when it shines.",
+   "alts": [
+    [
+     "wilson-evolution-basketball",
+     "Pick this for a game-quality indoor ball"
+    ]
+   ],
+   "pairs": [
+    "over-the-door-basketball-hoop",
+    "rechargeable-headlamp",
+    "sports-trivia-book"
+   ],
+   "faq": [
+    [
+     "How long does the light last?",
+     "Depends on the model; many last several hours of play per charge."
+    ],
+    [
+     "Is it waterproof?",
+     "Most handle damp courts; check the listing."
+    ],
+    [
+     "What size is it?",
+     "Usually size 7, with youth options."
+    ]
+   ]
+  },
+  "soccer-ball-size-5": {
+   "specs": [
+    [
+     "Size",
+     "Size 5 for ages 12 and up; size 4 for about 8 to 12; size 3 for under 8"
+    ],
+    [
+     "Panels",
+     "Thermally bonded or stitched"
+    ],
+    [
+     "Quality",
+     "Match balls have better touch than recreational balls"
+    ],
+    [
+     "Bladder",
+     "Butyl holds air longer; latex feels softer"
+    ]
+   ],
+   "fit": "Match the size to their age and league. Inflate to the pressure printed near the valve.",
+   "skip": [
+    "They're under 12 and their league uses a smaller ball",
+    "They just need a casual ball for the backyard"
+   ],
+   "tip": "Check the pressure before each game; a ball that's too soft or hard changes touch.",
+   "alts": [
+    [
+     "pop-up-soccer-goals",
+     "Pick this for backyard games"
+    ]
+   ],
+   "pairs": [
+    "pop-up-soccer-goals",
+    "agility-ladder-set",
+    "owala-freesip-water-bottle"
+   ],
+   "faq": [
+    [
+     "What size soccer ball for a 10-year-old?",
+     "Usually size 4."
+    ],
+    [
+     "Match ball vs training ball?",
+     "Match balls have a better feel and more consistent flight."
+    ],
+    [
+     "How do you inflate it?",
+     "Use a needle pump to the pressure printed on the ball."
+    ]
+   ]
+  },
+  "pop-up-soccer-goals": {
+   "specs": [
+    [
+     "Setup",
+     "Springs open in seconds and twists down into a bag"
+    ],
+    [
+     "Size",
+     "Usually a pair of small goals, a few feet wide"
+    ],
+    [
+     "Anchoring",
+     "Ground stakes hold them in place"
+    ],
+    [
+     "Use",
+     "Backyard games, parks and practice"
+    ]
+   ],
+   "fit": "Small goals suit kids and small-sided games. Check the size for the space they'll play in.",
+   "skip": [
+    "They need full-size goals for a team"
+   ],
+   "tip": "Use the stakes on windy days so the goals don't tumble.",
+   "alts": [
+    [
+     "soccer-ball-size-5",
+     "Pick this if they need a quality ball"
+    ]
+   ],
+   "pairs": [
+    "soccer-ball-size-5",
+    "agility-ladder-set",
+    "portable-camp-chair"
+   ],
+   "faq": [
+    [
+     "How big are pop-up goals?",
+     "Usually a few feet wide, made for small-sided play."
+    ],
+    [
+     "Are they durable?",
+     "Good ones hold up to regular backyard use."
+    ],
+    [
+     "Do they fold up?",
+     "Yes, they twist down into a flat carry bag."
+    ]
+   ]
+  },
+  "wilson-nfl-football": {
+   "specs": [
+    [
+     "Sizes",
+     "Official, junior and pee wee"
+    ],
+    [
+     "Cover",
+     "Composite or leather, depending on the model"
+    ],
+    [
+     "Grip",
+     "Pebbled surface with laces"
+    ],
+    [
+     "Use",
+     "Backyard, practice and pickup games"
+    ]
+   ],
+   "fit": "Official size suits ages 14 and up. Junior suits most kids about 9 to 12. Pee wee is for younger kids.",
+   "skip": [
+    "They play in a league that requires a specific ball"
+   ],
+   "tip": "Most kids are happiest with the junior size; it's easier to throw a spiral.",
+   "alts": [
+    [
+     "agility-ladder-set",
+     "Pick this for football training drills"
+    ]
+   ],
+   "pairs": [
+    "agility-ladder-set",
+    "stadium-seat",
+    "sports-trivia-book"
+   ],
+   "faq": [
+    [
+     "What size football for kids?",
+     "Junior for most kids about 9 to 12; pee wee for younger kids."
+    ],
+    [
+     "Is it leather?",
+     "Some versions are composite; check the listing."
+    ],
+    [
+     "Is it good for backyard play?",
+     "Yes, that's exactly what it's for."
+    ]
+   ]
+  },
+  "baseball-hitting-net": {
+   "specs": [
+    [
+     "Size",
+     "Often about 7 x 7 ft"
+    ],
+    [
+     "Frame",
+     "Bow-style frame that sets up in minutes"
+    ],
+    [
+     "Use",
+     "Hitting off a tee, soft toss and pitching practice"
+    ],
+    [
+     "Extras",
+     "Strike zone target and carry bag on many"
+    ]
+   ],
+   "fit": "Check the net size for their yard and that it suits baseball, softball or both.",
+   "skip": [
+    "They have no room in the yard",
+    "They want a full batting cage"
+   ],
+   "tip": "Pair it with a batting tee so they can practice alone.",
+   "alts": [
+    [
+     "baseball-glove-care-kit",
+     "Pick this for a smaller baseball gift"
+    ]
+   ],
+   "pairs": [
+    "baseball-glove-care-kit",
+    "agility-ladder-set",
+    "owala-freesip-water-bottle"
+   ],
+   "faq": [
+    [
+     "Does it work for softball?",
+     "Most nets work for both."
+    ],
+    [
+     "How long does setup take?",
+     "Usually a few minutes."
+    ],
+    [
+     "Is it durable?",
+     "Good nets handle regular practice for seasons."
+    ]
+   ]
+  },
+  "agility-ladder-set": {
+   "specs": [
+    [
+     "Includes",
+     "Ladder, cones and sometimes hurdles or a resistance parachute"
+    ],
+    [
+     "Ladder",
+     "Adjustable rungs"
+    ],
+    [
+     "Use",
+     "Speed, footwork and conditioning"
+    ],
+    [
+     "Storage",
+     "Carry bag"
+    ]
+   ],
+   "fit": "One set suits most ages. Kids' sets have shorter ladders.",
+   "skip": [
+    "They prefer gym training to field drills"
+   ],
+   "tip": "Quick, light steps on the balls of the feet. Speed comes after rhythm.",
+   "alts": [
+    [
+     "weighted-jump-rope",
+     "Pick this for conditioning in a small space"
+    ]
+   ],
+   "pairs": [
+    "soccer-ball-size-5",
+    "wilson-nfl-football",
+    "owala-freesip-water-bottle"
+   ],
+   "faq": [
+    [
+     "Are agility ladders good for kids?",
+     "Yes, they build coordination and footwork."
+    ],
+    [
+     "Which sports do they help?",
+     "Soccer, football, basketball, tennis and more."
+    ],
+    [
+     "How long is the ladder?",
+     "Usually several yards."
+    ]
+   ]
+  },
+  "baseball-glove-care-kit": {
+   "specs": [
+    [
+     "Includes",
+     "Glove conditioner, cloth and often a ball and band"
+    ],
+    [
+     "Use",
+     "Breaking in and caring for leather gloves"
+    ],
+    [
+     "Size",
+     "Compact"
+    ],
+    [
+     "Extras",
+     "Glove mallet in some kits"
+    ]
+   ],
+   "fit": "Works on leather gloves. Synthetic gloves don't need conditioning.",
+   "skip": [
+    "Their glove is synthetic"
+   ],
+   "tip": "Use conditioner sparingly; too much makes a glove heavy and floppy.",
+   "alts": [
+    [
+     "baseball-hitting-net",
+     "Pick this for a bigger baseball gift"
+    ]
+   ],
+   "pairs": [
+    "baseball-hitting-net",
+    "sports-trivia-book",
+    "sneaker-balls"
+   ],
+   "faq": [
+    [
+     "How often should you condition a glove?",
+     "A few times a season, or when the leather feels dry."
+    ],
+    [
+     "Does it help break in a new glove?",
+     "Yes, it softens leather and the ball and band help shape the pocket."
+    ],
+    [
+     "Is it good for kids?",
+     "Yes, especially kids with a first leather glove."
+    ]
+   ]
+  },
+  "trekking-poles": {
+   "specs": [
+    [
+     "Adjustment",
+     "Collapsible with lever or twist locks"
+    ],
+    [
+     "Material",
+     "Aluminum is tougher; carbon is lighter"
+    ],
+    [
+     "Grips",
+     "Foam or cork"
+    ],
+    [
+     "Tips",
+     "Carbide tips with rubber covers"
+    ]
+   ],
+   "fit": "Set the poles so the elbows are at about 90 degrees on flat ground.",
+   "skip": [
+    "They only walk paved paths"
+   ],
+   "tip": "Shorten them on climbs and lengthen them on descents.",
+   "alts": [
+    [
+     "microspikes-traction",
+     "Pick this for icy trails"
+    ]
+   ],
+   "pairs": [
+    "darn-tough-hiking-socks",
+    "rechargeable-headlamp",
+    "lifestraw-water-filter"
+   ],
+   "faq": [
+    [
+     "Do trekking poles help?",
+     "They take strain off the knees on descents and add balance."
+    ],
+    [
+     "Aluminum or carbon?",
+     "Aluminum for durability; carbon for less weight."
+    ],
+    [
+     "How do you size them?",
+     "Elbows at about 90 degrees on flat ground."
+    ]
+   ]
+  },
+  "rechargeable-headlamp": {
+   "specs": [
+    [
+     "Brightness",
+     "Rated in lumens; a few hundred covers most uses"
+    ],
+    [
+     "Modes",
+     "High, low and red light"
+    ],
+    [
+     "Battery",
+     "Rechargeable, often USB"
+    ],
+    [
+     "Water resistance",
+     "Check the IPX rating"
+    ]
+   ],
+   "fit": "Adjustable strap fits most heads, with or without a hat.",
+   "skip": [
+    "They already have a headlamp they like"
+   ],
+   "tip": "Red light at camp keeps night vision and doesn't blind friends.",
+   "alts": [
+    [
+     "reflective-running-vest",
+     "Pick this to be seen on night runs"
+    ]
+   ],
+   "pairs": [
+    "eno-hammock",
+    "trekking-poles",
+    "portable-camp-chair"
+   ],
+   "faq": [
+    [
+     "How bright should a headlamp be?",
+     "A few hundred lumens is plenty for camp and trail."
+    ],
+    [
+     "Is it waterproof?",
+     "Check the IPX rating."
+    ],
+    [
+     "Is it good for running?",
+     "Yes, look for a light, bounce-free one."
+    ]
+   ]
+  },
+  "eno-hammock": {
+   "specs": [
+    [
+     "Sizes",
+     "SingleNest and roomier DoubleNest"
+    ],
+    [
+     "Capacity",
+     "ENO lists the weight limit for each model"
+    ],
+    [
+     "Straps",
+     "Suspension straps are sold separately unless it's a bundle"
+    ],
+    [
+     "Packing",
+     "Packs into an attached stuff sack"
+    ]
+   ],
+   "fit": "DoubleNest is roomier, even for one person. Check whether straps are included.",
+   "skip": [
+    "They camp where there are no trees"
+   ],
+   "tip": "Hang it with a gentle sag and lie slightly diagonally for a flatter lay.",
+   "alts": [
+    [
+     "portable-camp-chair",
+     "Pick this when there are no trees"
+    ]
+   ],
+   "pairs": [
+    "rechargeable-headlamp",
+    "portable-camp-chair",
+    "lifestraw-water-filter"
+   ],
+   "faq": [
+    [
+     "Are straps included?",
+     "Not always; check the listing or buy a bundle."
+    ],
+    [
+     "SingleNest or DoubleNest?",
+     "DoubleNest is roomier and more popular."
+    ],
+    [
+     "How do you hang it?",
+     "Wrap the straps around two trees and clip in."
+    ]
+   ]
+  },
+  "lifestraw-water-filter": {
+   "specs": [
+    [
+     "Removes",
+     "Bacteria and parasites"
+    ],
+    [
+     "Doesn't remove",
+     "Viruses, chemicals or salt"
+    ],
+    [
+     "Weight",
+     "Very light"
+    ],
+    [
+     "Use",
+     "Hiking, camping and emergency kits"
+    ]
+   ],
+   "fit": "One size fits all. Drink directly from a stream or a bottle.",
+   "skip": [
+    "They need to filter water for a group"
+   ],
+   "tip": "Blow air through it after use to clear water and keep it fresh.",
+   "alts": [
+    [
+     "owala-freesip-water-bottle",
+     "Pick this for everyday hydration"
+    ]
+   ],
+   "pairs": [
+    "trekking-poles",
+    "rechargeable-headlamp",
+    "darn-tough-hiking-socks"
+   ],
+   "faq": [
+    [
+     "What does LifeStraw remove?",
+     "Bacteria and parasites."
+    ],
+    [
+     "Does it remove viruses?",
+     "No."
+    ],
+    [
+     "Is it good for emergency kits?",
+     "Yes, it's light and needs no power."
+    ]
+   ]
+  },
+  "portable-camp-chair": {
+   "specs": [
+    [
+     "Frame",
+     "Folding steel or aluminum"
+    ],
+    [
+     "Capacity",
+     "Check the listed weight limit"
+    ],
+    [
+     "Extras",
+     "Cup holder and side pockets"
+    ],
+    [
+     "Carry",
+     "Carry bag with a shoulder strap"
+    ]
+   ],
+   "fit": "Check seat height and width. Bigger people should check the weight limit.",
+   "skip": [
+    "They backpack long distances; an ultralight chair is better"
+   ],
+   "tip": "Keep one in the car for games, practices and tailgates.",
+   "alts": [
+    [
+     "stadium-seat",
+     "Pick this for bleachers"
+    ]
+   ],
+   "pairs": [
+    "insulated-tumbler-40-oz",
+    "eno-hammock",
+    "rechargeable-headlamp"
+   ],
+   "faq": [
+    [
+     "How much weight can it hold?",
+     "Check the listing."
+    ],
+    [
+     "Is it light enough to hike with?",
+     "Car-camping chairs are heavier than backpacking chairs."
+    ],
+    [
+     "Is it good for sports games?",
+     "Yes, it's a sideline favorite."
+    ]
+   ]
+  },
+  "darn-tough-hiking-socks": {
+   "specs": [
+    [
+     "Material",
+     "Merino wool blend"
+    ],
+    [
+     "Guarantee",
+     "Unconditional lifetime guarantee"
+    ],
+    [
+     "Cushion",
+     "Light to full cushion"
+    ],
+    [
+     "Height",
+     "Micro crew, boot and more"
+    ]
+   ],
+   "fit": "Darn Tough socks fit snug by design. Choose by shoe size.",
+   "skip": [
+    "They're allergic to wool"
+   ],
+   "tip": "The lifetime guarantee is real, which makes them a gift that lasts.",
+   "alts": [
+    [
+     "running-socks",
+     "Pick this for runners"
+    ]
+   ],
+   "pairs": [
+    "trekking-poles",
+    "merino-base-layer",
+    "boot-dryer"
+   ],
+   "faq": [
+    [
+     "What's the guarantee?",
+     "Darn Tough offers an unconditional lifetime guarantee."
+    ],
+    [
+     "Do they fit true to size?",
+     "They're designed to fit snug."
+    ],
+    [
+     "Are they good for winter?",
+     "Yes, merino stays warm even when damp."
+    ]
+   ]
+  }
+ }
+}

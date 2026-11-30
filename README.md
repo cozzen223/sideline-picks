@@ -30,6 +30,10 @@ This folder holds a complete static website: a home page, 8 category pages, 84 p
 
 Each pin gets a page. Add an entry to `products.json`, then `python3 pipeline.py new` makes the AI photo, the pins and the posting calendar. Once it's merged to main and live, the pins go into Buffer. See [PIPELINE.md](PIPELINE.md) for the full runbook; Claude can run all of it for you.
 
+## Shopper details on product and category pages
+
+`details.json` holds the extra content each page shows: key details, sizing and fit, who should skip it, comparisons with similar picks, "goes well with" bundles and FAQs, plus a how-to-choose guide and FAQs for each sport. A new product works without an entry (those sections are just left out), so add one when you can. Keep it in your own words: no prices, star ratings or text copied from Amazon.
+
 ## Notes on Amazon's rules
 
 - Every page shows the required disclosure: "As an Amazon Associate I earn from qualifying purchases."
