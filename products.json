@@ -19,16 +19,34 @@
       "blurb": "Gifts golfers actually use, plus ways to keep practicing through the off-season."
     },
     {
-      "slug": "gear-and-gifts",
-      "name": "Gear & Gifts",
-      "icon": "🎁",
-      "blurb": "Crowd-pleasing picks for athletes, gym-goers and anyone with an active lifestyle."
+      "slug": "running",
+      "name": "Running",
+      "icon": "🏃",
+      "blurb": "Gear runners ask for, from first-race watches to the little things that prevent blisters and keep winter miles safe."
+    },
+    {
+      "slug": "team-sports",
+      "name": "Team Sports",
+      "icon": "🏀",
+      "blurb": "Basketball, soccer, football and baseball gifts for players, backyard practice and the parents on the sideline."
     },
     {
       "slug": "winter-sports",
       "name": "Winter Sports",
       "icon": "❄️",
       "blurb": "Cold-weather comfort for game days, ski trips and sideline parents."
+    },
+    {
+      "slug": "outdoors",
+      "name": "Outdoors",
+      "icon": "🥾",
+      "blurb": "Trail, campsite and road-trip gear for hikers, campers and anyone happiest outside."
+    },
+    {
+      "slug": "gear-and-gifts",
+      "name": "Gear & Gifts",
+      "icon": "🎁",
+      "blurb": "Crowd-pleasing picks for athletes, gym-goers and anyone with an active lifestyle."
     }
   ],
   "products": [
@@ -765,6 +783,2149 @@
           "serious"
         ]
       }
+    },
+    {
+      "slug": "concept2-rowerg",
+      "name": "Concept2 RowErg",
+      "category": "home-fitness",
+      "keyword": "concept2 rowing machine",
+      "search": "Concept2 RowErg indoor rowing machine PM5",
+      "headline": "Concept2 RowErg: The Rowing Machine Gyms, Coaches and CrossFit Boxes Swear By",
+      "summary": "The Concept2 RowErg is the rower you see in almost every serious gym, and it shows up on nearly every home-gym gift guide for a reason. Its air flywheel gets harder the harder you pull, so it suits a beginner and a competitive rower alike, and the PM5 monitor tracks every stroke and syncs to free apps. It splits into two pieces for storage and holds its resale value better than almost any other cardio machine.",
+      "who": [
+        "Anyone who wants one machine for full-body cardio",
+        "Former rowers and CrossFit regulars",
+        "People who want low-impact training that's easy on the knees"
+      ],
+      "look_for": [
+        "About 9 feet by 2 feet of floor space while in use",
+        "The PM5 monitor (current models include it)",
+        "Standard or tall legs, depending on how you'll get on and off",
+        "A rubber mat underneath to protect floors"
+      ],
+      "season": "Big gift now, daily use all winter",
+      "hook": "The Rower Every Gym Owns",
+      "board": "Home Gym Ideas",
+      "finder": {
+        "for": [
+          "gym"
+        ],
+        "size": "big",
+        "level": [
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "trx-suspension-trainer",
+      "name": "TRX Suspension Trainer",
+      "category": "home-fitness",
+      "keyword": "trx suspension trainer",
+      "search": "TRX All-in-One suspension training system",
+      "headline": "TRX Suspension Trainer: A Full-Body Gym That Fits in a Backpack",
+      "summary": "A suspension trainer is two adjustable straps that anchor over a door, a beam or a tree, and turn your body weight into resistance for hundreds of exercises. The TRX All-in-One is the original and still the one trainers recommend, and it weighs about two pounds. It's the gift for someone who travels, lives in a small space or gets bored of the same three dumbbell moves.",
+      "who": [
+        "Travelers and people in small apartments",
+        "Anyone who prefers bodyweight training",
+        "Runners and athletes working on core strength"
+      ],
+      "look_for": [
+        "A door anchor in the box, so it works on day one",
+        "Adjustable straps with quick-change length",
+        "Access to the guided workouts or app",
+        "A suspension anchor if they want to use a beam or tree"
+      ],
+      "season": "Gift now, perfect for January travel",
+      "hook": "A Whole Gym in a Backpack",
+      "board": "Home Gym Ideas",
+      "finder": {
+        "for": [
+          "gym",
+          "everyday"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "adjustable-kettlebell",
+      "name": "Adjustable Kettlebell",
+      "category": "home-fitness",
+      "keyword": "adjustable kettlebell",
+      "search": "adjustable kettlebell home gym",
+      "headline": "Adjustable Kettlebell: Six Kettlebells' Worth of Training in One Footprint",
+      "summary": "Kettlebell swings, goblet squats and Turkish get-ups are some of the most efficient exercises there are, but a full rack of bells eats floor space and money. An adjustable kettlebell swaps weight plates or uses a dial, so one handle covers a beginner's first swings and a regular's heavier sets. It's a big upgrade for a home gym that's mostly bands and dumbbells.",
+      "who": [
+        "Home-gym owners short on space",
+        "Anyone following kettlebell or functional-fitness workouts",
+        "People who want strength and cardio in one tool"
+      ],
+      "look_for": [
+        "A weight range that fits them, roughly 10 to 40 pounds for most people",
+        "A smooth handle wide enough for two hands",
+        "A locking mechanism you can trust mid-swing",
+        "A flat base so it sits still for push-ups and rows"
+      ],
+      "season": "Gift now, ready for New Year routines",
+      "hook": "6 Kettlebells in One Handle",
+      "board": "Home Gym Ideas",
+      "finder": {
+        "for": [
+          "gym"
+        ],
+        "size": "big",
+        "level": [
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "foam-roller",
+      "name": "TriggerPoint GRID Foam Roller",
+      "category": "home-fitness",
+      "keyword": "foam roller for recovery",
+      "search": "TriggerPoint GRID foam roller",
+      "headline": "TriggerPoint GRID Foam Roller: The Recovery Tool Physical Therapists Hand Out",
+      "summary": "Foam rolling is the cheapest way to loosen tight calves, quads and backs after a workout or a long day at a desk. The TriggerPoint GRID has a hollow core that keeps its shape for years and a textured surface that mimics a therapist's hands, which is why it shows up in physical-therapy clinics and gym bags alike. At 13 inches it's short enough to travel.",
+      "who": [
+        "Runners and lifters with tight legs",
+        "Anyone with desk-job stiffness",
+        "People new to stretching and mobility work"
+      ],
+      "look_for": [
+        "A firm, hollow core that won't flatten over time",
+        "A size that fits their gym bag or suitcase",
+        "Textured zones for different pressure",
+        "Softer density if they're new to rolling"
+      ],
+      "season": "Year-round, a great stocking stuffer",
+      "hook": "The PT-Approved Foam Roller",
+      "board": "Stocking Stuffers for Sports Lovers",
+      "finder": {
+        "for": [
+          "gym",
+          "running",
+          "everyday"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "thick-yoga-mat",
+      "name": "Thick Yoga Mat",
+      "category": "home-fitness",
+      "keyword": "thick yoga mat",
+      "search": "extra thick yoga mat with strap",
+      "headline": "Thick Yoga Mat: The Home Workout Gift That Gets Used Every Single Day",
+      "summary": "A good mat is the foundation of every home workout, from yoga and stretching to core work and bodyweight circuits. Thick mats around 2/5 inch (10mm) cushion knees and wrists on hard floors, which makes them better for floor work and beginners than thin travel mats. Pick one with a carry strap so it rolls up and moves from bedroom to living room.",
+      "who": [
+        "Yoga and Pilates beginners",
+        "Anyone doing core and stretching at home",
+        "People with sensitive knees on hard floors"
+      ],
+      "look_for": [
+        "Thickness: 10mm for comfort, 4 to 6mm for balance-heavy yoga",
+        "A non-slip surface on both sides",
+        "A carry strap or bag",
+        "A length that fits their height"
+      ],
+      "season": "Gift now, used every day in January",
+      "hook": "The Mat That Saves Your Knees",
+      "board": "New Year Fitness",
+      "finder": {
+        "for": [
+          "gym",
+          "everyday"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular"
+        ]
+      }
+    },
+    {
+      "slug": "doorway-pull-up-bar",
+      "name": "Doorway Pull-Up Bar",
+      "category": "home-fitness",
+      "keyword": "doorway pull up bar",
+      "search": "doorway pull up bar no screws",
+      "headline": "Doorway Pull-Up Bar: The Simplest Way to Build Upper-Body Strength at Home",
+      "summary": "Pull-ups and hanging leg raises build back, arm and core strength like nothing else, and a doorway bar puts them in reach without a gym. Leverage-style bars hook over a standard door frame with no screws, then come down in seconds. Most double as a floor station for push-ups and sit-ups too.",
+      "who": [
+        "Anyone working toward their first pull-up",
+        "Home-gym owners short on space",
+        "Teens and adults getting into calisthenics"
+      ],
+      "look_for": [
+        "A fit for their door frame width and trim depth",
+        "A no-screw design if they rent",
+        "Padded, multi-grip handles",
+        "A weight rating well above their body weight"
+      ],
+      "season": "Gift now, ready for New Year goals",
+      "hook": "Your First Pull-Up Starts Here",
+      "board": "New Year Fitness",
+      "finder": {
+        "for": [
+          "gym"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular"
+        ]
+      }
+    },
+    {
+      "slug": "adjustable-weight-bench",
+      "name": "Adjustable Weight Bench",
+      "category": "home-fitness",
+      "keyword": "adjustable weight bench",
+      "search": "adjustable weight bench incline decline",
+      "headline": "Adjustable Weight Bench: The Piece That Turns Dumbbells Into a Real Home Gym",
+      "summary": "A pair of dumbbells only goes so far until you have something to press and row from. An adjustable bench adds incline, flat and decline positions, which opens up chest presses, rows, step-ups and dozens more moves. Budget favorites like the Fitness Reality 1000 Super Max have been home-gym staples for years, while sturdier benches suit heavier lifters.",
+      "who": [
+        "Anyone who already owns dumbbells",
+        "Lifters building a garage or spare-room gym",
+        "People returning to weight training"
+      ],
+      "look_for": [
+        "A weight capacity well above their body weight plus the weights",
+        "Back pad angles from flat to steep incline",
+        "A small gap between seat and back pad",
+        "Wheels and a handle if it needs to move"
+      ],
+      "season": "Big gift now, peak use January",
+      "hook": "The Bench That Completes a Home Gym",
+      "board": "Home Gym Ideas",
+      "finder": {
+        "for": [
+          "gym"
+        ],
+        "size": "big",
+        "level": [
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "ab-roller-wheel",
+      "name": "Ab Roller Wheel",
+      "category": "home-fitness",
+      "keyword": "ab roller wheel",
+      "search": "ab roller wheel with knee pad",
+      "headline": "Ab Roller Wheel: The Small Core Tool That Punches Way Above Its Size",
+      "summary": "The ab wheel looks like a toy, but rollouts are one of the hardest and most effective core exercises around. It slides under a couch, costs little and fits in a stocking. Look for a wide wheel for stability and a set that includes a knee pad, because beginners start from their knees.",
+      "who": [
+        "Anyone building core strength",
+        "Lifters who want harder ab work",
+        "Stocking-stuffer shoppers on a budget"
+      ],
+      "look_for": [
+        "A wide or double wheel for stability",
+        "A knee pad in the set",
+        "Grippy foam handles",
+        "A wheel that rolls quietly on their floor type"
+      ],
+      "season": "Stocking stuffer, peak use January",
+      "hook": "Tiny Tool, Brutal Core Workout",
+      "board": "Stocking Stuffers for Sports Lovers",
+      "finder": {
+        "for": [
+          "gym"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "rucking-backpack",
+      "name": "Rucking Backpack",
+      "category": "home-fitness",
+      "keyword": "rucking backpack",
+      "search": "rucking backpack weight plate",
+      "headline": "Rucking Backpack: The Walking Workout Everyone Is Talking About",
+      "summary": "Rucking simply means walking with a weighted backpack, and it has become one of the biggest fitness trends because it turns a normal walk into strength and cardio at once. Purpose-built rucks like the GORUCK Rucker hold a weight plate high and tight against the back so it doesn't bounce or strain the shoulders. It's an easy habit to start and a gift that gets them outside.",
+      "who": [
+        "Walkers who want more of a workout",
+        "Hikers training for bigger trips",
+        "Anyone who finds gyms intimidating"
+      ],
+      "look_for": [
+        "A dedicated plate pocket that holds weight high on the back",
+        "Padded shoulder straps and a sternum strap",
+        "Durable fabric that handles daily use",
+        "Plate size it fits, and whether plates are included"
+      ],
+      "season": "Gift now, perfect for New Year walks",
+      "hook": "Turn Your Walk Into a Workout",
+      "board": "New Year Fitness",
+      "finder": {
+        "for": [
+          "gym",
+          "outdoor",
+          "everyday"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "joola-perseus-paddle",
+      "name": "JOOLA Perseus Pickleball Paddle",
+      "category": "pickleball",
+      "keyword": "joola perseus paddle",
+      "search": "JOOLA Perseus pickleball paddle",
+      "headline": "JOOLA Perseus Paddle: The Upgrade Pick for Players Ready to Get Serious",
+      "summary": "The JOOLA Perseus is the paddle line Ben Johns, the sport's most famous player, made his name with, and it remains one of the most popular upgrades for intermediate and advanced players. Its carbon-fiber face grabs the ball for spin and its elongated shape adds reach and power. It's a true wow gift for the player who has outgrown their starter paddle.",
+      "who": [
+        "Players rated around 3.5 and up",
+        "Anyone who plays three or more times a week",
+        "Players who want more spin and power"
+      ],
+      "look_for": [
+        "Core thickness: 16mm for control, 14mm for more pop",
+        "Elongated vs. standard shape for reach vs. forgiveness",
+        "USA Pickleball approval for tournament play",
+        "Grip size that matches their hand"
+      ],
+      "season": "Big gift now, peak use spring",
+      "hook": "The Paddle Serious Players Want",
+      "board": "Pickleball Gear & Gifts",
+      "finder": {
+        "for": [
+          "pickleball"
+        ],
+        "size": "big",
+        "level": [
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "pickleball-court-shoes",
+      "name": "Pickleball Court Shoes",
+      "category": "pickleball",
+      "keyword": "pickleball shoes",
+      "search": "pickleball court shoes",
+      "headline": "Pickleball Court Shoes: The Gear Upgrade Most Players Skip (and Shouldn't)",
+      "summary": "Running shoes are built to go forward, but pickleball is all side-to-side shuffles and quick stops, which is how ankles get rolled. Court shoes like the ASICS Gel-Resolution, Skechers Viper Court and K-Swiss Express Light have a flatter, wider base and tougher outsoles for lateral movement. It's the gift that protects their knees and ankles every game.",
+      "who": [
+        "Players still wearing running shoes on court",
+        "Anyone with knee or ankle worries",
+        "Players who play outdoors on hard courts"
+      ],
+      "look_for": [
+        "Indoor vs. outdoor outsoles (outdoor need tougher rubber)",
+        "Lateral support and a wide, stable base",
+        "Cushioning for long sessions",
+        "Their true size in that brand, with easy returns"
+      ],
+      "season": "Gift now, peak use spring",
+      "hook": "Stop Playing in Running Shoes",
+      "board": "Pickleball Gear & Gifts",
+      "finder": {
+        "for": [
+          "pickleball"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "portable-pickleball-net",
+      "name": "Portable Pickleball Net",
+      "category": "pickleball",
+      "keyword": "portable pickleball net",
+      "search": "portable pickleball net regulation size",
+      "headline": "Portable Pickleball Net: Turn Any Driveway Into a Court",
+      "summary": "Court time is the hardest part of pickleball for many players, and a portable net fixes that. Regulation-size sets set up in a few minutes on a driveway, cul-de-sac or tennis court and pack into a carry bag. It's a great family gift because kids and grandparents can all play.",
+      "who": [
+        "Families who want to play at home",
+        "Players whose local courts are always full",
+        "Beginners who want low-pressure practice"
+      ],
+      "look_for": [
+        "Regulation 22-foot width and 34-inch center height",
+        "A sturdy metal frame that doesn't sag",
+        "A carry bag with wheels or handles",
+        "Whether court-line markers are included"
+      ],
+      "season": "Big gift now, ready for spring",
+      "hook": "Your Driveway Is Now a Court",
+      "board": "Pickleball Gear & Gifts",
+      "finder": {
+        "for": [
+          "pickleball",
+          "kids"
+        ],
+        "size": "big",
+        "level": [
+          "new",
+          "regular"
+        ]
+      }
+    },
+    {
+      "slug": "pickleball-ball-holder",
+      "name": "Pickleball Ball Holder",
+      "category": "pickleball",
+      "keyword": "pickleball ball holder",
+      "search": "pickleball ball holder clip",
+      "headline": "Pickleball Ball Holder: The Little Clip That Ends Pocket-Stuffing",
+      "summary": "Pickleballs don't fit well in pockets, which means players are always holding a spare or chasing one. A clip-on ball holder hooks to a waistband or bag and holds a ball or two right at hand. It's cheap, useful on day one and a perfect stocking stuffer for anyone who plays.",
+      "who": [
+        "Every pickleball player, new or experienced",
+        "Players whose shorts have no pockets",
+        "Stocking-stuffer shoppers"
+      ],
+      "look_for": [
+        "Fits both indoor and outdoor ball sizes",
+        "A clip that stays put during play",
+        "How many balls it holds",
+        "A fun color they'll spot in their bag"
+      ],
+      "season": "Stocking stuffer, used every game",
+      "hook": "The $10 Gift Every Player Uses",
+      "board": "Stocking Stuffers for Sports Lovers",
+      "finder": {
+        "for": [
+          "pickleball"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "pickleball-eyewear",
+      "name": "Pickleball Protective Eyewear",
+      "category": "pickleball",
+      "keyword": "pickleball eyewear",
+      "search": "pickleball protective eyewear glasses",
+      "headline": "Pickleball Protective Eyewear: Cheap Insurance at the Kitchen Line",
+      "summary": "Players stand only 14 feet apart at the net, and eye injuries from fast drives are one of the most common pickleball injuries doctors report. Protective eyewear with impact-rated polycarbonate lenses blocks that risk, and tinted versions double as sunglasses outdoors. Brands like JOOLA and Selkirk make light pairs that stay put.",
+      "who": [
+        "Players who play doubles at the kitchen line",
+        "Older players and new players especially",
+        "Anyone who plays outdoors in bright sun"
+      ],
+      "look_for": [
+        "Impact-rated polycarbonate lenses",
+        "A snug, non-slip fit",
+        "Clear lenses for indoors, tinted for outdoors",
+        "Anti-fog coating"
+      ],
+      "season": "Stocking stuffer, worn every game",
+      "hook": "Protect Your Eyes at the Net",
+      "board": "Pickleball Gear & Gifts",
+      "finder": {
+        "for": [
+          "pickleball"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "indoor-pickleballs",
+      "name": "Indoor Pickleballs",
+      "category": "pickleball",
+      "keyword": "indoor pickleballs",
+      "search": "Franklin X-26 indoor pickleballs",
+      "headline": "Indoor Pickleballs: The Winter Upgrade for Gym and Rec Center Players",
+      "summary": "Indoor pickleballs are softer with bigger holes than outdoor balls, so they bounce right on gym floors and don't skid. The Franklin X-26 is the standard indoor ball at many rec centers. When winter sends play indoors, a fresh pack is one of the most useful little gifts a player can get.",
+      "who": [
+        "Players moving to gym courts for winter",
+        "Rec center and church-gym regulars",
+        "Anyone who keeps losing balls to the bleachers"
+      ],
+      "look_for": [
+        "Indoor balls (fewer, bigger holes), not outdoor",
+        "USA Pickleball approval",
+        "A color that stands out against their gym floor",
+        "A multi-pack, since balls go missing"
+      ],
+      "season": "Stocking stuffer for winter indoor play",
+      "hook": "Winter Pickleball, Moved Inside",
+      "board": "Stocking Stuffers for Sports Lovers",
+      "finder": {
+        "for": [
+          "pickleball"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "golf-chipping-net",
+      "name": "Pop-Up Golf Chipping Net",
+      "category": "golf",
+      "keyword": "golf chipping net",
+      "search": "pop up golf chipping net backyard",
+      "headline": "Pop-Up Golf Chipping Net: Short-Game Practice in the Backyard",
+      "summary": "Most strokes are lost within 50 yards of the green, and a pop-up chipping net lets golfers practice those shots in the backyard or living room. They spring open in seconds, fold flat to store and cost less than a round of golf. Add foam practice balls and they can chip indoors all winter.",
+      "who": [
+        "Golfers who want a better short game",
+        "Anyone stuck indoors in the off-season",
+        "Kids and beginners learning to chip"
+      ],
+      "look_for": [
+        "A pop-up design that folds flat",
+        "Multiple target rings for different distances",
+        "Stakes for outdoor use",
+        "Foam or limited-flight balls for indoor practice"
+      ],
+      "season": "Gift now, off-season practice",
+      "hook": "Fix Your Short Game at Home",
+      "board": "Golf Gifts",
+      "finder": {
+        "for": [
+          "golf"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "golf-swing-trainer",
+      "name": "Golf Swing Trainer",
+      "category": "golf",
+      "keyword": "golf swing trainer",
+      "search": "golf swing trainer warm up tempo",
+      "headline": "Golf Swing Trainer: Build Tempo and Warm Up Before Every Round",
+      "summary": "Weighted, flexible swing trainers teach rhythm and sequencing by bending and loading like a real club, and they make the best pre-round warm-up there is. Golf instructors have used them for decades, and the Orange Whip and similar trainers remain bestsellers. They need no balls and no net, just a little room to swing.",
+      "who": [
+        "Golfers who rush their swing",
+        "Anyone who wants a better warm-up before rounds",
+        "Off-season golfers keeping their swing loose"
+      ],
+      "look_for": [
+        "Length that matches their height",
+        "A weighted head and flexible shaft",
+        "A grip that feels like a real club",
+        "Swing room: they'll need a garage or yard"
+      ],
+      "season": "Gift now, off-season practice",
+      "hook": "The Secret to a Smoother Swing",
+      "board": "Golf Gifts",
+      "finder": {
+        "for": [
+          "golf"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "garmin-approach-r10",
+      "name": "Garmin Approach R10 Launch Monitor",
+      "category": "golf",
+      "keyword": "golf launch monitor",
+      "search": "Garmin Approach R10 launch monitor",
+      "headline": "Garmin Approach R10: The Portable Launch Monitor That Brought Data to Everyday Golfers",
+      "summary": "Launch monitors used to cost as much as a car, but the Garmin Approach R10 put club speed, ball speed, launch angle and carry distance in a phone-sized device. It sits behind the ball at the range or at home and pairs with simulator software for virtual rounds. It's the golfer's wow gift that keeps them practicing all winter.",
+      "who": [
+        "Golfers who love data and practice",
+        "Anyone building a home hitting net setup",
+        "Golfers who want to know their real yardages"
+      ],
+      "look_for": [
+        "A phone or tablet to run the app",
+        "A hitting net and mat if they'll use it at home",
+        "Simulator subscription costs if they want virtual courses",
+        "Battery life for long range sessions"
+      ],
+      "season": "Big gift now, practice all winter",
+      "hook": "Know Every Yardage, Finally",
+      "board": "Golf Gifts",
+      "finder": {
+        "for": [
+          "golf"
+        ],
+        "size": "big",
+        "level": [
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "magnetic-golf-towel",
+      "name": "Magnetic Golf Towel",
+      "category": "golf",
+      "keyword": "magnetic golf towel",
+      "search": "magnetic golf towel microfiber",
+      "headline": "Magnetic Golf Towel: The Towel That Never Falls Off the Cart",
+      "summary": "Golfers lose towels constantly, and the magnetic style fixes it by clinging to the cart, club head or bag frame. Thick waffle microfiber cleans grooves and dries grips, and the strong magnet means one-handed use. It's one of the most-loved small golf gifts at every price level.",
+      "who": [
+        "Every golfer who rides a cart",
+        "Golfers who keep losing towels",
+        "Anyone shopping for a stocking stuffer"
+      ],
+      "look_for": [
+        "A strong magnet that holds through bumps",
+        "Waffle-weave microfiber for cleaning grooves",
+        "A size big enough to dry grips",
+        "Machine-washable"
+      ],
+      "season": "Stocking stuffer, used every round",
+      "hook": "Never Lose a Golf Towel Again",
+      "board": "Golf Gifts",
+      "finder": {
+        "for": [
+          "golf"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "golf-trunk-organizer",
+      "name": "Golf Trunk Organizer",
+      "category": "golf",
+      "keyword": "golf trunk organizer",
+      "search": "golf trunk organizer shoe compartment",
+      "headline": "Golf Trunk Organizer: Shoes, Balls and Gear Ready Before Every Tee Time",
+      "summary": "Most golfers' trunks are a mess of loose balls, shoes and gloves. A trunk organizer gives everything a spot, with a separate ventilated compartment so muddy shoes stay away from everything else. It's a practical gift golfers don't think to buy themselves, then use every round.",
+      "who": [
+        "Golfers who drive to the course",
+        "Anyone always hunting for tees and balls",
+        "Golfers with a car they like to keep clean"
+      ],
+      "look_for": [
+        "A separate, ventilated shoe compartment",
+        "Sturdy sides that don't collapse",
+        "A size that fits their trunk with the bag",
+        "Small pockets for balls, tees and gloves"
+      ],
+      "season": "Gift now, used every round",
+      "hook": "A Trunk That's Always Tee-Time Ready",
+      "board": "Golf Gifts",
+      "finder": {
+        "for": [
+          "golf"
+        ],
+        "size": "everyday",
+        "level": [
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "golf-gps-watch",
+      "name": "Golf GPS Watch",
+      "category": "golf",
+      "keyword": "golf gps watch",
+      "search": "Garmin Approach golf GPS watch",
+      "headline": "Golf GPS Watch: Front, Middle and Back Yardages at a Glance",
+      "summary": "A golf GPS watch shows the distance to the front, middle and back of the green on your wrist, with thousands of courses preloaded. Garmin's Approach series is the long-time favorite, from simple models like the S12 to touchscreen watches with hazard maps and score tracking. It's quicker than a rangefinder and needs no line of sight.",
+      "who": [
+        "Golfers who walk or play fast",
+        "Players who want yardages without a rangefinder",
+        "Golfers who also want a fitness watch"
+      ],
+      "look_for": [
+        "Preloaded courses and free updates",
+        "Battery life for 36 holes",
+        "A screen that reads well in bright sun",
+        "Extra features they'll use, like scorekeeping or step tracking"
+      ],
+      "season": "Big gift now, ready for spring",
+      "hook": "Every Yardage on Your Wrist",
+      "board": "Golf Gifts",
+      "finder": {
+        "for": [
+          "golf"
+        ],
+        "size": "big",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "golf-divot-tool",
+      "name": "Divot Repair Tool and Ball Marker",
+      "category": "golf",
+      "keyword": "divot repair tool",
+      "search": "golf divot repair tool ball marker",
+      "headline": "Divot Tool and Ball Marker: The Classic Golf Stocking Stuffer, Done Right",
+      "summary": "Every golfer should fix their ball marks, and a good divot tool with a magnetic ball marker makes it a pleasure. Metal, switchblade-style tools fold into a pocket, and many can be engraved for a personal touch. It's small, affordable and used on nearly every green.",
+      "who": [
+        "Every golfer, from beginner to scratch",
+        "Anyone who wants a personalized golf gift",
+        "Stocking-stuffer shoppers"
+      ],
+      "look_for": [
+        "A sturdy metal build with a pocket-safe fold",
+        "A magnetic, removable ball marker",
+        "Engraving options for a personal touch",
+        "A clip for the pocket or bag"
+      ],
+      "season": "Stocking stuffer, used every round",
+      "hook": "The Gift Golfers Use Every Green",
+      "board": "Golf Gifts",
+      "finder": {
+        "for": [
+          "golf"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "golf-headcovers",
+      "name": "Novelty Golf Headcovers",
+      "category": "golf",
+      "keyword": "golf headcovers",
+      "search": "funny golf driver headcover",
+      "headline": "Novelty Golf Headcovers: The Fun Gift That Protects Their Favorite Club",
+      "summary": "Headcovers protect drivers and woods from bag chatter, and novelty covers shaped like animals, mascots or favorite foods have become a golf culture favorite. They're conversation starters on the first tee and an easy way to add personality to a bag. Match one to their favorite team, pet or inside joke.",
+      "who": [
+        "Golfers who love a little personality",
+        "Anyone with a new driver",
+        "Gift exchange and stocking shoppers"
+      ],
+      "look_for": [
+        "Which club it fits: driver, fairway or hybrid",
+        "A long sock neck so it stays on",
+        "Durable, washable fabric",
+        "A design that matches their personality"
+      ],
+      "season": "Gift now, used every round",
+      "hook": "Give Their Driver a Personality",
+      "board": "Golf Gifts",
+      "finder": {
+        "for": [
+          "golf"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "fitness-tracker",
+      "name": "Fitness Tracker",
+      "category": "gear-and-gifts",
+      "keyword": "fitness tracker",
+      "search": "Fitbit Charge fitness tracker",
+      "headline": "Fitness Tracker: Steps, Sleep and Heart Rate Without a Bulky Watch",
+      "summary": "A slim fitness tracker like the Fitbit Charge tracks steps, heart rate, sleep and workouts, and many include built-in GPS for runs and walks. They last close to a week per charge and nudge people to move, which is exactly what New Year goals need. It's one of the most-gifted pieces of fitness tech for good reason.",
+      "who": [
+        "Anyone starting a New Year fitness routine",
+        "People who want sleep and health data",
+        "Walkers who love hitting a step goal"
+      ],
+      "look_for": [
+        "Battery life of five days or more",
+        "Built-in GPS if they run or walk outdoors",
+        "Compatibility with their phone",
+        "Any subscription costs for advanced features"
+      ],
+      "season": "Gift now, peak use January",
+      "hook": "Small Band, Big Motivation",
+      "board": "New Year Fitness",
+      "finder": {
+        "for": [
+          "everyday",
+          "gym",
+          "running"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular"
+        ]
+      }
+    },
+    {
+      "slug": "oofos-recovery-slides",
+      "name": "OOFOS Recovery Slides",
+      "category": "gear-and-gifts",
+      "keyword": "recovery slides",
+      "search": "OOFOS OOahh recovery slide",
+      "headline": "OOFOS Recovery Slides: The Post-Workout Sandals Runners and Nurses Love",
+      "summary": "OOFOS slides are made of a soft foam that absorbs more impact than standard footwear, and runners, lifters and people who stand all day wear them to let tired feet recover. They've become a gift guide staple because people who own a pair rarely go back. They also work around the house as slippers.",
+      "who": [
+        "Runners after long runs",
+        "People who stand all day at work",
+        "Anyone with sore feet or plantar fasciitis"
+      ],
+      "look_for": [
+        "Their usual size (OOFOS runs close to true)",
+        "Slide vs. flip-flop vs. clog style",
+        "Color and shoe size for gifting with easy exchanges",
+        "The original OOahh foam for maximum cushion"
+      ],
+      "season": "Year-round, an easy gift",
+      "hook": "The Slides Tired Feet Beg For",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "everyday",
+          "running"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "insulated-tumbler-40-oz",
+      "name": "40 oz Insulated Tumbler",
+      "category": "gear-and-gifts",
+      "keyword": "40 oz tumbler with handle",
+      "search": "40 oz insulated tumbler with handle and straw",
+      "headline": "40 oz Insulated Tumbler: The Big Sip Gift That Fits Every Cup Holder",
+      "summary": "The 40-ounce tumbler with a handle and straw went from trend to everyday essential, and Stanley's Quencher made it a phenomenon. The tapered base fits car cup holders, the handle makes it easy to carry onto a sideline or into the gym, and double-wall insulation keeps ice for hours. Brands like Stanley, Simple Modern and Owala all make popular versions.",
+      "who": [
+        "Sideline parents and coaches",
+        "Gym-goers who want to drink more water",
+        "Anyone who lives out of their car"
+      ],
+      "look_for": [
+        "A tapered base that fits their cup holder",
+        "A leak-resistant lid if it rides in a bag",
+        "Dishwasher-safe parts",
+        "A color they'll love (it's half the appeal)"
+      ],
+      "season": "Gift now, trending all season",
+      "hook": "The Cup That Goes Everywhere",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "everyday",
+          "gym"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "liquid-iv-hydration",
+      "name": "Liquid I.V. Hydration Multiplier",
+      "category": "gear-and-gifts",
+      "keyword": "electrolyte drink mix",
+      "search": "Liquid IV hydration multiplier variety pack",
+      "headline": "Liquid I.V. Hydration Multiplier: The Electrolyte Packs Athletes Stash Everywhere",
+      "summary": "Electrolyte drink mixes replace the sodium and potassium lost in sweat, and Liquid I.V. is one of the best-selling brands, with single-serve sticks that tear into any water bottle. Athletes keep them in gym bags, golf bags and cars. A variety pack makes a useful, consumable stocking stuffer.",
+      "who": [
+        "Athletes who sweat a lot",
+        "Pickleball and golf players in hot weather",
+        "Anyone who struggles to drink enough water"
+      ],
+      "look_for": [
+        "A variety pack to find their favorite flavor",
+        "Sugar-free options if they prefer",
+        "Single-serve sticks for the gym bag",
+        "Caffeine-free unless they want an energy version"
+      ],
+      "season": "Stocking stuffer, year-round",
+      "hook": "The Packet in Every Gym Bag",
+      "board": "Stocking Stuffers for Sports Lovers",
+      "finder": {
+        "for": [
+          "everyday",
+          "gym",
+          "running",
+          "pickleball",
+          "golf"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "sneaker-balls",
+      "name": "Sof Sole Sneaker Balls",
+      "category": "gear-and-gifts",
+      "keyword": "shoe deodorizer balls",
+      "search": "Sof Sole Sneaker Balls shoe deodorizer",
+      "headline": "Sof Sole Sneaker Balls: The Stocking Stuffer Every Gym Bag Needs",
+      "summary": "Sneaker Balls are small plastic balls that twist open and release a fresh scent to fight odor in shoes, gym bags and lockers. They're a long-running bestseller, cost little and solve a problem every athlete has. A pack makes a funny, genuinely useful stocking stuffer for teens and adults.",
+      "who": [
+        "Teen athletes with smelly cleats",
+        "Gym-goers with funky bags",
+        "Anyone who wants a cheap, funny stocking stuffer"
+      ],
+      "look_for": [
+        "A multi-pack (two per shoe pair)",
+        "A scent they'll like",
+        "Twist-to-open so they last longer",
+        "Use in bags and lockers too"
+      ],
+      "season": "Stocking stuffer, year-round",
+      "hook": "The Smelly-Shoe Stocking Stuffer",
+      "board": "Stocking Stuffers for Sports Lovers",
+      "finder": {
+        "for": [
+          "everyday",
+          "kids",
+          "team"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "leg-compression-massager",
+      "name": "Leg Compression Massager",
+      "category": "gear-and-gifts",
+      "keyword": "leg compression massager",
+      "search": "air compression leg massager",
+      "headline": "Leg Compression Massager: Pro-Style Recovery Boots for Home",
+      "summary": "Compression boots inflate and deflate in sequence to squeeze the legs, a recovery method pro teams use after games. Pro systems like Normatec cost a lot, but at-home air compression leg massagers bring the same idea to the couch. Runners, nurses and anyone on their feet all day love them.",
+      "who": [
+        "Runners and endurance athletes",
+        "People who stand all day",
+        "Anyone with heavy, tired legs after workouts"
+      ],
+      "look_for": [
+        "Full-leg vs. calf-and-foot coverage",
+        "Several pressure levels and modes",
+        "A fit range that suits their leg size",
+        "Rechargeable or plug-in, and how loud it is"
+      ],
+      "season": "Big gift now, used year-round",
+      "hook": "Pro Recovery Boots, Couch Edition",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "running",
+          "gym",
+          "everyday"
+        ],
+        "size": "big",
+        "level": [
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "running-belt-bag",
+      "name": "Crossbody Belt Bag",
+      "category": "gear-and-gifts",
+      "keyword": "crossbody belt bag",
+      "search": "crossbody belt bag water resistant",
+      "headline": "Crossbody Belt Bag: Hands-Free Carry for Phones, Keys and Cards",
+      "summary": "The belt bag is back, worn crossbody for walks, games, travel and errands. It keeps a phone, keys and a card close and secure without a full bag. Water-resistant fabric and a quick-release buckle make it work for the gym, the ski lodge and the sideline.",
+      "who": [
+        "Walkers and dog walkers",
+        "Sideline parents and travelers",
+        "Anyone who hates carrying a bag"
+      ],
+      "look_for": [
+        "A size that fits their phone",
+        "Water-resistant fabric",
+        "An adjustable strap for crossbody or waist wear",
+        "Interior pockets to keep keys off the screen"
+      ],
+      "season": "Gift now, used every day",
+      "hook": "Hands-Free Everywhere You Go",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "everyday"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "sports-trivia-book",
+      "name": "Sports Trivia Book",
+      "category": "gear-and-gifts",
+      "keyword": "sports trivia book",
+      "search": "sports trivia book for adults",
+      "headline": "Sports Trivia Book: The Game-Night Gift for the Biggest Fan You Know",
+      "summary": "A sports trivia book is the gift for the person who knows every stat, and it turns road trips, tailgates and family nights into friendly competition. Books cover every major league and era, with easy to impossible questions. It's affordable, wraps easily and fits in a stocking.",
+      "who": [
+        "The sports know-it-all in the family",
+        "Road-trippers and tailgaters",
+        "Teens who love their teams"
+      ],
+      "look_for": [
+        "Coverage of the leagues they follow",
+        "A mix of difficulty levels",
+        "Recent editions for up-to-date stats",
+        "Kids' editions for younger fans"
+      ],
+      "season": "Stocking stuffer, great for game day",
+      "hook": "Settle Every Sports Debate",
+      "board": "Stocking Stuffers for Sports Lovers",
+      "finder": {
+        "for": [
+          "everyday",
+          "team",
+          "kids"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "ski-goggles",
+      "name": "Ski Goggles with Magnetic Lenses",
+      "category": "winter-sports",
+      "keyword": "ski goggles",
+      "search": "ski goggles magnetic interchangeable lens",
+      "headline": "Ski Goggles With Magnetic Lenses: Swap for Sun or Flat Light in Seconds",
+      "summary": "Ski goggles protect eyes from wind, snow glare and UV, and modern frameless designs with magnetic interchangeable lenses let skiers swap a dark lens for a light one when clouds roll in. Budget favorites like OutdoorMaster deliver much of that tech for a fraction of premium brand prices. They work for snowboarders, sledders and snowy-day walkers too.",
+      "who": [
+        "Skiers and snowboarders",
+        "Families heading on a ski trip",
+        "Anyone whose old goggles fog up"
+      ],
+      "look_for": [
+        "Helmet compatibility (most fit, but check the strap)",
+        "Anti-fog, double-layer lenses",
+        "A second lens for low light",
+        "OTG design if they wear glasses"
+      ],
+      "season": "Gift now, ready for ski season",
+      "hook": "See Clearly in Any Snow",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "winter"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "heated-socks",
+      "name": "Rechargeable Heated Socks",
+      "category": "winter-sports",
+      "keyword": "heated socks",
+      "search": "rechargeable heated socks",
+      "headline": "Rechargeable Heated Socks: Warm Toes for Skiing, Hunting and Cold Bleachers",
+      "summary": "Cold toes end more ski days and sideline afternoons than anything else. Rechargeable heated socks have thin heating elements over the toes and battery packs at the cuff, with several heat settings. They're a top request from skiers, hunters, ice fishers and parents who spend winter weekends outside.",
+      "who": [
+        "Skiers and snowboarders",
+        "Sideline parents at cold games",
+        "Anyone with poor circulation or always-cold feet"
+      ],
+      "look_for": [
+        "Battery life on the setting they'll use",
+        "Heat over the toes, not just the top of the foot",
+        "A size that fits inside their boots",
+        "Washable once batteries are removed"
+      ],
+      "season": "Big gift now, used all winter",
+      "hook": "Never Have Cold Toes Again",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "winter",
+          "everyday"
+        ],
+        "size": "big",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "merino-base-layer",
+      "name": "Merino Wool Base Layer",
+      "category": "winter-sports",
+      "keyword": "merino wool base layer",
+      "search": "merino wool base layer top",
+      "headline": "Merino Wool Base Layer: The Secret to Staying Warm (Not Sweaty) in Winter",
+      "summary": "The best winter layering starts next to the skin, and merino wool is the gold standard because it stays warm even when damp and resists odor for days. Brands like Smartwool and Minus33 make tops and bottoms that work for skiing, winter running, hunting and cold games. Once someone tries merino, they rarely go back to cotton.",
+      "who": [
+        "Skiers and snowboarders",
+        "Winter runners and hikers",
+        "Anyone who runs cold at outdoor games"
+      ],
+      "look_for": [
+        "Weight: lightweight for active days, midweight for colder, slower days",
+        "A snug but comfortable fit",
+        "100% merino or a merino blend for durability",
+        "Top, bottom or both"
+      ],
+      "season": "Gift now, used all winter",
+      "hook": "Warm, Not Sweaty, All Day",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "winter",
+          "outdoor",
+          "running"
+        ],
+        "size": "everyday",
+        "level": [
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "heated-gloves",
+      "name": "Rechargeable Heated Gloves",
+      "category": "winter-sports",
+      "keyword": "heated gloves",
+      "search": "rechargeable heated gloves for skiing",
+      "headline": "Rechargeable Heated Gloves: Warm Hands on the Lift, the Bleachers and the Dog Walk",
+      "summary": "Heated gloves put battery-powered warmth along the fingers and back of the hand, the parts that get cold first. Waterproof ski-style versions work on the slopes, and slimmer pairs fit everyday winter chores. They're one of the most appreciated gifts for anyone with cold hands or Raynaud's.",
+      "who": [
+        "Skiers and snowboarders",
+        "People with always-cold hands",
+        "Winter commuters and dog walkers"
+      ],
+      "look_for": [
+        "Heat that reaches the fingertips",
+        "Waterproof and windproof shells for snow",
+        "Battery life on medium heat",
+        "Touchscreen-friendly fingertips"
+      ],
+      "season": "Big gift now, used all winter",
+      "hook": "Warm Fingers on Every Lift",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "winter",
+          "everyday"
+        ],
+        "size": "big",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "fleece-neck-gaiter",
+      "name": "Fleece Neck Gaiter",
+      "category": "winter-sports",
+      "keyword": "neck gaiter for winter",
+      "search": "fleece neck gaiter winter",
+      "headline": "Fleece Neck Gaiter: The Small Winter Gift That Blocks the Worst of the Wind",
+      "summary": "A neck gaiter seals the gap between jacket and helmet or hat, where cold wind gets in. Fleece-lined versions pull up over the nose on lifts and runs, and fold down when it warms up. They're cheap, fit every age and make a great stocking stuffer for skiers and sideline fans.",
+      "who": [
+        "Skiers, snowboarders and sledders",
+        "Winter runners and walkers",
+        "Sideline fans at cold games"
+      ],
+      "look_for": [
+        "Fleece lining for warmth",
+        "A breathable panel over the mouth",
+        "Long enough to tuck into a jacket",
+        "Kids' sizes for little skiers"
+      ],
+      "season": "Stocking stuffer, used all winter",
+      "hook": "The $10 Fix for Wind Burn",
+      "board": "Stocking Stuffers for Sports Lovers",
+      "finder": {
+        "for": [
+          "winter",
+          "running"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "boot-dryer",
+      "name": "Electric Boot Dryer",
+      "category": "winter-sports",
+      "keyword": "boot dryer",
+      "search": "electric boot dryer for ski boots",
+      "headline": "Electric Boot Dryer: Warm, Dry Boots Every Morning of Ski Season",
+      "summary": "Damp boots are cold boots, and they breed odor. An electric boot dryer like the PEET circulates gentle warm air overnight, so ski boots, hockey skates, work boots and cleats are dry and warm by morning. Skiers who own one call it the most underrated winter gift there is.",
+      "who": [
+        "Skiers and snowboarders",
+        "Hockey players and winter athletes",
+        "Anyone with wet work or hiking boots"
+      ],
+      "look_for": [
+        "Gentle convection heat that won't damage liners",
+        "Fits their boot style, from ski boots to gloves",
+        "Quiet operation if it lives in the house",
+        "Extensions for tall boots"
+      ],
+      "season": "Gift now, used every ski morning",
+      "hook": "Warm, Dry Boots Every Morning",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "winter",
+          "outdoor"
+        ],
+        "size": "everyday",
+        "level": [
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "stadium-seat",
+      "name": "Padded Stadium Seat",
+      "category": "winter-sports",
+      "keyword": "stadium seat for bleachers",
+      "search": "stadium seat for bleachers with back support",
+      "headline": "Padded Stadium Seat: Back Support and Warmth for Long Days on the Bleachers",
+      "summary": "Parents and fans spend hours on cold, hard bleachers, and a padded stadium seat with a back turns that into actual comfort. Most clip onto bleachers, fold flat with a shoulder strap and have pockets for phones and snacks. Some even add heat. It's the gift sideline parents rave about.",
+      "who": [
+        "Sports parents with weekend tournaments",
+        "Season ticket holders",
+        "Grandparents who cheer from the stands"
+      ],
+      "look_for": [
+        "A hook that clips securely onto bleachers",
+        "Real back support and thick padding",
+        "A shoulder strap for carrying",
+        "Wide seat options for extra comfort"
+      ],
+      "season": "Gift now, every game of the season",
+      "hook": "Bleacher Comfort for Sports Parents",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "winter",
+          "team",
+          "everyday"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "garmin-forerunner-165",
+      "name": "Garmin Forerunner 165",
+      "category": "running",
+      "keyword": "garmin running watch",
+      "search": "Garmin Forerunner 165 GPS running watch",
+      "headline": "Garmin Forerunner 165: The GPS Running Watch Most Runners Should Start With",
+      "summary": "The Forerunner 165 gives new and improving runners Garmin's accurate GPS, a bright AMOLED screen and daily suggested workouts at a price well below Garmin's flagship watches. It tracks pace, distance, heart rate, sleep and recovery, and battery life lasts about 11 days. Running stores consistently name it the best first serious running watch.",
+      "who": [
+        "Runners training for their first race",
+        "Anyone upgrading from a phone app",
+        "Runners who want guided daily workouts"
+      ],
+      "look_for": [
+        "The Music version if they want songs without a phone",
+        "Battery life for their longest runs",
+        "Strap size for their wrist",
+        "Compatibility with their phone"
+      ],
+      "season": "Big gift now, ready for New Year training",
+      "hook": "The Best First Running Watch",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "running"
+        ],
+        "size": "big",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "shokz-openrun",
+      "name": "Shokz OpenRun Headphones",
+      "category": "running",
+      "keyword": "bone conduction headphones",
+      "search": "Shokz OpenRun bone conduction headphones",
+      "headline": "Shokz OpenRun: The Headphones That Let Runners Hear Traffic",
+      "summary": "Shokz OpenRun headphones sit in front of the ears and send sound through the cheekbones, so ears stay open to traffic, cyclists and people around them. Many race directors allow them when earbuds are banned. They're sweat-proof, stay put on long runs and are the safety-minded gift runners love.",
+      "who": [
+        "Road runners and cyclists",
+        "Anyone who runs in traffic or in the dark",
+        "People who find earbuds uncomfortable"
+      ],
+      "look_for": [
+        "OpenRun vs. OpenRun Pro 2 (Pro has better bass)",
+        "Mini size for smaller heads",
+        "Battery life for their longest runs",
+        "Sweat and water resistance rating"
+      ],
+      "season": "Gift now, used every run",
+      "hook": "Hear Your Music and the Traffic",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "running",
+          "gym",
+          "everyday"
+        ],
+        "size": "everyday",
+        "level": [
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "spibelt-running-belt",
+      "name": "SPIbelt Running Belt",
+      "category": "running",
+      "keyword": "running belt",
+      "search": "SPIbelt running belt",
+      "headline": "SPIbelt Running Belt: Phone, Keys and Gels Without Any Bounce",
+      "summary": "SPIbelt has been a runner favorite for years because the expandable pouch holds a phone, keys and gels snug against the waist with almost no bounce. It's a low-key alternative to an armband or vest and fits in a stocking. Race-day versions add toggles for a bib.",
+      "who": [
+        "Runners who carry a phone",
+        "Walkers and dog walkers",
+        "Race-day runners who need gels and a bib"
+      ],
+      "look_for": [
+        "A pouch that fits their phone size",
+        "A no-bounce elastic band",
+        "Water resistance for rainy runs",
+        "Bib toggles if they race"
+      ],
+      "season": "Stocking stuffer, used every run",
+      "hook": "No More Bouncing Phone",
+      "board": "Stocking Stuffers for Sports Lovers",
+      "finder": {
+        "for": [
+          "running",
+          "everyday"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "goodr-sunglasses",
+      "name": "goodr Running Sunglasses",
+      "category": "running",
+      "keyword": "running sunglasses",
+      "search": "goodr running sunglasses",
+      "headline": "goodr Running Sunglasses: No-Slip, No-Bounce Shades in Fun Colors",
+      "summary": "goodr sunglasses became a runner favorite because they don't slip or bounce, have polarized lenses and are cheap enough that losing a pair isn't a tragedy. The bold colors and funny names make them an easy, personal stocking stuffer. Golfers and pickleball players wear them too.",
+      "who": [
+        "Runners, cyclists and walkers",
+        "Golfers and pickleball players",
+        "Anyone who keeps losing or sitting on sunglasses"
+      ],
+      "look_for": [
+        "Polarized lenses",
+        "A frame style for their face (OG, Circle G, Wrap G)",
+        "A no-slip, no-bounce grip",
+        "A color that fits their style"
+      ],
+      "season": "Stocking stuffer, used year-round",
+      "hook": "Shades That Don't Bounce",
+      "board": "Stocking Stuffers for Sports Lovers",
+      "finder": {
+        "for": [
+          "running",
+          "golf",
+          "pickleball",
+          "everyday"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "reflective-running-vest",
+      "name": "LED Reflective Running Vest",
+      "category": "running",
+      "keyword": "reflective running vest",
+      "search": "Noxgear Tracer2 LED reflective vest",
+      "headline": "LED Reflective Running Vest: Be Seen on Dark Winter Runs",
+      "summary": "Winter means many runs and walks happen in the dark, and drivers simply can't see dark clothing. Light-up vests like the Noxgear Tracer2 glow in bright, changing colors from every angle and weigh almost nothing. It's the safety gift that runners, walkers and cyclists actually wear.",
+      "who": [
+        "Early morning and evening runners",
+        "Dog walkers and commuters",
+        "Cyclists and anyone near traffic"
+      ],
+      "look_for": [
+        "360-degree visibility",
+        "Rechargeable vs. replaceable batteries",
+        "An adjustable fit over a jacket",
+        "Light weight so it doesn't bounce"
+      ],
+      "season": "Gift now, essential all winter",
+      "hook": "Be Seen on Every Dark Run",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "running",
+          "everyday"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "energy-gels",
+      "name": "Running Energy Gels Variety Pack",
+      "category": "running",
+      "keyword": "energy gels for running",
+      "search": "GU energy gel variety pack",
+      "headline": "Energy Gels Variety Pack: The Fuel Every Long-Distance Runner Stocks Up On",
+      "summary": "Runners training for half marathons and marathons need fast carbs on long runs, and energy gels from GU, Maurten and Honey Stinger are the standard. A variety pack lets them find flavors their stomach likes before race day. It's a practical stocking stuffer they will absolutely use.",
+      "who": [
+        "Runners training for a half or full marathon",
+        "Cyclists and endurance athletes",
+        "Anyone who hits the wall on long runs"
+      ],
+      "look_for": [
+        "A variety pack to test flavors",
+        "Caffeinated vs. caffeine-free options",
+        "Their usual brand if they have one",
+        "Expiration dates for stocking up"
+      ],
+      "season": "Stocking stuffer for winter training",
+      "hook": "Fuel for Every Long Run",
+      "board": "Stocking Stuffers for Sports Lovers",
+      "finder": {
+        "for": [
+          "running"
+        ],
+        "size": "small",
+        "level": [
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "running-socks",
+      "name": "Cushioned Running Socks",
+      "category": "running",
+      "keyword": "running socks",
+      "search": "Balega cushioned running socks",
+      "headline": "Cushioned Running Socks: The Gift That Prevents Blisters Mile After Mile",
+      "summary": "Runners care about socks more than almost anything, because the wrong pair causes blisters. Running-specific socks from Balega, Feetures and Darn Tough use moisture-wicking blends, seamless toes and targeted cushion. They're one of the most-loved stocking stuffers on every runner gift guide.",
+      "who": [
+        "Every runner, from beginner to marathoner",
+        "Walkers and people on their feet all day",
+        "Stocking-stuffer shoppers"
+      ],
+      "look_for": [
+        "Moisture-wicking fabric, never cotton",
+        "A seamless toe",
+        "Cushion level: light for speed, max for long runs",
+        "Height: no-show, quarter or crew"
+      ],
+      "season": "Stocking stuffer, used every run",
+      "hook": "Blister-Free Miles Start Here",
+      "board": "Stocking Stuffers for Sports Lovers",
+      "finder": {
+        "for": [
+          "running",
+          "everyday"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "body-glide-anti-chafe",
+      "name": "Body Glide Anti-Chafe Balm",
+      "category": "running",
+      "keyword": "anti chafe balm",
+      "search": "Body Glide anti chafe balm",
+      "headline": "Body Glide Anti-Chafe Balm: The Runner's Secret Weapon in a Stick",
+      "summary": "Chafing ruins long runs, and Body Glide is the stick runners, cyclists and hikers swear by. It glides on like deodorant, isn't greasy and lasts for hours. It's cheap, tiny and the kind of insider gift a runner instantly appreciates.",
+      "who": [
+        "Long-distance runners",
+        "Cyclists and hikers",
+        "Anyone training for their first race"
+      ],
+      "look_for": [
+        "The original vs. sensitive-skin formulas",
+        "A travel size for race day",
+        "Plant-based formulas if they prefer",
+        "A two-pack, since they'll want one in every bag"
+      ],
+      "season": "Stocking stuffer, used every long run",
+      "hook": "The Runner's Insider Secret",
+      "board": "Stocking Stuffers for Sports Lovers",
+      "finder": {
+        "for": [
+          "running",
+          "outdoor"
+        ],
+        "size": "small",
+        "level": [
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "microspikes-traction",
+      "name": "Kahtoola Microspikes Traction",
+      "category": "running",
+      "keyword": "shoe traction cleats for ice",
+      "search": "Kahtoola Microspikes traction",
+      "headline": "Kahtoola Microspikes: Run, Hike and Walk on Ice Without Slipping",
+      "summary": "Microspikes are a stretchy rubber harness with small steel spikes that pull on over running shoes or boots for grip on ice and packed snow. Kahtoola's are the long-time favorite of winter trail runners and hikers, and they work just as well for icy dog walks and driveways. They keep winter training going safely.",
+      "who": [
+        "Winter runners and hikers",
+        "Dog walkers on icy sidewalks",
+        "Anyone who's slipped on ice before"
+      ],
+      "look_for": [
+        "Size that matches their shoe size",
+        "Steel spikes for ice, lighter options for pavement",
+        "A sturdy, stretchy harness",
+        "A storage bag to keep spikes contained"
+      ],
+      "season": "Gift now, essential all winter",
+      "hook": "Grip on Ice, Every Step",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "running",
+          "outdoor",
+          "winter"
+        ],
+        "size": "everyday",
+        "level": [
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "wilson-evolution-basketball",
+      "name": "Wilson Evolution Basketball",
+      "category": "team-sports",
+      "keyword": "indoor basketball",
+      "search": "Wilson Evolution indoor basketball",
+      "headline": "Wilson Evolution Basketball: The Indoor Ball Players Ask for by Name",
+      "summary": "The Wilson Evolution has been the top-selling indoor basketball in the US for years and is the official ball of many high school associations. Its soft composite leather and deep channels give it a grip and feel players notice immediately. For a basketball player, unwrapping one is a genuine wow moment.",
+      "who": [
+        "High school and middle school players",
+        "Rec league and pickup players",
+        "Any basketball fan who plays indoors"
+      ],
+      "look_for": [
+        "Size 7 for men and older boys, size 6 for women and youth, size 5 for kids",
+        "Indoor-only use (outdoor courts wear it fast)",
+        "A pump and needle to keep it inflated",
+        "A ball bag to protect it"
+      ],
+      "season": "Gift now, used every practice",
+      "hook": "The Ball Players Ask for by Name",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "team",
+          "kids"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "over-the-door-basketball-hoop",
+      "name": "Over-the-Door Mini Basketball Hoop",
+      "category": "team-sports",
+      "keyword": "over the door basketball hoop",
+      "search": "Franklin over the door mini basketball hoop",
+      "headline": "Over-the-Door Mini Basketball Hoop: Indoor Hoops for Kids and Grown-Ups",
+      "summary": "A mini hoop over a bedroom or office door is one of the most-played gifts of the season, for kids burning off energy and adults on work breaks. Franklin's versions have a breakaway rim, shatter-resistant backboard and a soft mini ball. Electronic scoring versions add a little competition.",
+      "who": [
+        "Kids and teens who love basketball",
+        "Dorm rooms and home offices",
+        "Families who want a winter indoor game"
+      ],
+      "look_for": [
+        "Padding that protects the door",
+        "A breakaway rim for dunks",
+        "Mini balls included",
+        "Electronic scoring if they love keeping score"
+      ],
+      "season": "Gift now, played all winter",
+      "hook": "Indoor Hoops All Winter Long",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "team",
+          "kids"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular"
+        ]
+      }
+    },
+    {
+      "slug": "light-up-basketball",
+      "name": "Glow-in-the-Dark Basketball",
+      "category": "team-sports",
+      "keyword": "light up basketball",
+      "search": "light up LED basketball glow in the dark",
+      "headline": "Glow-in-the-Dark Basketball: Keep Shooting After the Sun Goes Down",
+      "summary": "Winter sunsets come early, and a light-up basketball with LEDs inside lets kids and teens keep shooting on the driveway after dark. It's a regulation-size, regular-weight ball that just happens to glow. It's a fun, surprising gift that gets them outside.",
+      "who": [
+        "Kids and teens who shoot every night",
+        "Driveway hoop families",
+        "Anyone who wants a fun twist on a classic gift"
+      ],
+      "look_for": [
+        "Regulation size and weight",
+        "Rechargeable or replaceable batteries",
+        "Brightness for full-court visibility",
+        "Durable for outdoor courts"
+      ],
+      "season": "Gift now, used every winter evening",
+      "hook": "Shoot Hoops After Dark",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "team",
+          "kids"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular"
+        ]
+      }
+    },
+    {
+      "slug": "soccer-ball-size-5",
+      "name": "Match-Quality Soccer Ball",
+      "category": "team-sports",
+      "keyword": "soccer ball",
+      "search": "size 5 soccer ball match quality",
+      "headline": "Match-Quality Soccer Ball: The Upgrade Young Players Notice Right Away",
+      "summary": "Cheap soccer balls go lopsided and sting, while a match-quality ball from Adidas, Nike or Select has a thermally bonded or stitched cover that keeps its shape and flies true. It's the ball that makes backyard practice feel like game day. Make sure you pick the right size for their age group.",
+      "who": [
+        "Youth and high school soccer players",
+        "Adult rec league players",
+        "Families who practice in the backyard"
+      ],
+      "look_for": [
+        "Size 3 for under 8, size 4 for ages 8 to 12, size 5 for 13 and up",
+        "A match or training-grade ball, not a souvenir ball",
+        "Grass vs. turf vs. futsal design",
+        "A pump to keep it at the right pressure"
+      ],
+      "season": "Gift now, ready for spring season",
+      "hook": "The Ball That Flies True",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "team",
+          "kids"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "pop-up-soccer-goals",
+      "name": "Pop-Up Soccer Goals",
+      "category": "team-sports",
+      "keyword": "pop up soccer goals",
+      "search": "pop up soccer goals set of 2",
+      "headline": "Pop-Up Soccer Goals: Backyard Scrimmages in Seconds",
+      "summary": "Pop-up goals spring open in seconds, fold flat into a bag and turn any yard, park or beach into a field. A pair lets kids play real small-sided games, which is how most coaches recommend kids develop. They're a big, fun gift for active families.",
+      "who": [
+        "Families with young soccer players",
+        "Coaches running small-sided drills",
+        "Kids who need to burn off energy"
+      ],
+      "look_for": [
+        "Goal size that fits their yard",
+        "Stakes so they don't tip in wind",
+        "A carry bag",
+        "A two-pack for real games"
+      ],
+      "season": "Big gift now, ready for spring",
+      "hook": "Game Day in the Backyard",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "team",
+          "kids"
+        ],
+        "size": "big",
+        "level": [
+          "new",
+          "regular"
+        ]
+      }
+    },
+    {
+      "slug": "wilson-nfl-football",
+      "name": "Wilson NFL Football",
+      "category": "team-sports",
+      "keyword": "wilson nfl football",
+      "search": "Wilson NFL Duke official football",
+      "headline": "Wilson NFL Football: The Ball Every Backyard Quarterback Wants",
+      "summary": "Wilson has made the official NFL ball, The Duke, for decades, and its line ranges from the hand-sewn leather official ball to junior sizes made for kids' hands. A real leather football grips and spirals in a way cheap rubber balls don't. It's a classic gift for players and fans alike.",
+      "who": [
+        "Youth and high school football players",
+        "Backyard and tailgate throwers",
+        "NFL fans who want the real thing"
+      ],
+      "look_for": [
+        "Official size for 14 and up, junior or pee wee for kids",
+        "Leather for feel, composite for durability outdoors",
+        "A pump and needle",
+        "A display stand if it's a collector piece"
+      ],
+      "season": "Gift now, perfect for game-day weekends",
+      "hook": "The Real Ball for Backyard QBs",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "team",
+          "kids"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "baseball-hitting-net",
+      "name": "Baseball and Softball Hitting Net",
+      "category": "team-sports",
+      "keyword": "baseball hitting net",
+      "search": "baseball softball practice net with tee",
+      "headline": "Baseball Hitting Net: Batting Practice in the Backyard All Year",
+      "summary": "A portable hitting net lets baseball and softball players take hundreds of swings in the backyard or garage, with no ball chasing. Popular sets from SKLZ and PowerNet set up in minutes and often include a batting tee and strike-zone target for pitching. It's how serious young players get better between practices.",
+      "who": [
+        "Youth baseball and softball players",
+        "High school players working on their swing",
+        "Parents who are tired of shagging balls"
+      ],
+      "look_for": [
+        "A 7x7 foot net size for most players",
+        "A tee and strike-zone target included",
+        "Quick setup and a carry bag",
+        "Durability for real bat speed"
+      ],
+      "season": "Big gift now, ready for spring season",
+      "hook": "Batting Practice in Your Backyard",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "team",
+          "kids"
+        ],
+        "size": "big",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "agility-ladder-set",
+      "name": "Speed and Agility Training Set",
+      "category": "team-sports",
+      "keyword": "agility ladder",
+      "search": "agility ladder speed training set cones",
+      "headline": "Speed and Agility Training Set: The Drills Every Coach Uses",
+      "summary": "Agility ladders, cones and resistance parachutes are standard tools at every level of soccer, football, basketball and lacrosse training. A set lets young athletes run real footwork drills in the backyard or driveway. It's an affordable gift that builds speed for every sport.",
+      "who": [
+        "Youth athletes in any field or court sport",
+        "High school players training in the off-season",
+        "Coaches stocking up for practice"
+      ],
+      "look_for": [
+        "A ladder with adjustable rungs",
+        "Cones and a carry bag in the set",
+        "Stakes for grass",
+        "Drill guides for young players"
+      ],
+      "season": "Gift now, off-season training",
+      "hook": "Faster Feet for Every Sport",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "team",
+          "kids"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "baseball-glove-care-kit",
+      "name": "Baseball Glove Care Kit",
+      "category": "team-sports",
+      "keyword": "baseball glove conditioner",
+      "search": "baseball glove conditioner care kit",
+      "headline": "Baseball Glove Care Kit: Break In and Protect Their Favorite Mitt",
+      "summary": "A good glove can last a decade with care, and a glove kit with conditioner, a mallet or break-in ball and a wrap keeps leather soft and the pocket shaped. It's a thoughtful little gift for any player who gets a new glove or loves their old one. Rawlings and Wilson both make popular kits.",
+      "who": [
+        "Baseball and softball players with a new glove",
+        "Players who want their old glove to last",
+        "Stocking-stuffer shoppers"
+      ],
+      "look_for": [
+        "A leather-safe conditioner",
+        "A break-in ball or mallet",
+        "A glove wrap or band to shape the pocket",
+        "Instructions for new players"
+      ],
+      "season": "Stocking stuffer, ready for spring",
+      "hook": "Keep Their Glove Game-Ready",
+      "board": "Stocking Stuffers for Sports Lovers",
+      "finder": {
+        "for": [
+          "team",
+          "kids"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "trekking-poles",
+      "name": "Collapsible Trekking Poles",
+      "category": "outdoors",
+      "keyword": "trekking poles",
+      "search": "collapsible carbon fiber trekking poles",
+      "headline": "Collapsible Trekking Poles: Save Your Knees on Every Downhill",
+      "summary": "Trekking poles take pressure off knees on descents and add balance on rocky, muddy and snowy trails. Lightweight carbon or aluminum poles fold or collapse to strap onto a pack, and many hikers who try them never go back. Budget pairs perform well for most day hikers.",
+      "who": [
+        "Day hikers and backpackers",
+        "Hikers with knee concerns",
+        "Anyone who hikes in snow or mud"
+      ],
+      "look_for": [
+        "Carbon for lighter weight, aluminum for durability",
+        "Foldable vs. telescoping",
+        "Cork or foam grips",
+        "Snow baskets for winter hiking"
+      ],
+      "season": "Gift now, ready for spring hikes",
+      "hook": "Save Your Knees on the Trail",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "outdoor"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "rechargeable-headlamp",
+      "name": "Rechargeable Headlamp",
+      "category": "outdoors",
+      "keyword": "rechargeable headlamp",
+      "search": "rechargeable headlamp USB C",
+      "headline": "Rechargeable Headlamp: The Hands-Free Light Every Runner and Hiker Needs",
+      "summary": "A headlamp is the most useful light anyone can own, for early runs, campsites, car trouble and power outages. Rechargeable models from Petzl, Black Diamond and BioLite charge over USB, run for hours and weigh just a couple of ounces. It's a stocking stuffer that ends up used all year.",
+      "who": [
+        "Hikers, campers and runners",
+        "Anyone who walks the dog before sunrise",
+        "Every car emergency kit"
+      ],
+      "look_for": [
+        "Brightness of around 300 lumens or more",
+        "USB rechargeable",
+        "A red light mode for night vision",
+        "A comfortable, washable strap"
+      ],
+      "season": "Stocking stuffer, used year-round",
+      "hook": "The Light Everyone Ends Up Using",
+      "board": "Stocking Stuffers for Sports Lovers",
+      "finder": {
+        "for": [
+          "outdoor",
+          "running"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "eno-hammock",
+      "name": "ENO Camping Hammock",
+      "category": "outdoors",
+      "keyword": "camping hammock",
+      "search": "ENO DoubleNest hammock",
+      "headline": "ENO Camping Hammock: The Relaxing Gift for Campers, Students and Beach Days",
+      "summary": "ENO's DoubleNest hammock packs into a pouch the size of a grapefruit and sets up between two trees in minutes. It's a favorite of college students, campers, hikers and tailgaters, and it's sturdy enough for two. Add tree straps if the set doesn't include them.",
+      "who": [
+        "Campers and hikers",
+        "College students and teens",
+        "Anyone who loves a lazy afternoon outside"
+      ],
+      "look_for": [
+        "Single vs. double width",
+        "Tree straps (often sold separately)",
+        "Weight capacity",
+        "A bug net for summer camping"
+      ],
+      "season": "Gift now, ready for spring trips",
+      "hook": "The Best Seat at Every Campsite",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "outdoor",
+          "everyday"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "lifestraw-water-filter",
+      "name": "LifeStraw Personal Water Filter",
+      "category": "outdoors",
+      "keyword": "lifestraw water filter",
+      "search": "LifeStraw personal water filter",
+      "headline": "LifeStraw Personal Water Filter: Clean Drinking Water on Any Trail",
+      "summary": "The LifeStraw lets hikers drink straight from streams and lakes by filtering out bacteria and parasites as they sip. It weighs about two ounces, needs no batteries and lasts for thousands of liters. It's a smart addition to any day pack, emergency kit or travel bag.",
+      "who": [
+        "Hikers and backpackers",
+        "Campers and travelers",
+        "Anyone building an emergency kit"
+      ],
+      "look_for": [
+        "Personal straw vs. bottle version",
+        "What it filters (bacteria and parasites; not viruses)",
+        "Filter life in liters",
+        "A carry strap or case"
+      ],
+      "season": "Stocking stuffer, ready for spring hikes",
+      "hook": "Drink Straight From the Stream",
+      "board": "Stocking Stuffers for Sports Lovers",
+      "finder": {
+        "for": [
+          "outdoor"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "portable-camp-chair",
+      "name": "Portable Camp Chair",
+      "category": "outdoors",
+      "keyword": "portable camping chair",
+      "search": "portable folding camp chair lightweight",
+      "headline": "Portable Camp Chair: The Seat for Campsites, Sidelines and Concerts",
+      "summary": "A good folding camp chair goes everywhere: campsites, kids' soccer games, tailgates and beach days. Ultralight packable chairs fold into a bag the size of a water bottle, while classic quad chairs add cup holders and armrests. It's the gift every sports parent ends up using every weekend.",
+      "who": [
+        "Sports parents at weekend games",
+        "Campers and festival-goers",
+        "Tailgaters and beach-goers"
+      ],
+      "look_for": [
+        "Packable ultralight vs. classic quad style",
+        "Seat height for easy standing",
+        "Weight capacity",
+        "Cup holders and side pockets"
+      ],
+      "season": "Gift now, every weekend of the season",
+      "hook": "The Chair for Every Sideline",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "outdoor",
+          "team",
+          "everyday"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "darn-tough-hiking-socks",
+      "name": "Darn Tough Hiking Socks",
+      "category": "outdoors",
+      "keyword": "merino hiking socks",
+      "search": "Darn Tough merino wool hiking socks",
+      "headline": "Darn Tough Hiking Socks: Merino Socks With a Lifetime Guarantee",
+      "summary": "Darn Tough's merino wool socks are made in Vermont and come with an unconditional lifetime guarantee, so a hole means a free new pair. Merino stays warm when wet, resists odor and cushions long miles. Hikers, skiers and runners call them the best socks they own, which makes them a gift that never misses.",
+      "who": [
+        "Hikers and backpackers",
+        "Skiers and winter walkers",
+        "Anyone whose feet are always cold"
+      ],
+      "look_for": [
+        "Cushion level for their activity",
+        "Height: micro crew for hiking, over-the-calf for ski boots",
+        "Their shoe size for a snug fit",
+        "Men's and women's sizing differences"
+      ],
+      "season": "Stocking stuffer, worn all winter",
+      "hook": "Socks With a Lifetime Guarantee",
+      "board": "Stocking Stuffers for Sports Lovers",
+      "finder": {
+        "for": [
+          "outdoor",
+          "winter",
+          "running"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
     }
   ],
   "guides": [
@@ -827,6 +2988,66 @@
       },
       "board": "Gifts for Active People",
       "intro": "Gym bag, sneakers, water bottle, repeat. These everyday picks fit the person whose calendar is all practices, workouts and weekend games."
+    },
+    {
+      "slug": "gifts-for-runners",
+      "title": "{n} Gifts for Runners They'll Actually Use",
+      "hook": "Gifts runners actually ask for",
+      "filter": {
+        "for": "running"
+      },
+      "board": "Gifts for Active People",
+      "intro": "From a first GPS watch to the socks and gels that make long runs easier, these are the picks runners put on their own wish lists."
+    },
+    {
+      "slug": "gifts-for-golfers",
+      "title": "{n} Gifts for Golfers, From Stocking Stuffers to Splurges",
+      "hook": "Golf gifts they'll use every round",
+      "filter": {
+        "for": "golf"
+      },
+      "board": "Golf Gifts",
+      "intro": "Golfers are famously hard to shop for. These are the practice tools, on-course upgrades and small extras they'll actually use, in season and out."
+    },
+    {
+      "slug": "gifts-for-team-sports-players",
+      "title": "{n} Gifts for Basketball, Soccer, Football and Baseball Players",
+      "hook": "Gifts for the team-sport kid",
+      "filter": {
+        "for": "team"
+      },
+      "board": "Gifts for Active People",
+      "intro": "Balls they'll ask for by name, backyard practice gear and sideline comfort for the parents. Picks for every player on the team."
+    },
+    {
+      "slug": "gifts-for-skiers",
+      "title": "{n} Gifts for Skiers and Cold-Weather Fans",
+      "hook": "Warm gifts for ski season",
+      "filter": {
+        "for": "winter"
+      },
+      "board": "Gifts for Active People",
+      "intro": "Warm hands, warm toes and dry boots. These are the cold-weather picks skiers, snowboarders and bleacher fans thank you for all winter."
+    },
+    {
+      "slug": "gifts-for-active-kids",
+      "title": "{n} Gifts for Active Kids and Teens",
+      "hook": "Gifts that get kids moving",
+      "filter": {
+        "for": "kids"
+      },
+      "board": "Gifts for Active People",
+      "intro": "Screen-free gifts that get kids and teens outside and moving, from backyard goals to the basketball they've been asking for."
+    },
+    {
+      "slug": "gifts-for-hikers-and-campers",
+      "title": "{n} Gifts for Hikers and Campers",
+      "hook": "Trail-tested gifts for hikers",
+      "filter": {
+        "for": "outdoor"
+      },
+      "board": "Gifts for Active People",
+      "intro": "Light, packable and genuinely useful on the trail or at the campsite. Each of these earns its spot in a day pack."
     }
   ],
   "seasons": [
@@ -853,7 +3074,12 @@
           "december",
           "trending"
         ]
-      }
+      },
+      "featured": [
+        "wilson-evolution-basketball",
+        "garmin-forerunner-165",
+        "joola-perseus-paddle"
+      ]
     },
     {
       "key": "newyear",
@@ -877,7 +3103,12 @@
         "season_words": [
           "january"
         ]
-      }
+      },
+      "featured": [
+        "concept2-rowerg",
+        "adjustable-kettlebell",
+        "thick-yoga-mat"
+      ]
     },
     {
       "key": "spring",
