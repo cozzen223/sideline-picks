@@ -314,7 +314,7 @@
         "A multi-pack if you're sharing",
         "Machine-washable fabric"
       ],
-      "season": "Best April–August",
+      "season": "Stocking stuffer now, best April–August",
       "board": "Pickleball Gear & Gifts",
       "finder": {
         "for": [
@@ -590,6 +590,174 @@
       "finder": {
         "for": [
           "winter"
+        ],
+        "size": "small",
+        "level": [
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "mini-massage-gun",
+      "name": "Mini Massage Gun",
+      "category": "gear-and-gifts",
+      "keyword": "mini massage gun",
+      "search": "mini massage gun portable percussion",
+      "headline": "Mini Massage Gun: The Recovery Gift That Fits in a Gym Bag",
+      "summary": "Recovery gear shows up in nearly every fitness gift guide this season, and a mini massage gun is the easiest way in. The compact versions are small enough for a gym bag or carry-on, quiet enough to use while watching TV, and simple for anyone to pick up. It's a gift that works for runners, lifters and weekend players alike.",
+      "who": [
+        "Runners and lifters with sore legs after training",
+        "Weekend players who feel it the next morning",
+        "Anyone who travels and wants recovery on the go"
+      ],
+      "look_for": [
+        "A size and weight that's easy to hold one-handed",
+        "Several speed settings and interchangeable heads",
+        "USB-C charging and a carry case",
+        "A noise level you can live with"
+      ],
+      "season": "Gift season through December 24",
+      "hook": "Recovery That Fits in a Gym Bag",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "gym",
+          "everyday"
+        ],
+        "size": "everyday",
+        "level": [
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "heated-vest",
+      "name": "Rechargeable Heated Vest",
+      "category": "winter-sports",
+      "keyword": "heated vest",
+      "search": "rechargeable heated vest battery",
+      "headline": "Heated Vest: The Sideline Parent's Winter Must-Have",
+      "summary": "Cold-weather game days, early dog walks and winter tee times all go better with a little built-in heat. A rechargeable heated vest layers under a jacket and warms your core at the push of a button. It's a practical gift for anyone who spends winter outside, from sideline parents to winter golfers.",
+      "who": [
+        "Sideline parents at cold games and practices",
+        "Winter walkers, hikers and golfers",
+        "Anyone who's always cold outdoors"
+      ],
+      "look_for": [
+        "Heat zones across the back and chest",
+        "Several heat levels with an easy-to-reach button",
+        "A battery that's included and fits a pocket",
+        "A fitted cut that layers under a coat"
+      ],
+      "season": "December–February",
+      "hook": "Stay Warm on Every Sideline",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "winter",
+          "everyday"
+        ],
+        "size": "big",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "golf-rangefinder",
+      "name": "Golf Rangefinder",
+      "category": "golf",
+      "keyword": "golf rangefinder",
+      "search": "golf rangefinder with slope",
+      "headline": "Golf Rangefinder: The Gift That Takes the Guesswork Out of Every Shot",
+      "summary": "A rangefinder is one of the most-asked-for golf gifts because it makes club choice simpler on every hole. Point it at the flag and get the distance in a second, no guessing from yardage markers. Many models offer a slope mode for practice rounds that can be switched off for tournament play.",
+      "who": [
+        "Golfers who want to stop guessing yardages",
+        "Improving players working on club selection",
+        "The golfer who already has plenty of balls and tees"
+      ],
+      "look_for": [
+        "Flag-lock that confirms when you've hit the pin",
+        "A slope mode you can turn off for competition",
+        "Clear optics and a magnified display",
+        "Compact size with a carry case or magnet mount"
+      ],
+      "season": "Gift season through December 24",
+      "hook": "Know Your Yardage Every Shot",
+      "board": "Golf Gifts",
+      "finder": {
+        "for": [
+          "golf"
+        ],
+        "size": "big",
+        "level": [
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "weighted-jump-rope",
+      "name": "Weighted Jump Rope",
+      "category": "home-fitness",
+      "keyword": "weighted jump rope",
+      "search": "weighted jump rope for fitness",
+      "headline": "Weighted Jump Rope: Big Cardio From the Smallest Piece of Gear",
+      "summary": "Jump ropes are a New Year favorite because they cost little, take no space and turn ten minutes into a real workout. A weighted rope turns more slowly than a speed rope, which makes it easier for beginners to find a rhythm and works the arms and shoulders too. It fits in a drawer and goes anywhere.",
+      "who": [
+        "Anyone starting a New Year fitness routine",
+        "People who want quick cardio at home",
+        "Boxers and HIIT fans"
+      ],
+      "look_for": [
+        "Rope weight suited to the user (lighter for beginners)",
+        "Comfortable, non-slip handles",
+        "Adjustable length for height",
+        "A tangle-free cable or rope"
+      ],
+      "season": "Stocking stuffer now, peak use January",
+      "hook": "10-Minute Cardio, Anywhere",
+      "board": "New Year Fitness",
+      "finder": {
+        "for": [
+          "gym"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular"
+        ]
+      }
+    },
+    {
+      "slug": "pickleball-overgrips",
+      "name": "Pickleball Overgrips",
+      "category": "pickleball",
+      "keyword": "pickleball overgrip",
+      "search": "pickleball paddle overgrip",
+      "headline": "Pickleball Overgrips: The Small Upgrade Every Paddle Needs",
+      "summary": "Overgrips wear out fast for anyone who plays often, which makes a fresh pack one of the most useful stocking stuffers for a pickleball player. A new grip makes an old paddle feel better in the hand and helps with sweaty palms. They come in fun colors, so it's easy to match a player's paddle or style.",
+      "who": [
+        "Players who are on the court every week",
+        "Anyone whose paddle grip feels slick or worn",
+        "Players who like to customize their gear"
+      ],
+      "look_for": [
+        "Tacky or dry feel to suit the player",
+        "Thickness that keeps the grip size comfortable",
+        "A multi-pack for regular replacements",
+        "Colors that match their paddle"
+      ],
+      "season": "Stocking stuffer, December",
+      "hook": "The Stocking Stuffer Players Use",
+      "board": "Stocking Stuffers for Sports Lovers",
+      "finder": {
+        "for": [
+          "pickleball"
         ],
         "size": "small",
         "level": [
