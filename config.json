@@ -10,7 +10,7 @@
   "pinterest_domain_verify": "8f852ad9b1b6bf3d528a88399afac440",
   "newsletter": {
     "enabled": true,
-    "provider": "",
+    "provider": "MailerLite",
     "form_action": ""
   },
   "buffer": {
