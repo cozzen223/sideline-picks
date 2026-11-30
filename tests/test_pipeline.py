@@ -47,6 +47,42 @@ class PipelineTest(unittest.TestCase):
         for q in self.queue:
             self.assertIn("As an Amazon Associate I earn from qualifying purchases.", q["description"])
 
+    def test_same_page_is_pinned_at_least_a_week_apart(self):
+        queue = self.mp.schedule([dict(q) for q in self.queue], today=datetime.date(2026, 11, 29))
+        booked = self.mp.booked()
+        days = {}
+        for q in sorted(queue, key=lambda q: q["scheduled_at"]):
+            d = datetime.date.fromisoformat(q["scheduled_at"][:10])
+            prev = days.get(q["slug"])
+            if prev and self.mp.pin_file(q) not in booked:
+                self.assertGreaterEqual((d - prev).days, self.mp.URL_GAP_DAYS, q["slug"])
+            days[q["slug"]] = d
+
+    def test_pin_copy_fits_pinterest_and_uses_the_keyword(self):
+        for p in self.mp.data["products"]:
+            for v in self.mp.VARIANTS:
+                title, desc = self.mp.variant_copy(p, v)
+                self.assertLessEqual(len(title), 100, title)
+                self.assertLessEqual(len(desc), 500, p["slug"])
+                self.assertTrue(desc.endswith(self.mp.DISC), p["slug"])
+                kw, sec = self.mp.keywords(p)
+                text = (title + " " + desc).lower()
+                self.assertTrue(kw.lower() in text or p["name"].lower() in text, (p["slug"], v))
+                self.assertIn(sec.lower(), text, (p["slug"], v))
+                self.assertTrue(self.mp.alt_text(p, v), (p["slug"], v))
+
+    def test_every_board_has_search_keywords(self):
+        self.assertEqual(set(self.cfg["buffer"]["boards"]) - set(self.mp.BOARD_KEYWORDS), set())
+
+    def test_new_pins_carry_alt_text_and_no_hashtag_stuffing(self):
+        booked = self.mp.booked()
+        for q in self.queue:
+            if self.mp.pin_file(q) in booked:
+                continue
+            self.assertTrue(q.get("alt_text"), q["image_url"])
+            tags = [w for w in q["description"].split() if w.startswith("#")]
+            self.assertEqual(tags, ["#affiliate"], q["image_url"])
+
 
 if __name__ == "__main__":
     unittest.main()

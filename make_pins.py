@@ -113,8 +113,10 @@ FINDER_PIN = {
     "slug": "gift-finder",
     "title": "Stuck on a Sports Gift? Find the Right One in 3 Taps",
     "description": ("Pickleball player, golfer, home-gym fan or a kid who never sits still? Answer 3 quick "
-                    "questions and get gift ideas they'll actually use. #giftideas #sportsgifts #giftsforhim "
-                    "#giftsforher #affiliate · As an Amazon Associate I earn from qualifying purchases."),
+                    "questions and get sports gift ideas they'll actually use, from stocking stuffers to big wow gifts. "
+                    "Save it for your gift list. #affiliate · As an Amazon Associate I earn from qualifying purchases."),
+    "alt_text": "Sideline Picks Gift Finder pin: answer 3 quick questions to find a sports gift for a pickleball "
+                "player, golfer, home-gym fan or active kid.",
     "board": "Gifts for Active People",
     "season": "Gift season through December 24",
 }
@@ -319,10 +321,7 @@ def variant_file(slug, variant):
 
 
 def description(p):
-    tags = " ".join("#" + t for t in p.get("tags", [])) if p.get("tags") else ""
-    text = f"{p['summary'].split('. ')[0]}. {p['who'][0]}? Here's what to look for before you buy."
-    disc = "#affiliate · As an Amazon Associate I earn from qualifying purchases."
-    return " ".join(x for x in [text, tags, disc] if x)[:500]
+    return variant_copy(p, "classic")[1]
 
 
 def render(slugs):
@@ -392,8 +391,9 @@ def write_queue():
         queue.append({
             "slug": name,
             "title": guide_title(g)[:100],
-            "description": (f"{g['intro']} Inside: {names} and more. #giftideas #sportsgifts #giftguide "
-                            "#affiliate · As an Amazon Associate I earn from qualifying purchases.")[:500],
+            "description": fit(f"{g['intro']} Inside: {names} and more.",
+                               f"Save it to your {BOARD_KEYWORDS.get(g.get('board'), ['sports gift ideas'])[0]} board."),
+            "alt_text": f"Numbered gift guide pin: {guide_title(g)}, with {names} and more.",
             "link": f"{base}/guides/{g['slug']}.html?utm_source=pinterest&utm_medium=social",
             "board": g.get("board", "Gifts for Active People"),
             "image_url": f"{base}/pins/{name}.png",
@@ -411,36 +411,135 @@ def write_queue():
                 "slug": p["slug"],
                 "title": title[:100],
                 "description": desc,
+                "alt_text": alt_text(p, v),
                 "link": f"{base}/picks/{p['slug']}.html?utm_source=pinterest&utm_medium=social&utm_content={v}",
                 "board": p["board"],
                 "image_url": f"{base}/pins/{f}",
                 "season": p["season"],
                 "variant": v,
             })
+    keep_booked_copy(queue)
     queue = schedule(queue)
     (PINS / "queue.json").write_text(json.dumps(queue, indent=2, ensure_ascii=False))
     return len(queue)
 
 
 # Posting calendar. Times are the account's local time; Pinterest favours a steady few pins a day.
+URL_GAP_DAYS = 7
 SCHEDULE = {"start": "2026-12-01", "per_day": 4, "times": ["07:30", "12:00", "17:30", "20:30"]}
 DISC = "#affiliate · As an Amazon Associate I earn from qualifying purchases."
 
 
+# Pinterest is a search engine: the keyword goes in the title, the description and the alt text
+# (see PINTEREST.md). Each board has two search phrases that pins on it work into their copy.
+BOARD_KEYWORDS = {
+    "Gifts for Active People": ["fitness gift ideas", "gifts for active people"],
+    "Golf Gifts": ["golf gifts", "gifts for golfers"],
+    "Home Gym Ideas": ["home gym ideas", "home workout equipment"],
+    "New Year Fitness": ["New Year fitness goals", "workout gear for beginners"],
+    "Pickleball Gear & Gifts": ["pickleball gear", "gifts for pickleball players"],
+    "Stocking Stuffers for Sports Lovers": ["stocking stuffers for athletes", "sports stocking stuffers"],
+}
+
+
+def keywords(p):
+    """(primary search phrase, secondary board phrase) for a product."""
+    board = BOARD_KEYWORDS.get(p["board"], ["sports gift ideas"])
+    sec = next((k for k in board if k not in p["keyword"].lower()), board[0])
+    return p["keyword"], sec
+
+
+def first_sentence(p):
+    return p["summary"].split(". ")[0].rstrip(".")
+
+
+def fit(*parts):
+    """Join sentences into a description of at most 500 characters, always ending with the disclosure,
+    dropping later sentences (never the disclosure) when it would run long."""
+    room = 500 - len(DISC) - 1
+    out = ""
+    for x in parts:
+        if x and len(out) + len(x) + 1 <= room:
+            out = f"{out} {x}".strip()
+    return f"{out} {DISC}"
+
+
+def title_fit(main, extra):
+    """Title with an optional ' | extra' keyword tail, kept within Pinterest's 100 characters."""
+    t = f"{main} | {extra}" if extra and len(main) + len(extra) + 3 <= 100 else main
+    return t[:100]
+
+
+def cap(s):
+    return s[0].upper() + s[1:]
+
+
+SMALL = {"a", "an", "and", "for", "of", "the", "to", "in", "on", "with"}
+
+
+def headline_case(s):
+    return " ".join(w if i and w in SMALL else cap(w) for i, w in enumerate(s.split()))
+
+
+def scene_title(p):
+    """'<product name>: <hook>', or the headline when the product has no hook of its own."""
+    return f"{p['name']}: {p['hook']}" if p.get("hook") else p["headline"]
+
+
 def variant_copy(p, v):
+    kw, sec = keywords(p)
+    lead = first_sentence(p) + "."
     if v == "ask":
         who = recipient(p)
         a = "an" if who[0] in "AEIOU" else "a"
-        return (f"Gift Idea for {a} {who}: {p['name']}",
-                f"Shopping for {a} {who.lower()}? {p['summary'].split('. ')[0]}. {p['season']}. {DISC}"[:500])
+        return (title_fit(f"Gift Idea for {a} {who}: {p['name']}", None),
+                fit(f"Shopping for {a} {who.lower()}? {lead}", f"{p['season']}.",
+                    f"Save this for your list of {sec}, and tap for our {kw} checklist."))
     if v == "scene":
-        return (f"{hook(p)}: {p['name']}",
-                f"{p['summary'].split('. ')[0]}. {p['who'][0]}? Here's what to look for before you buy. {DISC}"[:500])
+        return (title_fit(scene_title(p), headline_case(sec)),
+                fit(lead, f"{p['who'][0]}? Tap for our {kw} guide: who it's for and what to look for before you buy.",
+                    f"More {sec} on Sideline Picks."))
     if v == "check":
         lf = p["look_for"]
-        return (f"Before You Buy {p['name']}: What to Check",
-                f"Before you buy: {lf[0].lower()}, {lf[1].lower()} and more. Save this checklist for when you shop. {DISC}"[:500])
-    return p["headline"], description(p)
+        return (title_fit(f"{p['name']} Buying Guide: What to Check", None),
+                fit(f"{cap(kw)} checklist: {low(lf[0])}, {low(lf[1])} and more.",
+                    "Save this checklist for when you shop.", f"Part of our {sec} picks."))
+    return (title_fit(p["headline"], None),
+            fit(lead, f"{p['who'][0]}? Our {kw} guide covers who it's for and what to look for before you buy.",
+                f"Save it for your {sec} board."))
+
+
+def low(s):
+    return s[0].lower() + s[1:]
+
+
+def alt_text(p, v):
+    """Describes what the pin shows, for screen readers and Pinterest's image search."""
+    kw, _ = keywords(p)
+    tail = "" if kw.lower() in p["name"].lower() else f" {cap(kw)}."
+    if v == "scene":
+        return f"Lifestyle photo of the {p['name']} in use, headline \"{hook(p)}\".{tail}"
+    if v == "ask":
+        return f"Pin graphic asking \"Shopping for a {recipient(p).lower()}?\" with an illustration of the {p['name']}.{tail}"
+    if v == "check":
+        return f"Before-you-buy checklist pin for the {p['name']}: {', '.join(low(x) for x in p['look_for'][:3])}."
+    return f"Pin graphic with the headline \"{hook(p)}\" and an illustration of the {p['name']}.{tail}"
+
+
+def keep_booked_copy(queue):
+    """Pins already in Buffer keep the title and text they were scheduled with, so queue.json
+    matches what will actually post. New copy applies to pins scheduled from now on."""
+    done = booked()
+    path = PINS / "queue.json"
+    old = {pin_file(q): q for q in json.loads(path.read_text())} if path.exists() else {}
+    for q in queue:
+        prev = old.get(pin_file(q))
+        if pin_file(q) in done and prev:
+            for k in ("title", "description", "alt_text"):
+                if k in prev:
+                    q[k] = prev[k]
+                else:
+                    q.pop(k, None)
 
 
 def priority(q):
@@ -527,10 +626,27 @@ def schedule(queue, today=None):
         pending.remove(pick)
         order.append(pick)
         last = cat_of.get(pick["slug"], "guide")
+    # Pinterest's advice: pin the same destination URL at least 7 days apart, whatever the design or board.
+    # A slot with no page due again yet stays empty; more products means more pins a day.
+    last_day = {}
+    for q in fixed:
+        last_day[q["slug"]] = max(last_day.get(q["slug"], ""), q["scheduled_at"][:10])
     free = slots(fixed[-1]["scheduled_at"] if fixed else "", today)
-    for q in order:
-        q["scheduled_at"] = next(free)
-    return fixed + order
+    placed = []
+    while order:
+        s = next(free)
+        day = datetime.date.fromisoformat(s[:10])
+        def ready(q):
+            prev = last_day.get(q["slug"])
+            return not prev or (day - datetime.date.fromisoformat(prev)).days >= URL_GAP_DAYS
+        q = next((q for q in order if ready(q)), None)
+        if q is None:
+            continue
+        order.remove(q)
+        q["scheduled_at"] = s
+        last_day[q["slug"]] = s[:10]
+        placed.append(q)
+    return fixed + placed
 
 
 if __name__ == "__main__":

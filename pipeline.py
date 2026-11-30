@@ -127,7 +127,7 @@ def plan(args):
                 "mode": "customScheduled",
                 "dueAt": when,
                 "text": q["description"],
-                "assets": [{"image": {"url": BUF["image_base"] + f + (f"?v={ver}" if ver else ""), "metadata": {"altText": q["title"]}}}],
+                "assets": [{"image": {"url": BUF["image_base"] + f + (f"?v={ver}" if ver else ""), "metadata": {"altText": q.get("alt_text", q["title"])}}}],
                 "metadata": {"pinterest": {"boardServiceId": board, "title": q["title"], "url": q["link"]}},
             },
         })

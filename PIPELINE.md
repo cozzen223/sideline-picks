@@ -18,6 +18,8 @@ and the Buffer connector live. GitHub Actions only checks the build and the live
 Add an entry to `products.json` with the same fields as the others (`slug`, `name`, `category`, `keyword`,
 `search`, `headline`, `summary`, `who`, `look_for`, `season`, `hook`, `board`, `finder`).
 `board` must be one of the Pinterest boards listed under `buffer.boards` in `config.json`.
+Pick `keyword`, `headline` and `hook` the way [PINTEREST.md](PINTEREST.md) describes, since pin titles,
+descriptions and alt text are built from them.
 Then:
 
 ```
