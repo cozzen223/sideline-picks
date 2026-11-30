@@ -2926,6 +2926,142 @@
           "serious"
         ]
       }
+    },
+    {
+      "slug": "pilates-bar-kit",
+      "name": "Pilates Bar Kit",
+      "category": "home-fitness",
+      "keyword": "pilates bar workout",
+      "search": "pilates bar kit with resistance bands",
+      "headline": "Pilates Bar Kit: The At-Home Pilates Trend That Fits Under the Bed",
+      "summary": "Pilates keeps showing up on every fitness trend list for 2026, and a Pilates bar kit is the easiest way to try it at home. It's a light bar with resistance cords that loop under your feet, so you can do rows, presses, squats and core work with smooth tension. The whole kit stores flat, which makes it a great fit for small spaces and New Year routines.",
+      "who": [
+        "Anyone who loves Pilates classes and wants to practice at home",
+        "Beginners easing into strength training",
+        "People with small apartments and no room for a home gym"
+      ],
+      "look_for": [
+        "Resistance cords in more than one strength, or swappable bands",
+        "A bar that comes apart for storage and travel",
+        "Padded foot loops that stay put",
+        "Beginner workout guides or videos to follow"
+      ],
+      "season": "Gift now, peak use January",
+      "hook": "Pilates at Home, No Reformer Needed",
+      "board": "New Year Fitness",
+      "finder": {
+        "for": [
+          "gym",
+          "everyday"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular"
+        ]
+      }
+    },
+    {
+      "slug": "vibration-plate",
+      "name": "Vibration Plate",
+      "category": "home-fitness",
+      "keyword": "vibration plate exercise machine",
+      "search": "vibration plate exercise machine with resistance bands",
+      "headline": "Vibration Plate: The Viral Home Gym Gadget, Explained",
+      "summary": "Vibration plates went viral on social media and now show up on Amazon's fitness best-seller lists. You stand, squat or hold a plank on a platform that vibrates at adjustable speeds, and most come with bands for upper-body moves. It's a fun way to add variety to a home routine, best paired with regular exercise rather than treated as a shortcut.",
+      "who": [
+        "Home gym fans who like trying new gear",
+        "Anyone who wants a low-impact addition to their routine",
+        "People who'd rather work out in the living room than the gym"
+      ],
+      "look_for": [
+        "A weight capacity that fits the user comfortably",
+        "Enough speed levels to start low and build up",
+        "A non-slip platform and a size that fits your space",
+        "A remote and attachable bands for more exercises"
+      ],
+      "season": "Big gift now, peak use January",
+      "hook": "The Viral Home Gym Gadget",
+      "board": "Home Gym Ideas",
+      "finder": {
+        "for": [
+          "gym",
+          "everyday"
+        ],
+        "size": "big",
+        "level": [
+          "new",
+          "regular"
+        ]
+      }
+    },
+    {
+      "slug": "wearable-ankle-weights",
+      "name": "Wearable Ankle and Wrist Weights",
+      "category": "home-fitness",
+      "keyword": "ankle weights for walking",
+      "search": "wearable ankle wrist weights 1 lb pair silicone",
+      "headline": "Wearable Ankle Weights: The Stylish Way to Add a Little Extra to Every Workout",
+      "summary": "Sleek, bracelet-style ankle and wrist weights turned a dusty gym staple into one of the most-gifted fitness accessories of the season. Slip them on for walks, Pilates, barre or yoga to make familiar moves a bit more challenging. They're small, colorful and easy to wrap, which makes them a natural stocking stuffer.",
+      "who": [
+        "Walkers and Pilates or barre fans",
+        "Anyone starting a gentle New Year routine",
+        "Friends who like gear that looks good, too"
+      ],
+      "look_for": [
+        "A light weight per band, usually 1 or 2 pounds, to start",
+        "Soft, sweat-friendly material that doesn't rub",
+        "A secure, adjustable closure that stays in place",
+        "Whether they fit both wrists and ankles"
+      ],
+      "season": "Stocking stuffer, peak use January",
+      "hook": "The Prettiest Stocking Stuffer",
+      "board": "Stocking Stuffers for Sports Lovers",
+      "finder": {
+        "for": [
+          "gym",
+          "everyday"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular"
+        ]
+      }
+    },
+    {
+      "slug": "snowshoes",
+      "name": "Snowshoes",
+      "category": "winter-sports",
+      "keyword": "snowshoes for beginners",
+      "search": "snowshoes for men women with trekking poles and bag",
+      "headline": "Snowshoes: The Easiest Way to Keep Hiking All Winter",
+      "summary": "If you can walk, you can snowshoe, which is why it's one of the easiest winter sports to pick up. Snowshoes spread your weight so you stay on top of deep snow, turning summer trails, golf courses and local parks into winter hikes. Kits that include poles and a carry bag make a complete gift for hikers who don't want to stop when the snow falls.",
+      "who": [
+        "Hikers who want to keep going all winter",
+        "Families looking for a simple snow-day activity",
+        "Runners and walkers who live where it snows"
+      ],
+      "look_for": [
+        "A size rated for the user's weight plus their pack",
+        "Bindings that are easy to work with gloves on",
+        "Crampons under the foot for icy climbs",
+        "Heel lifts if they'll hike hilly terrain"
+      ],
+      "season": "Gift now, used all winter",
+      "hook": "Keep Hiking All Winter",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "winter",
+          "outdoor"
+        ],
+        "size": "big",
+        "level": [
+          "new",
+          "regular"
+        ]
+      }
     }
   ],
   "guides": [

@@ -113,6 +113,10 @@ SCENES = {
     "lifestraw-water-filter": "A hiker kneeling beside a clear mountain stream sipping through a slim blue personal water filter straw, mossy rocks and ferns around.",
     "portable-camp-chair": "A navy folding camp chair on the grass at a youth soccer game sideline, a water bottle in the cup holder, kids playing in the background.",
     "darn-tough-hiking-socks": "A pair of thick wool hiking socks on feet propped up by a cabin woodstove, hiking boots drying nearby, snowy forest through the window.",
+    "pilates-bar-kit": "A woman from behind on a mat in a bright, airy living room doing a standing row with a slim pilates bar and resistance cords looped under her feet, plants and morning light.",
+    "vibration-plate": "A low, wide vibration plate exercise platform on a living room rug, a person from the knees down standing on it in sneakers, a resistance band and water bottle beside it, soft daylight.",
+    "wearable-ankle-weights": "Colorful slim bracelet-style ankle weights on the ankles of someone walking on a sunny sidewalk in white sneakers, cropped at the knees, a matching pair resting on a yoga mat inset nearby.",
+    "snowshoes": "A hiker from behind snowshoeing on a quiet forest trail through fresh deep snow, two poles, pine trees heavy with snow, soft winter sunlight.",
 }
 
 
