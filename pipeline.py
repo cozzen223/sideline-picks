@@ -18,6 +18,13 @@ The full runbook (what Claude does each run, including the git and Buffer steps)
       Notes a created Buffer post in pins/buffer.json, so it is never scheduled twice and keeps
       its slot when the queue is re-planned.
 
+  python3 pipeline.py sync POSTS.json
+      Brings pins/buffer.json in line with Buffer after posts were changed by hand (for example on the
+      "Upcoming pins" review page): POSTS.json holds Buffer's scheduled posts, as list_posts returns
+      them or as a plain list of posts. A post whose image was swapped to another design now books
+      that design, which frees the old one to be scheduled later; a new time is copied over. Posts
+      deleted or moved to drafts stay booked, so a pin Chris skipped is not scheduled again.
+
   python3 pipeline.py live [--wait SECONDS]
       Checks that every product page, guide page and queued pin image answers 200 on the live site
       (site_url in config.json). GitHub runs this after every push to main ("Live site check"),
@@ -144,6 +151,32 @@ def record(args):
     print(f"recorded {f} -> {post_id} at {due_at}")
 
 
+def sync(args):
+    raw = load(Path(args[0]), [])
+    posts = [e.get("node", e) for e in (raw.get("edges", []) if isinstance(raw, dict) else raw)]
+    by_id = {p["id"]: p for p in posts if p.get("id")}
+    booked, changes = load(BOOKED, []), []
+    for b in booked:
+        p = by_id.get(b["post_id"])
+        if not p:
+            continue
+        src = next((a.get("source") or a.get("url") for a in p.get("assets") or [] if a.get("source") or a.get("url")), None)
+        f = src.split("?")[0].rsplit("/", 1)[-1] if src else b["file"]
+        due_at = p.get("dueAt")
+        if due_at:
+            utc = datetime.datetime.fromisoformat(due_at.replace("Z", "+00:00")).astimezone(datetime.timezone.utc)
+            due_at = utc.strftime("%Y-%m-%dT%H:%M:%SZ")
+        if f != b["file"]:
+            changes.append(f"{b['post_id']}: design {b['file']} -> {f}")
+            b["file"] = f
+        if due_at and due_at != b["due_at"]:
+            changes.append(f"{b['post_id']}: time {b['due_at']} -> {due_at}")
+            b["due_at"] = due_at
+    booked.sort(key=lambda b: b["due_at"])
+    BOOKED.write_text(json.dumps(booked, indent=2) + "\n")
+    print(json.dumps({"changed": changes}, indent=2))
+
+
 def live_urls():
     base = cfg["site_url"].rstrip("/")
     d = json.loads((ROOT / "products.json").read_text())
@@ -194,4 +227,4 @@ def status(_):
 
 if __name__ == "__main__":
     cmd, *rest = sys.argv[1:] or ["status"]
-    {"new": new, "plan": plan, "record": record, "live": live, "status": status}[cmd](rest)
+    {"new": new, "plan": plan, "record": record, "sync": sync, "live": live, "status": status}[cmd](rest)

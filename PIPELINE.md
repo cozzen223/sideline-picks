@@ -35,7 +35,10 @@ then merge it to main.
    `python3 pipeline.py new` onward, merge, and continue.
 3. Check that the latest "Live site check" run for main's head commit succeeded (GitHub Actions).
    If it is still running, come back later. If it failed, stop and tell Chris which URLs aren't live.
-4. In Buffer (organization "My organization", channel SidelinePicks), count posts with status `scheduled`.
+4. In Buffer (organization "My organization", channel SidelinePicks), list the posts with status `scheduled`
+   (`list_posts`, sorted by `dueAt`) and save the result to a file. Run `python3 pipeline.py sync <file>`:
+   Chris may have swapped a design, changed a time or skipped a pin on the "Upcoming pins" review page,
+   and this keeps `pins/buffer.json` in line. Then count them.
 5. `python3 pipeline.py plan --scheduled <count>`. It re-plans `pins/queue.json` and prints the posts to
    create, already filled in (channel, board, time with the Eastern offset, text, title, link, image).
 6. For each item, call Buffer `create_post` with its `create_post` arguments exactly, then
@@ -43,6 +46,13 @@ then merge it to main.
    If Buffer refuses one, skip it, keep going, and report it.
 7. Commit `pins/buffer.json` and `pins/queue.json` to main through a PR, so the next run knows what's booked.
 8. Report: what was added, what was scheduled (times in Eastern), and anything skipped.
+
+## Reviewing upcoming pins
+
+Chris reviews what is scheduled on the "Upcoming pins" page (https://claude.ai/artifact/KSCFGwFJpvkDwduP61i6ZR, a claude.ai artifact that reads and edits
+Buffer directly). There Chris can rewrite the title or description, swap to another design of the same
+page, move the time or board, move a pin to drafts, or delete it. Step 4 of each run picks the changes up.
+A design swapped out goes back into the calendar for a later day; a skipped pin is not scheduled again.
 
 ## When pin artwork changes
 
