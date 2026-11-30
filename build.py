@@ -63,6 +63,9 @@ h2{font-size:1.6rem;letter-spacing:-.02em;margin:0 0 20px}
 .t-golf{background:linear-gradient(135deg,#d6f2e3,#9fdcbc)}
 .t-gear-and-gifts{background:linear-gradient(135deg,#e2e8ff,#b9c6ff)}
 .t-winter-sports{background:linear-gradient(135deg,#e3f4ff,#b3e0fb)}
+.t-running{background:linear-gradient(135deg,#fff1c9,#ffd76a)}
+.t-team-sports{background:linear-gradient(135deg,#ffe0e0,#ffb3b3)}
+.t-outdoors{background:linear-gradient(135deg,#e4f1dc,#b8d9a3)}
 .crumbs{font-size:.85rem;color:var(--muted);padding:20px 0 0}
 .crumbs a{text-decoration:none;color:var(--muted)}
 .post{display:grid;grid-template-columns:1fr 320px;gap:40px;padding:24px 0 56px}
@@ -406,7 +409,8 @@ def finder_band(prefix, preset="", text="Shopping for someone else?"):
 
 
 CAT_FOR = {"home-fitness": "gym", "pickleball": "pickleball", "golf": "golf",
-           "gear-and-gifts": "everyday", "winter-sports": "winter"}
+           "gear-and-gifts": "everyday", "winter-sports": "winter", "running": "running",
+           "team-sports": "team", "outdoors": "outdoor"}
 
 
 def finder_tags(p):
@@ -427,7 +431,10 @@ FINDER_QS = [
         ("pickleball", "🏓", "Pickleball player", "Court regulars and newbies"),
         ("golf", "⛳", "Golfer", "On the course or stuck indoors"),
         ("gym", "🏋️", "Home-workout fan", "New Year goals, home gym"),
+        ("running", "🏃", "Runner", "Road miles, trails and race days"),
+        ("team", "🏀", "Team-sport athlete", "Basketball, soccer, football, baseball"),
         ("winter", "❄️", "Skier or cold-weather fan", "Slopes, stands and sidelines"),
+        ("outdoor", "🥾", "Hiker or camper", "Trails, campsites and road trips"),
         ("kids", "🛼", "Active kid or teen", "Growing fast, always moving"),
         ("everyday", "👟", "Just always on the go", "Gym bag, sneakers, water bottle"),
     ]),
@@ -638,6 +645,7 @@ def list_page():
 
 
 GUIDES = data.get("guides", [])
+GUIDE_MAX = 20  # a guide lists at most this many picks
 
 
 def guide_items(g):
@@ -648,7 +656,21 @@ def guide_items(g):
         ok = all((v in t[k]) if isinstance(t[k], list) else (t[k] == v) for k, v in g["filter"].items())
         if ok:
             out.append(p)
-    return out
+    if "for" in g["filter"]:  # picks made for that person first, crossover picks after
+        out.sort(key=lambda p: finder_tags(p)["for"][0] != g["filter"]["for"])
+        return out[:GUIDE_MAX]
+    if len(out) <= GUIDE_MAX:
+        return out
+    # Long lists: take picks round-robin across sports, so the guide stays a readable mix.
+    by_cat = {}
+    for p in out:
+        by_cat.setdefault(p["category"], []).append(p)
+    mixed = []
+    while len(mixed) < GUIDE_MAX:
+        for c in list(by_cat):
+            if by_cat[c] and len(mixed) < GUIDE_MAX:
+                mixed.append(by_cat[c].pop(0))
+    return mixed
 
 
 def guide_title(g):
@@ -737,7 +759,8 @@ def season_heroes():
     now = season_for(datetime.date.today())
     out = ""
     for s in SEASONS:
-        picks = [p for p in reversed(products) if boosted(p, s) and thumb(p["slug"])][:3]
+        feat = [p for f in s.get("featured", []) for p in products if p["slug"] == f and thumb(f)]
+        picks = (feat + [p for p in reversed(products) if boosted(p, s) and thumb(p["slug"]) and p not in feat])[:3]
         stack = "".join(f'<a href="picks/{p["slug"]}.html" tabindex="-1"><img src="{thumb(p["slug"])}" width="500" height="750" alt="" decoding="async"></a>'
                         for p in picks)
         count = (f'<div class="sh-count" data-countdown="{s["countdown"]}" hidden><b>–</b><span>days until<br>Christmas</span></div>'
@@ -872,7 +895,7 @@ def build():
 <h1>About {e(cfg['site_name'])}</h1>
 <p>{e(cfg['site_name'])} is a sports gear and gift guide. We track what athletes, gym-goers and sports fans are searching for – on Pinterest, Google and Amazon – and turn it into simple, practical recommendations.</p>
 <h2>What we cover</h2>
-<p>Home fitness, pickleball, golf, winter sports and everyday active-lifestyle gear. Each pick explains who it's for, what to look for before you buy and when it makes the most sense to shop.</p>
+<p>Home fitness, pickleball, golf, running, team sports, winter sports, the outdoors and everyday active-lifestyle gear. Each pick explains who it's for, what to look for before you buy and when it makes the most sense to shop.</p>
 <h2>How we make money</h2>
 <p>Some links on this site are affiliate links. {DISCLOSURE} That commission comes at no extra cost to you and helps keep the site running. It never changes which products we choose to feature. See our <a href="disclosure.html">affiliate disclosure</a> for details.</p>
 <h2>Follow along</h2>

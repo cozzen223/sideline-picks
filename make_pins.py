@@ -41,6 +41,9 @@ PATTERN = {
     "winter-sports": "radial-gradient(rgba(255,255,255,.14) 3px,transparent 4px) 0 0/90px 110px,"
                      "radial-gradient(rgba(255,255,255,.09) 2px,transparent 3px) 45px 55px/90px 110px",
     "gear-and-gifts": "repeating-linear-gradient(45deg,rgba(255,106,43,.06) 0 22px,transparent 22px 64px)",
+    "running": "repeating-linear-gradient(90deg,rgba(255,255,255,.06) 0 6px,transparent 6px 120px)",
+    "team-sports": "repeating-linear-gradient(0deg,rgba(255,255,255,.06) 0 4px,transparent 4px 150px)",
+    "outdoors": "repeating-linear-gradient(160deg,rgba(201,242,92,.05) 0 40px,transparent 40px 110px)",
 }
 
 
@@ -54,6 +57,9 @@ ICONS = {
     "golf": '<rect x="150" y="40" width="14" height="300" rx="7"/><path d="M164 46 L300 92 L164 138 Z" fill="#ff6a2b"/><ellipse cx="160" cy="345" rx="140" ry="22" opacity=".35"/><circle cx="265" cy="305" r="34" fill="#ffffff"/>',
     "gear-and-gifts": '<rect x="70" y="150" width="260" height="190" rx="14"/><rect x="50" y="110" width="300" height="60" rx="12"/><rect x="183" y="110" width="34" height="230" fill="#ff6a2b"/><path d="M200 110 C150 40 90 70 130 110 Z M200 110 C250 40 310 70 270 110 Z" fill="#ff6a2b"/>',
     "winter-sports": '<g stroke="#c9f25c" stroke-width="22" stroke-linecap="round" fill="none"><line x1="200" y1="40" x2="200" y2="360"/><line x1="61" y1="120" x2="339" y2="280"/><line x1="61" y1="280" x2="339" y2="120"/><path d="M160 70 L200 105 L240 70 M160 330 L200 295 L240 330"/></g>',
+    "running": '<path d="M60 250 C60 200 110 190 150 170 L220 120 C240 110 255 125 250 150 L245 200 C300 205 340 225 345 260 L345 290 L60 290 Z"/><rect x="60" y="295" width="285" height="30" rx="12" fill="#ff6a2b"/><g stroke="#13233d" stroke-width="10" stroke-linecap="round"><line x1="170" y1="190" x2="200" y2="215"/><line x1="195" y1="170" x2="225" y2="195"/></g>',
+    "team-sports": '<circle cx="200" cy="200" r="150"/><g stroke="#13233d" stroke-width="12" fill="none"><line x1="50" y1="200" x2="350" y2="200"/><line x1="200" y1="50" x2="200" y2="350"/><path d="M95 95 C150 150 150 250 95 305"/><path d="M305 95 C250 150 250 250 305 305"/></g><circle cx="320" cy="320" r="40" fill="#ff6a2b"/>',
+    "outdoors": '<path d="M30 340 L150 120 L210 220 L260 150 L370 340 Z"/><path d="M150 120 L120 175 L150 160 L180 175 Z" fill="#ffffff"/><circle cx="310" cy="90" r="38" fill="#ff6a2b"/>',
 }
 
 
@@ -112,11 +118,11 @@ li:before{{content:"";position:absolute;left:0;top:17px;width:24px;height:10px;b
 FINDER_PIN = {
     "slug": "gift-finder",
     "title": "Stuck on a Sports Gift? Find the Right One in 3 Taps",
-    "description": ("Pickleball player, golfer, home-gym fan or a kid who never sits still? Answer 3 quick "
+    "description": ("Pickleball player, golfer, runner, skier, home-gym fan or a kid who never sits still? Answer 3 quick "
                     "questions and get sports gift ideas they'll actually use, from stocking stuffers to big wow gifts. "
                     "Save it for your gift list. #affiliate · As an Amazon Associate I earn from qualifying purchases."),
     "alt_text": "Sideline Picks Gift Finder pin: answer 3 quick questions to find a sports gift for a pickleball "
-                "player, golfer, home-gym fan or active kid.",
+                "player, golfer, runner, skier, home-gym fan or active kid.",
     "board": "Gifts for Active People",
     "season": "Gift season through December 24",
 }
@@ -142,8 +148,8 @@ def finder_page():
 h1{{font-family:Anton;font-weight:400;font-size:150px;line-height:.98;margin:70px 0 0;text-transform:uppercase;transform:skewX(-8deg);transform-origin:left bottom}}
 h1 span{{color:#c9f25c}}
 .chips{{display:flex;justify-content:space-between;margin:90px 0 90px}}
-.chip{{width:150px;height:150px;border-radius:50%;background:#1f3a63;display:flex;align-items:center;justify-content:center}}
-.chip svg{{width:104px;height:104px;fill:#c9f25c}}
+.chip{{width:100px;height:100px;flex:none;border-radius:50%;background:#1f3a63;display:flex;align-items:center;justify-content:center}}
+.chip svg{{width:70px;height:70px;fill:#c9f25c}}
 .chip:has(.photo){{border:6px solid #c9f25c}}
 {PHOTO_CSS}
 ol{{list-style:none;padding:0;margin:0;flex:1;font-size:52px;font-weight:700;display:flex;flex-direction:column;justify-content:center}}
@@ -209,7 +215,8 @@ def guide_pins():
 
 
 RECIPIENT = {"pickleball": "Pickleball Player", "golf": "Golfer", "gym": "Home-Gym Fan",
-             "winter": "Skier", "kids": "Active Kid", "everyday": "Gym Regular"}
+             "winter": "Skier", "kids": "Active Kid", "everyday": "Gym Regular", "running": "Runner",
+             "team": "Team-Sport Athlete", "outdoor": "Hiker"}
 BASE_CSS = """@font-face{{font-family:Anton;src:url(file://{fd}/anton/Anton-Regular.ttf)}}
 @font-face{{font-family:DMSans;src:url("file://{fd}/dmsans/DMSans[opsz,wght].ttf");font-weight:100 1000}}
 *{{box-sizing:border-box}}body{{margin:0}}

@@ -1,6 +1,6 @@
 # Sideline Picks: setup guide
 
-This folder holds a complete static website: a home page, 5 category pages, 17 product pages, and the About, Affiliate disclosure, Privacy and Contact pages. No coding or hosting account is needed to put it online.
+This folder holds a complete static website: a home page, 8 category pages, 84 product pages, 12 gift guides, and the About, Affiliate disclosure, Privacy and Contact pages. No coding or hosting account is needed to put it online.
 
 ## 1. Put the site online (about 5 minutes, free)
 
