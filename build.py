@@ -301,6 +301,7 @@ def layout(title, body, prefix, description="", image="", path=""):
 {f'<meta property="og:url" content="{e(base)}/{e(path)}">' if base else ''}
 <meta property="og:image" content="{og_image}">
 <meta name="twitter:card" content="summary_large_image">
+{f'<meta name="p:domain_verify" content="{e(cfg["pinterest_domain_verify"])}">' if cfg.get("pinterest_domain_verify") else ''}
 </head>
 <body>
 <div class="disclosure-bar">{DISCLOSURE} Links on this site may earn us a commission at no extra cost to you.</div>
