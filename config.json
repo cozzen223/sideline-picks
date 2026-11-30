@@ -8,6 +8,11 @@
   "updated": "November 29, 2026",
   "pinterest_url": "https://www.pinterest.com/SidelinePicks/",
   "pinterest_domain_verify": "8f852ad9b1b6bf3d528a88399afac440",
+  "newsletter": {
+    "enabled": true,
+    "provider": "MailerLite",
+    "form_action": ""
+  },
   "buffer": {
     "organization_id": "6b0c8ebabfd455a7fc40a019",
     "channel_id": "6b0c8f058541f09ecbea113f",

@@ -113,6 +113,31 @@ class BuildTest(unittest.TestCase):
         for c in self.data["categories"]:
             self.assertIn(f"/category/{c['slug']}.html</loc>", sitemap)
 
+    def test_newsletter_signup(self):
+        if not self.cfg.get("newsletter", {}).get("enabled", True):
+            self.skipTest("newsletter turned off in config.json")
+        for name in ["subscribe.html", "thanks.html"]:
+            self.assertTrue((self.out / name).is_file(), f"missing {name}")
+        pages = ["index.html", "subscribe.html", f"picks/{self.data['products'][0]['slug']}.html"]
+        for name in pages:
+            with self.subTest(page=name):
+                html = (self.out / name).read_text(encoding="utf-8")
+                self.assertIn('name="newsletter"', html)
+                self.assertIn('type="email" name="email" required', html)
+                if not self.cfg.get("newsletter", {}).get("form_action"):
+                    self.assertIn('data-netlify="true"', html)
+                    self.assertIn('name="form-name" value="newsletter"', html)
+        self.assertIn('content="noindex"', (self.out / "thanks.html").read_text(encoding="utf-8"))
+        self.assertIn("Email newsletter", (self.out / "privacy.html").read_text(encoding="utf-8"))
+
+    def test_emails_link_to_site_not_amazon(self):
+        # Amazon's Associates rules forbid affiliate links in emails, so drafts link to site pages.
+        for f in sorted((ROOT / "email").rglob("*.md")):
+            with self.subTest(email=f.name):
+                text = f.read_text(encoding="utf-8").lower()
+                for bad in ("amazon.com", "amzn.to", "tag=sidelinepicks"):
+                    self.assertNotIn(bad, text)
+
 
 if __name__ == "__main__":
     unittest.main()

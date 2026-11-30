@@ -94,6 +94,23 @@ footer.site .disc{margin-top:14px;color:#8d9ab0}
 .finder-band strong{font-size:1.15rem;display:block}
 .finder-band span{color:#cdd6e4;font-size:.95rem}
 .finder-band .btn{margin:0}
+.signup{background:linear-gradient(135deg,var(--navy),#1f3a63);color:#fff;border-radius:18px;padding:26px 24px;margin:8px 0 0;display:grid;gap:16px}
+@media(min-width:820px){.signup{grid-template-columns:1.1fr 1fr;align-items:center;padding:30px 32px}}
+.signup .kicker{display:inline-block;background:var(--lime);color:var(--navy);font-weight:700;font-size:.74rem;padding:3px 9px;border-radius:99px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
+.signup h2{margin:0 0 6px;font-size:1.35rem;color:#fff}
+.signup p{margin:0;color:#cdd6e4;font-size:.95rem}
+.signup form{display:grid;gap:10px}
+.signup .row{display:flex;gap:8px;flex-wrap:wrap}
+.signup input[type=email],.signup select{flex:1 1 220px;min-width:0;font:inherit;padding:12px 14px;border-radius:10px;border:2px solid transparent;background:#fff;color:var(--ink)}
+.signup input[type=email]:focus,.signup select:focus{outline:none;border-color:var(--lime)}
+.signup button{font:inherit;font-weight:700;border:0;cursor:pointer;background:var(--lime);color:var(--navy);padding:12px 18px;border-radius:10px;flex:0 0 auto}
+.signup button:hover{filter:brightness(.95)}
+.signup .fine{font-size:.8rem;color:#aab6c8}
+.signup .fine a{color:#d7deea}
+.signup button{min-height:46px}
+@media(max-width:599px){.signup button{flex:1 1 100%}}
+.signup .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.signup-page{max-width:820px;padding:40px 0 64px}
 .gf{background:linear-gradient(160deg,var(--navy),#1f3a63 70%);color:#fff;min-height:calc(100vh - 120px);padding:34px 0 56px}
 .gf .wrap{max-width:820px}
 .gf-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}
@@ -317,7 +334,7 @@ def layout(title, body, prefix, description="", image="", path=""):
 {body}
 </main>
 <footer class="site"><div class="wrap">
-<div><a href="{prefix}about.html">About</a><a href="{prefix}disclosure.html">Affiliate disclosure</a><a href="{prefix}privacy.html">Privacy policy</a><a href="{prefix}contact.html">Contact</a>{f'<a href="{e(cfg["pinterest_url"])}" target="_blank" rel="noopener">Pinterest</a>' if cfg.get("pinterest_url") else ''}</div>
+<div><a href="{prefix}about.html">About</a><a href="{prefix}disclosure.html">Affiliate disclosure</a><a href="{prefix}privacy.html">Privacy policy</a><a href="{prefix}contact.html">Contact</a>{f'<a href="{prefix}subscribe.html">Email sign-up</a>' if NEWS.get("enabled", True) else ''}{f'<a href="{e(cfg["pinterest_url"])}" target="_blank" rel="noopener">Pinterest</a>' if cfg.get("pinterest_url") else ''}</div>
 <div class="disc">&copy; {year} {e(cfg['site_name'])}. {DISCLOSURE} Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.</div>
 </div></footer>
 <script src="{prefix}site.js" defer></script>
@@ -637,6 +654,32 @@ def list_page():
 """
 
 
+NEWS = cfg.get("newsletter", {})
+INTERESTS = [("", "Who do you shop for? (optional)"), ("myself", "Myself"), ("partner", "A partner"),
+             ("parent", "A parent"), ("kid-teen", "A kid or teen"), ("friend-coworker", "A friend or coworker")]
+
+
+def signup_band(prefix, source, heading="", blurb=""):
+    """Email signup. Posts to Netlify Forms (form name "newsletter") unless config.json sets
+    newsletter.form_action to an email provider's form endpoint."""
+    if not NEWS.get("enabled", True):
+        return ""
+    heading = heading or NEWS.get("heading", "Get the best sports gift picks by email")
+    blurb = blurb or NEWS.get("blurb", "A short email about twice a month with a few picks worth saving, who they suit and when to buy. No spam.")
+    action = NEWS.get("form_action") or f"{prefix}thanks.html"
+    netlify = "" if NEWS.get("form_action") else ' data-netlify="true" netlify-honeypot="bot-field"'
+    opts = "".join(f'<option value="{v}">{e(t)}</option>' for v, t in INTERESTS)
+    return f"""<div class="signup" id="signup"><div><span class="kicker">Free email</span><h2>{e(heading)}</h2><p>{e(blurb)}</p></div>
+<form name="newsletter" method="POST" action="{e(action)}"{netlify}>
+<input type="hidden" name="form-name" value="newsletter"><input type="hidden" name="source" value="{e(source)}">
+<p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+<div class="row"><label class="hp" for="nl-email-{e(source)}">Email address</label>
+<input id="nl-email-{e(source)}" type="email" name="email" required placeholder="you@example.com" autocomplete="email"><button type="submit">Sign me up</button></div>
+<div class="row"><select name="shopping_for" aria-label="Who do you shop for?">{opts}</select></div>
+<span class="fine">Unsubscribe any time. We never sell your address. See our <a href="{prefix}privacy.html">privacy policy</a>.</span>
+</form></div>"""
+
+
 GUIDES = data.get("guides", [])
 
 
@@ -707,6 +750,7 @@ def guide_page(g):
 <nav class="gi-jump" aria-label="In this guide">{jump}</nav>
 <ol class="gi-list">{entries}</ol>
 <section style="padding:8px 0 0">{finder_band(prefix, '', 'Still not sure?')}</section>
+<section style="padding:20px 0 0">{signup_band(prefix, 'guide-' + g['slug'])}</section>
 <section style="padding-bottom:56px"><h2>More gift guides</h2>{guides_row(prefix, g['slug'])}</section>
 </div>
 """
@@ -796,6 +840,7 @@ def build():
 <section style="padding-top:0"><div class="wrap"><h2>Browse by sport</h2><div class="grid">{catcards}</div></div></section>
 <section style="padding-top:0" id="latest"><div class="wrap"><div class="board-head"><h2>The board</h2><p>Every pick, Pinterest-style. Tap <b>Save</b> to pin it for later, or jump straight to Amazon.</p></div>{board(list(reversed(products)), '')}</div></section>
 <script>{SEASON_JS}</script>
+<section style="padding-top:0"><div class="wrap">{signup_band('', 'home')}</div></section>
 <section style="padding-top:0"><div class="wrap"><div class="callout"><strong>How we pick:</strong> we start with what people are searching for right now, look at what's popular and well-reviewed, and explain who each item is for and what to check before you buy. Prices and availability change often, so always confirm the details on Amazon.</div></div></section>
 """
     write("index.html", layout(f"{cfg['site_name']} – {cfg['tagline']}", home, "", path=""))
@@ -849,6 +894,7 @@ def build():
 </div>
 <section style="padding-top:0">{finder_band('../', finder_tags(p)['for'][0], 'Not quite right for them?')}</section>
 <section style="padding-top:0"><h2>More picks</h2>{board(related, '../', finder=False)}</section>
+<section style="padding-top:0">{signup_band('../', 'pick-' + p['slug'])}</section>
 </div>
 """
         write(f"picks/{p['slug']}.html", layout(f"{p['headline']} – {cfg['site_name']}", body, "../", p["summary"][:155],
@@ -865,6 +911,26 @@ def build():
                                      finder_page(), "", "Answer 3 quick questions and get matched with sports gifts they'll actually use.",
                                      pin_image_url("gift-finder"), "gift-finder.html"))
 
+    if NEWS.get("enabled", True):
+        sub = f"""
+<div class="wrap signup-page">
+<h1>Sports gift picks, by email</h1>
+<p>Each email is short: three or four picks around one idea (stocking stuffers, gifts for the golfer, a home gym on a budget), who each one suits, and what to check before you buy. About twice a month, more often in the weeks before the holidays.</p>
+{signup_band('', 'subscribe-page')}
+<p style="margin-top:20px;color:var(--muted);font-size:.9rem">Every product in our emails links to its page on this site, where you'll find the details and the link to Amazon. {DISCLOSURE}</p>
+</div>"""
+        write("subscribe.html", layout(f"Get sports gift picks by email – {cfg['site_name']}", sub, "",
+                                       "Short emails with a few sports gift picks worth saving, about twice a month.", path="subscribe.html"))
+        thanks = f"""
+<div class="wrap page">
+<h1>You're on the list</h1>
+<p>Thanks for signing up. The first email will be in your inbox soon. If you don't see it, check your Promotions or Spam folder and move it to your inbox so the next ones arrive.</p>
+<div class="cta-row"><a class="btn" href="gift-finder.html">Try the 3-tap Gift Finder &rarr;</a><a class="btn btn-ghost-dark" href="index.html#latest">Browse every pick</a></div>
+</div>"""
+        write("thanks.html", layout(f"Thanks for signing up – {cfg['site_name']}", thanks, ""))
+        (OUT / "thanks.html").write_text((OUT / "thanks.html").read_text().replace(
+            '<meta charset="utf-8">\n', '<meta charset="utf-8">\n<meta name="robots" content="noindex">\n', 1))
+
     # Static pages
     email = e(cfg["contact_email"])
     pages = {
@@ -876,7 +942,7 @@ def build():
 <h2>How we make money</h2>
 <p>Some links on this site are affiliate links. {DISCLOSURE} That commission comes at no extra cost to you and helps keep the site running. It never changes which products we choose to feature. See our <a href="disclosure.html">affiliate disclosure</a> for details.</p>
 <h2>Follow along</h2>
-<p>We share new picks on Pinterest regularly{f' – <a href="{e(cfg["pinterest_url"])}" target="_blank" rel="noopener">follow us there</a>' if cfg.get('pinterest_url') else ''}. Questions or suggestions? <a href="contact.html">Get in touch</a>.</p>
+<p>We share new picks on Pinterest regularly{f' – <a href="{e(cfg["pinterest_url"])}" target="_blank" rel="noopener">follow us there</a>' if cfg.get('pinterest_url') else ''}, and send a short email with a few picks about twice a month (<a href="subscribe.html">sign up here</a>). Questions or suggestions? <a href="contact.html">Get in touch</a>.</p>
 """),
         "disclosure.html": ("Affiliate disclosure", f"""
 <h1>Affiliate disclosure</h1>
@@ -890,7 +956,11 @@ def build():
 <h1>Privacy policy</h1>
 <p>Last updated: {e(cfg['updated'])}</p>
 <h2>Information we collect</h2>
-<p>This site does not ask you to create an account or submit personal information. Our web host may automatically log basic technical information, such as your IP address, browser type and the pages you visit, to keep the site running securely.</p>
+<p>You don't need an account to use this site. Our web host may automatically log basic technical information, such as your IP address, browser type and the pages you visit, to keep the site running securely.</p>
+<h2>Email newsletter</h2>
+<p>If you sign up for our email list, we collect your email address, the page you signed up from and, if you choose to tell us, who you usually shop for. We use this only to send you our sports gift emails and to choose which picks to feature. Sign-ups are received through our web host's form service{f" and kept with our email service provider, {e(NEWS['provider'])}," if NEWS.get('provider') else " and our email service provider"}, which stores your address and may record whether an email was opened or a link was clicked so we can tell which picks are useful.</p>
+<p>We never sell or rent your email address. Every email includes an unsubscribe link, and you can also ask us to remove your address at any time by emailing <a href="mailto:{email}">{email}</a>. When you unsubscribe, we stop emailing you and delete your address from our list on request.</p>
+<p>Our emails link to pages on this site. Those pages contain Amazon affiliate links, described below.</p>
 <h2>Cookies and third-party links</h2>
 <p>This site contains links to Amazon.com. When you click one, Amazon may set cookies in your browser to track referrals so that we can receive a commission on qualifying purchases. Amazon's use of that information is covered by Amazon's own privacy notice. We are not responsible for the privacy practices of sites we link to.</p>
 <h2>Analytics</h2>
@@ -912,6 +982,8 @@ def build():
     base = cfg.get("site_url", "").rstrip("/")
     if base:
         urls = ["index.html", "gift-finder.html", "about.html", "disclosure.html", "privacy.html", "contact.html"]
+        if NEWS.get("enabled", True):
+            urls.append("subscribe.html")
         urls += [f"category/{c['slug']}.html" for c in data["categories"]]
         urls += [f"picks/{p['slug']}.html" for p in products]
         urls += [f"guides/{g['slug']}.html" for g in GUIDES if len(guide_items(g)) >= 3]
