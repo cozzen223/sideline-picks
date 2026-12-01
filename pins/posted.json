@@ -126,5 +126,45 @@
     "buffer_post_id": "6b0d6b07ee103a6c6f70dc9d",
     "status": "draft",
     "suggested_time_et": "2026-12-01T17:30"
+  },
+  {
+    "slug": "mini-stepper",
+    "date": "2026-12-01",
+    "board": "New Year Fitness",
+    "buffer_post_id": "6b0ebbe194f1326fb5a13a63",
+    "status": "draft",
+    "suggested_time_et": "2026-12-01T20:30"
+  },
+  {
+    "slug": "inflatable-snow-tube",
+    "date": "2026-12-01",
+    "board": "Gifts for Active People",
+    "buffer_post_id": "6b0ebbf37448b6dc98d3b9e9",
+    "status": "draft",
+    "suggested_time_et": "2026-12-02T19:00"
+  },
+  {
+    "slug": "grip-strengthener",
+    "date": "2026-12-01",
+    "board": "Stocking Stuffers for Sports Lovers",
+    "buffer_post_id": "6b0ebbf360a475d574d03570",
+    "status": "draft",
+    "suggested_time_et": "2026-12-02T21:00"
+  },
+  {
+    "slug": "massage-ball-set",
+    "date": "2026-12-01",
+    "board": "Stocking Stuffers for Sports Lovers",
+    "buffer_post_id": "6b0ebbf42379d3e619cb790e",
+    "status": "draft",
+    "suggested_time_et": "2026-12-05T19:00"
+  },
+  {
+    "slug": "garmin-approach-r10",
+    "date": "2026-12-01",
+    "board": "Golf Gifts",
+    "buffer_post_id": "6b0ebbf494f1326fb5a14333",
+    "status": "draft",
+    "suggested_time_et": "2026-12-06T19:00"
   }
 ]
