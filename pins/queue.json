@@ -129,7 +129,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/guide-gifts-for-beginners.png",
     "season": "Gift season through December 24",
     "variant": "classic",
-    "scheduled_at": "2026-12-03T17:30"
+    "scheduled_at": "2026-12-03T17:30",
+    "buffer_post_id": "6b0e0b97d7825bcd3c68791b"
   },
   {
     "slug": "pilates-bar-kit",
@@ -141,7 +142,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/pilates-bar-kit.png",
     "season": "Gift now, peak use January",
     "variant": "classic",
-    "scheduled_at": "2026-12-03T20:30"
+    "scheduled_at": "2026-12-03T20:30",
+    "buffer_post_id": "6b0e0b972a8bcb254016acc9"
   },
   {
     "slug": "guide-gifts-for-people-on-the-go",
@@ -153,7 +155,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/guide-gifts-for-people-on-the-go.png",
     "season": "Gift season through December 24",
     "variant": "classic",
-    "scheduled_at": "2026-12-04T07:30"
+    "scheduled_at": "2026-12-04T07:30",
+    "buffer_post_id": "6b0e0b9828d82d57f69f1de6"
   },
   {
     "slug": "vibration-plate",
@@ -165,7 +168,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/vibration-plate.png",
     "season": "Big gift now, peak use January",
     "variant": "classic",
-    "scheduled_at": "2026-12-04T12:00"
+    "scheduled_at": "2026-12-04T12:00",
+    "buffer_post_id": "6b0e0b9928d82d57f69f1e10"
   },
   {
     "slug": "guide-gifts-for-runners",
@@ -177,7 +181,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/guide-gifts-for-runners.png",
     "season": "Gift season through December 24",
     "variant": "classic",
-    "scheduled_at": "2026-12-04T17:30"
+    "scheduled_at": "2026-12-04T17:30",
+    "buffer_post_id": "6b0e0b992a8bcb254016ad2b"
   },
   {
     "slug": "wearable-ankle-weights",
