@@ -3062,6 +3062,146 @@
           "regular"
         ]
       }
+    },
+    {
+      "slug": "mini-stepper",
+      "name": "Mini Stepper",
+      "category": "home-fitness",
+      "keyword": "mini stepper workout",
+      "search": "mini stepper for exercise at home with resistance bands",
+      "headline": "Mini Stepper: The Small-Space Cardio Machine That Went Viral",
+      "summary": "Mini steppers took off on TikTok as a low-key way to sneak in steps while watching TV or taking a call. The compact pedals give a stair-climbing motion without a full-size machine, and many come with resistance bands for arm work at the same time. It slides under a couch or desk when you're done, which makes it an easy New Year gift for apartments and small homes.",
+      "who": [
+        "Anyone chasing a daily step goal at home",
+        "Apartment dwellers with no room for a treadmill",
+        "Friends who like to move while they watch TV"
+      ],
+      "look_for": [
+        "A weight capacity that comfortably fits the user",
+        "Adjustable resistance or step height",
+        "Non-slip pedals and a stable base",
+        "Whether resistance bands are included"
+      ],
+      "season": "Gift now, peak use January",
+      "hook": "Get Your Steps In on the Couch",
+      "board": "New Year Fitness",
+      "finder": {
+        "for": [
+          "gym",
+          "everyday"
+        ],
+        "size": "everyday",
+        "level": [
+          "new",
+          "regular"
+        ]
+      }
+    },
+    {
+      "slug": "inflatable-snow-tube",
+      "name": "Inflatable Snow Tube",
+      "category": "winter-sports",
+      "keyword": "snow tube for adults",
+      "search": "inflatable snow tube heavy duty sled for adults and kids",
+      "headline": "Inflatable Snow Tube: The Snow-Day Gift the Whole Family Fights Over",
+      "summary": "A big inflatable snow tube is the easiest way to turn the first good snowfall into an afternoon outside. Tubes glide well on packed snow, have handles to hang on to, and deflate to store flat in a closet until the next storm. Larger sizes fit adults too, so it's a gift for the whole household rather than just the kids.",
+      "who": [
+        "Families who live where it snows",
+        "Kids and grown-ups who still love sledding hills",
+        "Anyone heading to a cabin or ski trip this winter"
+      ],
+      "look_for": [
+        "A thick, cold-resistant bottom that won't crack",
+        "Sturdy handles on both sides",
+        "A diameter sized for the oldest rider",
+        "A valve that inflates quickly with a pump"
+      ],
+      "season": "Gift now, used all winter",
+      "hook": "The Best Snow-Day Gift",
+      "board": "Gifts for Active People",
+      "finder": {
+        "for": [
+          "winter",
+          "kids",
+          "outdoor"
+        ],
+        "size": "big",
+        "level": [
+          "new",
+          "regular"
+        ]
+      }
+    },
+    {
+      "slug": "grip-strengthener",
+      "name": "Grip Strengthener Set",
+      "category": "home-fitness",
+      "keyword": "grip strength trainer",
+      "search": "grip strengthener hand exerciser set adjustable resistance",
+      "headline": "Grip Strengthener Set: A Tiny Gift for Climbers, Lifters and Golfers",
+      "summary": "Grip strength matters for climbers, lifters, golfers and racquet players, and a hand gripper is one of the simplest ways to train it. Sets usually combine an adjustable gripper with a finger stretcher and squeeze ball, so they can work both closing and opening the hand. They fit in a desk drawer or gym bag and get used during calls, commutes and TV time.",
+      "who": [
+        "Climbers, lifters and racquet-sport players",
+        "Golfers who want a firmer hold on the club",
+        "Desk workers who like something to squeeze"
+      ],
+      "look_for": [
+        "Adjustable resistance so it grows with them",
+        "A finger stretcher for balance",
+        "Comfortable, non-slip handles",
+        "A compact size that fits a gym bag"
+      ],
+      "season": "Stocking stuffer, used year-round",
+      "hook": "Small Gift, Serious Grip",
+      "board": "Stocking Stuffers for Sports Lovers",
+      "finder": {
+        "for": [
+          "gym",
+          "everyday"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
+    },
+    {
+      "slug": "massage-ball-set",
+      "name": "Massage Ball Set",
+      "category": "gear-and-gifts",
+      "keyword": "massage balls for muscle recovery",
+      "search": "massage ball set peanut lacrosse spiky ball for muscle recovery",
+      "headline": "Massage Ball Set: The Pocket-Size Recovery Kit Athletes Actually Use",
+      "summary": "A firm lacrosse-style ball, a peanut ball for along the spine and a spiky ball for feet cover most of the spots a foam roller can't reach. They're a favorite of runners and lifters for working on tight calves, glutes, shoulders and arches after training. The whole set fits in a small pouch, so it travels to the gym, the office or a race weekend.",
+      "who": [
+        "Runners with tight calves and feet",
+        "Lifters and gym regulars who stretch after training",
+        "Anyone who sits at a desk all day"
+      ],
+      "look_for": [
+        "A mix of shapes: round, peanut and spiky",
+        "Firmness that suits the user, from soft to hard",
+        "A carry pouch for travel",
+        "Textured surfaces that don't slip on the floor"
+      ],
+      "season": "Stocking stuffer, used year-round",
+      "hook": "Recovery That Fits in a Stocking",
+      "board": "Stocking Stuffers for Sports Lovers",
+      "finder": {
+        "for": [
+          "gym",
+          "running",
+          "everyday"
+        ],
+        "size": "small",
+        "level": [
+          "new",
+          "regular",
+          "serious"
+        ]
+      }
     }
   ],
   "guides": [

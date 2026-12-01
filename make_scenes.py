@@ -117,6 +117,10 @@ SCENES = {
     "vibration-plate": "A low, wide vibration plate exercise platform on a living room rug, a person from the knees down standing on it in sneakers, a resistance band and water bottle beside it, soft daylight.",
     "wearable-ankle-weights": "Colorful slim bracelet-style ankle weights on the ankles of someone walking on a sunny sidewalk in white sneakers, cropped at the knees, a matching pair resting on a yoga mat inset nearby.",
     "snowshoes": "A hiker from behind snowshoeing on a quiet forest trail through fresh deep snow, two poles, pine trees heavy with snow, soft winter sunlight.",
+    "mini-stepper": "A compact black mini stepper on a living room rug in front of a sofa, a person from the knees down stepping on it in sneakers, a resistance band and a mug on the coffee table, cozy evening light.",
+    "inflatable-snow-tube": "A big round inflatable snow tube sliding down a gentle snowy hill, two riders in bright winter jackets seen from behind, pine trees and a clear blue winter sky.",
+    "grip-strengthener": "An adjustable hand grip strengthener, a finger stretcher band and a squeeze ball laid out on a wooden desk next to a laptop and a water bottle, soft daylight.",
+    "massage-ball-set": "A set of colorful massage balls, a round one, a peanut-shaped one and a spiky one, on a yoga mat beside running shoes and a small mesh pouch, bright morning light.",
 }
 
 
