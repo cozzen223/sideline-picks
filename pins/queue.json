@@ -194,7 +194,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/wearable-ankle-weights.png",
     "season": "Stocking stuffer, peak use January",
     "variant": "classic",
-    "scheduled_at": "2026-12-04T20:30"
+    "scheduled_at": "2026-12-04T20:30",
+    "buffer_post_id": "6b0f5d2d5cc14d2c86a99ba0"
   },
   {
     "slug": "guide-gifts-for-golfers",
@@ -206,7 +207,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/guide-gifts-for-golfers.png",
     "season": "Gift season through December 24",
     "variant": "classic",
-    "scheduled_at": "2026-12-05T07:30"
+    "scheduled_at": "2026-12-05T07:30",
+    "buffer_post_id": "6b0f5d2dc64318af524da784"
   },
   {
     "slug": "snowshoes",
@@ -218,7 +220,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/snowshoes.png",
     "season": "Gift now, used all winter",
     "variant": "classic",
-    "scheduled_at": "2026-12-05T12:00"
+    "scheduled_at": "2026-12-05T12:00",
+    "buffer_post_id": "6b0f5d2e4d8d8b8a73478b14"
   },
   {
     "slug": "guide-gifts-for-team-sports-players",
@@ -230,7 +233,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/guide-gifts-for-team-sports-players.png",
     "season": "Gift season through December 24",
     "variant": "classic",
-    "scheduled_at": "2026-12-05T17:30"
+    "scheduled_at": "2026-12-05T17:30",
+    "buffer_post_id": "6b0f5d2f667b9591ecf175e1"
   },
   {
     "slug": "mini-stepper",
@@ -242,7 +246,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/mini-stepper.png",
     "season": "Gift now, peak use January",
     "variant": "classic",
-    "scheduled_at": "2026-12-05T20:30"
+    "scheduled_at": "2026-12-05T20:30",
+    "buffer_post_id": "6b0f5d305cc14d2c86a99d1c"
   },
   {
     "slug": "guide-gifts-for-skiers",
