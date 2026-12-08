@@ -173,5 +173,20 @@
     "file": "under-armour-duffle-bag--scene.png",
     "post_id": "6b1745e7e332f2763fb6072a",
     "due_at": "2026-12-10T17:00:00Z"
+  },
+  {
+    "file": "heated-vest--scene.png",
+    "post_id": "6b18973f9c627bfde27d342f",
+    "due_at": "2026-12-10T22:30:00Z"
+  },
+  {
+    "file": "mini-massage-gun--scene.png",
+    "post_id": "6b189740c3b2b8bca2ffb4a3",
+    "due_at": "2026-12-11T01:30:00Z"
+  },
+  {
+    "file": "golf-rangefinder--scene.png",
+    "post_id": "6b189741b49ffbcc705b1714",
+    "due_at": "2026-12-11T12:30:00Z"
   }
 ]
