@@ -324,7 +324,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/massage-ball-set.png",
     "season": "Stocking stuffer, used year-round",
     "variant": "classic",
-    "scheduled_at": "2026-12-08T07:30"
+    "scheduled_at": "2026-12-08T07:30",
+    "buffer_post_id": "6b1745ca52d695d6939b666e"
   },
   {
     "slug": "pickleball-backpack",
@@ -336,7 +337,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/pickleball-backpack--scene.png",
     "season": "Gift season through December 24",
     "variant": "scene",
-    "scheduled_at": "2026-12-08T12:00"
+    "scheduled_at": "2026-12-08T12:00",
+    "buffer_post_id": "6b1745ca61413e7533a0f021"
   },
   {
     "slug": "premium-golf-balls",
@@ -348,7 +350,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/premium-golf-balls--scene.png",
     "season": "Gift season and Father's Day",
     "variant": "scene",
-    "scheduled_at": "2026-12-08T17:30"
+    "scheduled_at": "2026-12-08T17:30",
+    "buffer_post_id": "6b1745cbc0d13148f7e85c3f"
   },
   {
     "slug": "cooling-towels-4-pack",
@@ -360,7 +363,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/cooling-towels-4-pack--scene.png",
     "season": "Stocking stuffer now, best April–August",
     "variant": "scene",
-    "scheduled_at": "2026-12-08T20:30"
+    "scheduled_at": "2026-12-08T20:30",
+    "buffer_post_id": "6b1745cb445a8fbaced91661"
   },
   {
     "slug": "indoor-putting-green",
@@ -372,7 +376,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/indoor-putting-green--scene.png",
     "season": "Gift season through winter",
     "variant": "scene",
-    "scheduled_at": "2026-12-09T07:30"
+    "scheduled_at": "2026-12-09T07:30",
+    "buffer_post_id": "6b1745cc445a8fbaced91696"
   },
   {
     "slug": "adjustable-roller-skates",
@@ -384,7 +389,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/adjustable-roller-skates--scene.png",
     "season": "Gift season through December 24",
     "variant": "scene",
-    "scheduled_at": "2026-12-09T12:00"
+    "scheduled_at": "2026-12-09T12:00",
+    "buffer_post_id": "6b1745e4fd1c4409b450de3f"
   },
   {
     "slug": "hand-warmers-bulk-pack",
@@ -396,7 +402,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/hand-warmers-bulk-pack--scene.png",
     "season": "December–February",
     "variant": "scene",
-    "scheduled_at": "2026-12-09T17:30"
+    "scheduled_at": "2026-12-09T17:30",
+    "buffer_post_id": "6b1745e5445a8fbaced930aa"
   },
   {
     "slug": "nike-v5-rnr",
@@ -408,7 +415,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/nike-v5-rnr--scene.png",
     "season": "Trending now",
     "variant": "scene",
-    "scheduled_at": "2026-12-09T20:30"
+    "scheduled_at": "2026-12-09T20:30",
+    "buffer_post_id": "6b1745e6445a8fbaced930f5"
   },
   {
     "slug": "ski-mug",
@@ -420,7 +428,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/ski-mug--scene.png",
     "season": "December–February",
     "variant": "scene",
-    "scheduled_at": "2026-12-10T07:30"
+    "scheduled_at": "2026-12-10T07:30",
+    "buffer_post_id": "6b1745e6fd1c4409b450def3"
   },
   {
     "slug": "under-armour-duffle-bag",
@@ -432,7 +441,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/under-armour-duffle-bag--scene.png",
     "season": "Gift season and back-to-school",
     "variant": "scene",
-    "scheduled_at": "2026-12-10T12:00"
+    "scheduled_at": "2026-12-10T12:00",
+    "buffer_post_id": "6b1745e7e332f2763fb6072a"
   },
   {
     "slug": "heated-vest",
