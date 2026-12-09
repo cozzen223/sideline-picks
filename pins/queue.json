@@ -454,7 +454,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/heated-vest--scene.png",
     "season": "December–February",
     "variant": "scene",
-    "scheduled_at": "2026-12-10T17:30"
+    "scheduled_at": "2026-12-10T17:30",
+    "buffer_post_id": "6b18973f9c627bfde27d342f"
   },
   {
     "slug": "mini-massage-gun",
@@ -466,7 +467,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/mini-massage-gun--scene.png",
     "season": "Gift season through December 24",
     "variant": "scene",
-    "scheduled_at": "2026-12-10T20:30"
+    "scheduled_at": "2026-12-10T20:30",
+    "buffer_post_id": "6b189740c3b2b8bca2ffb4a3"
   },
   {
     "slug": "golf-rangefinder",
@@ -478,7 +480,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/golf-rangefinder--scene.png",
     "season": "Gift season through December 24",
     "variant": "scene",
-    "scheduled_at": "2026-12-11T07:30"
+    "scheduled_at": "2026-12-11T07:30",
+    "buffer_post_id": "6b189741b49ffbcc705b1714"
   },
   {
     "slug": "weighted-jump-rope",
