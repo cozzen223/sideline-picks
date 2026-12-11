@@ -545,7 +545,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/trx-suspension-trainer--scene.png",
     "season": "Gift now, perfect for January travel",
     "variant": "scene",
-    "scheduled_at": "2026-12-12T12:00"
+    "scheduled_at": "2026-12-12T12:00",
+    "buffer_post_id": "6b1b3b1003cb1d9c11a77e58"
   },
   {
     "slug": "pickleball-court-shoes",
@@ -557,7 +558,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/pickleball-court-shoes--scene.png",
     "season": "Gift now, peak use spring",
     "variant": "scene",
-    "scheduled_at": "2026-12-12T17:30"
+    "scheduled_at": "2026-12-12T17:30",
+    "buffer_post_id": "6b1b3b1e5731822981852c60"
   },
   {
     "slug": "adjustable-kettlebell",
@@ -569,7 +571,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/adjustable-kettlebell--scene.png",
     "season": "Gift now, ready for New Year routines",
     "variant": "scene",
-    "scheduled_at": "2026-12-12T20:30"
+    "scheduled_at": "2026-12-12T20:30",
+    "buffer_post_id": "6b1b3b1f1f13833596ba3fe5"
   },
   {
     "slug": "portable-pickleball-net",
@@ -581,7 +584,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/portable-pickleball-net--scene.png",
     "season": "Big gift now, ready for spring",
     "variant": "scene",
-    "scheduled_at": "2026-12-13T07:30"
+    "scheduled_at": "2026-12-13T07:30",
+    "buffer_post_id": "6b1b3b1fffb008d7258ad5dd"
   },
   {
     "slug": "foam-roller",
