@@ -248,5 +248,25 @@
     "file": "pickleball-eyewear--scene.png",
     "post_id": "6b1c8ca96424bceeb2e85fc2",
     "due_at": "2026-12-14T12:30:00Z"
+  },
+  {
+    "file": "doorway-pull-up-bar--scene.png",
+    "post_id": "6b1dde1b4e5641fbcc8dc6c7",
+    "due_at": "2026-12-14T17:00:00Z"
+  },
+  {
+    "file": "indoor-pickleballs--scene.png",
+    "post_id": "6b1dde1cbee0e9daaeabc69b",
+    "due_at": "2026-12-14T22:30:00Z"
+  },
+  {
+    "file": "adjustable-weight-bench--scene.png",
+    "post_id": "6b1dde1ccc218f1d9772fe4a",
+    "due_at": "2026-12-15T01:30:00Z"
+  },
+  {
+    "file": "golf-chipping-net--scene.png",
+    "post_id": "6b1dde1d576400542846627b",
+    "due_at": "2026-12-15T12:30:00Z"
   }
 ]
