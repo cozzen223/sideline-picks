@@ -597,7 +597,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/foam-roller--scene.png",
     "season": "Year-round, a great stocking stuffer",
     "variant": "scene",
-    "scheduled_at": "2026-12-13T12:00"
+    "scheduled_at": "2026-12-13T12:00",
+    "buffer_post_id": "6b1c8c9a6424bceeb2e85e22"
   },
   {
     "slug": "pickleball-ball-holder",
@@ -609,7 +610,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/pickleball-ball-holder--scene.png",
     "season": "Stocking stuffer, used every game",
     "variant": "scene",
-    "scheduled_at": "2026-12-13T17:30"
+    "scheduled_at": "2026-12-13T17:30",
+    "buffer_post_id": "6b1c8ca8f30f22d70696ccc4"
   },
   {
     "slug": "thick-yoga-mat",
@@ -621,7 +623,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/thick-yoga-mat--scene.png",
     "season": "Gift now, used every day in January",
     "variant": "scene",
-    "scheduled_at": "2026-12-13T20:30"
+    "scheduled_at": "2026-12-13T20:30",
+    "buffer_post_id": "6b1c8ca8e4127730e12e7671"
   },
   {
     "slug": "pickleball-eyewear",
@@ -633,7 +636,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/pickleball-eyewear--scene.png",
     "season": "Stocking stuffer, worn every game",
     "variant": "scene",
-    "scheduled_at": "2026-12-14T07:30"
+    "scheduled_at": "2026-12-14T07:30",
+    "buffer_post_id": "6b1c8ca96424bceeb2e85fc2"
   },
   {
     "slug": "doorway-pull-up-bar",
