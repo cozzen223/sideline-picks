@@ -649,7 +649,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/doorway-pull-up-bar--scene.png",
     "season": "Gift now, ready for New Year goals",
     "variant": "scene",
-    "scheduled_at": "2026-12-14T12:00"
+    "scheduled_at": "2026-12-14T12:00",
+    "buffer_post_id": "6b1dde1b4e5641fbcc8dc6c7"
   },
   {
     "slug": "indoor-pickleballs",
@@ -661,7 +662,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/indoor-pickleballs--scene.png",
     "season": "Stocking stuffer for winter indoor play",
     "variant": "scene",
-    "scheduled_at": "2026-12-14T17:30"
+    "scheduled_at": "2026-12-14T17:30",
+    "buffer_post_id": "6b1dde1cbee0e9daaeabc69b"
   },
   {
     "slug": "adjustable-weight-bench",
@@ -673,7 +675,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/adjustable-weight-bench--scene.png",
     "season": "Big gift now, peak use January",
     "variant": "scene",
-    "scheduled_at": "2026-12-14T20:30"
+    "scheduled_at": "2026-12-14T20:30",
+    "buffer_post_id": "6b1dde1ccc218f1d9772fe4a"
   },
   {
     "slug": "golf-chipping-net",
@@ -685,7 +688,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/golf-chipping-net--scene.png",
     "season": "Gift now, off-season practice",
     "variant": "scene",
-    "scheduled_at": "2026-12-15T07:30"
+    "scheduled_at": "2026-12-15T07:30",
+    "buffer_post_id": "6b1dde1d576400542846627b"
   },
   {
     "slug": "ab-roller-wheel",

@@ -268,5 +268,25 @@
     "file": "golf-chipping-net--scene.png",
     "post_id": "6b1dde1d576400542846627b",
     "due_at": "2026-12-15T12:30:00Z"
+  },
+  {
+    "file": "ab-roller-wheel--scene.png",
+    "post_id": "6b1f2f9bcc218f1d97d5d7eb",
+    "due_at": "2026-12-15T17:00:00Z"
+  },
+  {
+    "file": "golf-swing-trainer--scene.png",
+    "post_id": "6b1f2f9c5f81751efe3855af",
+    "due_at": "2026-12-15T22:30:00Z"
+  },
+  {
+    "file": "rucking-backpack--scene.png",
+    "post_id": "6b1f2f9ccc218f1d97d5d7ee",
+    "due_at": "2026-12-16T01:30:00Z"
+  },
+  {
+    "file": "garmin-approach-r10--scene.png",
+    "post_id": "6b1f2f9d5f81751efe3855b2",
+    "due_at": "2026-12-16T12:30:00Z"
   }
 ]
