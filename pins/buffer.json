@@ -288,5 +288,25 @@
     "file": "garmin-approach-r10--scene.png",
     "post_id": "6b1f2f9d5f81751efe3855b2",
     "due_at": "2026-12-16T12:30:00Z"
+  },
+  {
+    "file": "fitness-tracker--scene.png",
+    "post_id": "6b20810ade170f7913ba0934",
+    "due_at": "2026-12-16T17:00:00Z"
+  },
+  {
+    "file": "magnetic-golf-towel--scene.png",
+    "post_id": "6b208116de170f7913ba09a6",
+    "due_at": "2026-12-16T22:30:00Z"
+  },
+  {
+    "file": "oofos-recovery-slides--scene.png",
+    "post_id": "6b20811748a3319c550680b9",
+    "due_at": "2026-12-17T01:30:00Z"
+  },
+  {
+    "file": "golf-trunk-organizer--scene.png",
+    "post_id": "6b208118ac21d036a8c71a4b",
+    "due_at": "2026-12-17T12:30:00Z"
   }
 ]

@@ -701,7 +701,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/ab-roller-wheel--scene.png",
     "season": "Stocking stuffer, peak use January",
     "variant": "scene",
-    "scheduled_at": "2026-12-15T12:00"
+    "scheduled_at": "2026-12-15T12:00",
+    "buffer_post_id": "6b1f2f9bcc218f1d97d5d7eb"
   },
   {
     "slug": "golf-swing-trainer",
@@ -713,7 +714,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/golf-swing-trainer--scene.png",
     "season": "Gift now, off-season practice",
     "variant": "scene",
-    "scheduled_at": "2026-12-15T17:30"
+    "scheduled_at": "2026-12-15T17:30",
+    "buffer_post_id": "6b1f2f9c5f81751efe3855af"
   },
   {
     "slug": "rucking-backpack",
@@ -725,7 +727,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/rucking-backpack--scene.png",
     "season": "Gift now, perfect for New Year walks",
     "variant": "scene",
-    "scheduled_at": "2026-12-15T20:30"
+    "scheduled_at": "2026-12-15T20:30",
+    "buffer_post_id": "6b1f2f9ccc218f1d97d5d7ee"
   },
   {
     "slug": "garmin-approach-r10",
@@ -737,7 +740,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/garmin-approach-r10--scene.png",
     "season": "Big gift now, practice all winter",
     "variant": "scene",
-    "scheduled_at": "2026-12-16T07:30"
+    "scheduled_at": "2026-12-16T07:30",
+    "buffer_post_id": "6b1f2f9d5f81751efe3855b2"
   },
   {
     "slug": "fitness-tracker",
