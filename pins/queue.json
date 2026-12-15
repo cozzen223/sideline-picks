@@ -753,7 +753,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/fitness-tracker--scene.png",
     "season": "Gift now, peak use January",
     "variant": "scene",
-    "scheduled_at": "2026-12-16T12:00"
+    "scheduled_at": "2026-12-16T12:00",
+    "buffer_post_id": "6b20810ade170f7913ba0934"
   },
   {
     "slug": "magnetic-golf-towel",
@@ -765,7 +766,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/magnetic-golf-towel--scene.png",
     "season": "Stocking stuffer, used every round",
     "variant": "scene",
-    "scheduled_at": "2026-12-16T17:30"
+    "scheduled_at": "2026-12-16T17:30",
+    "buffer_post_id": "6b208116de170f7913ba09a6"
   },
   {
     "slug": "oofos-recovery-slides",
@@ -777,7 +779,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/oofos-recovery-slides--scene.png",
     "season": "Year-round, an easy gift",
     "variant": "scene",
-    "scheduled_at": "2026-12-16T20:30"
+    "scheduled_at": "2026-12-16T20:30",
+    "buffer_post_id": "6b20811748a3319c550680b9"
   },
   {
     "slug": "golf-trunk-organizer",
@@ -789,7 +792,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/golf-trunk-organizer--scene.png",
     "season": "Gift now, used every round",
     "variant": "scene",
-    "scheduled_at": "2026-12-17T07:30"
+    "scheduled_at": "2026-12-17T07:30",
+    "buffer_post_id": "6b208118ac21d036a8c71a4b"
   },
   {
     "slug": "insulated-tumbler-40-oz",
