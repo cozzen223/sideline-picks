@@ -805,7 +805,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/insulated-tumbler-40-oz--scene.png",
     "season": "Gift now, trending all season",
     "variant": "scene",
-    "scheduled_at": "2026-12-17T12:00"
+    "scheduled_at": "2026-12-17T12:00",
+    "buffer_post_id": "6b21d27e7c4af8f7e6af4f00"
   },
   {
     "slug": "golf-gps-watch",
@@ -817,7 +818,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/golf-gps-watch--scene.png",
     "season": "Big gift now, ready for spring",
     "variant": "scene",
-    "scheduled_at": "2026-12-17T17:30"
+    "scheduled_at": "2026-12-17T17:30",
+    "buffer_post_id": "6b21d28cfd8f7c921cd85412"
   },
   {
     "slug": "liquid-iv-hydration",
@@ -829,7 +831,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/liquid-iv-hydration--scene.png",
     "season": "Stocking stuffer, year-round",
     "variant": "scene",
-    "scheduled_at": "2026-12-17T20:30"
+    "scheduled_at": "2026-12-17T20:30",
+    "buffer_post_id": "6b21d28d96e59724dcbcb937"
   },
   {
     "slug": "golf-divot-tool",
@@ -841,7 +844,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/golf-divot-tool--scene.png",
     "season": "Stocking stuffer, used every round",
     "variant": "scene",
-    "scheduled_at": "2026-12-18T07:30"
+    "scheduled_at": "2026-12-18T07:30",
+    "buffer_post_id": "6b21d28d7c4af8f7e6af502d"
   },
   {
     "slug": "sneaker-balls",
