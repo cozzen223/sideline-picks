@@ -857,7 +857,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/sneaker-balls--scene.png",
     "season": "Stocking stuffer, year-round",
     "variant": "scene",
-    "scheduled_at": "2026-12-18T12:00"
+    "scheduled_at": "2026-12-18T12:00",
+    "buffer_post_id": "6b23240655ab2eb5f02b2b77"
   },
   {
     "slug": "golf-headcovers",
@@ -869,7 +870,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/golf-headcovers--scene.png",
     "season": "Gift now, used every round",
     "variant": "scene",
-    "scheduled_at": "2026-12-18T17:30"
+    "scheduled_at": "2026-12-18T17:30",
+    "buffer_post_id": "6b2324149d055cc19dacca36"
   },
   {
     "slug": "leg-compression-massager",
@@ -881,7 +883,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/leg-compression-massager--scene.png",
     "season": "Big gift now, used year-round",
     "variant": "scene",
-    "scheduled_at": "2026-12-18T20:30"
+    "scheduled_at": "2026-12-18T20:30",
+    "buffer_post_id": "6b2324145124c03760ed3afb"
   },
   {
     "slug": "ski-goggles",
@@ -893,7 +896,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/ski-goggles--scene.png",
     "season": "Gift now, ready for ski season",
     "variant": "scene",
-    "scheduled_at": "2026-12-19T07:30"
+    "scheduled_at": "2026-12-19T07:30",
+    "buffer_post_id": "6b232415ee13432a3398d33a"
   },
   {
     "slug": "running-belt-bag",
