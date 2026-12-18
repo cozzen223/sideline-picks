@@ -909,7 +909,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/running-belt-bag--scene.png",
     "season": "Gift now, used every day",
     "variant": "scene",
-    "scheduled_at": "2026-12-19T12:00"
+    "scheduled_at": "2026-12-19T12:00",
+    "buffer_post_id": "6b24759afe56bf747cd53d0d"
   },
   {
     "slug": "heated-socks",
@@ -921,7 +922,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/heated-socks--scene.png",
     "season": "Big gift now, used all winter",
     "variant": "scene",
-    "scheduled_at": "2026-12-19T17:30"
+    "scheduled_at": "2026-12-19T17:30",
+    "buffer_post_id": "6b24759bfe56bf747cd53d11"
   },
   {
     "slug": "sports-trivia-book",
@@ -933,7 +935,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/sports-trivia-book--scene.png",
     "season": "Stocking stuffer, great for game day",
     "variant": "scene",
-    "scheduled_at": "2026-12-19T20:30"
+    "scheduled_at": "2026-12-19T20:30",
+    "buffer_post_id": "6b24759b9ad967ec1edae737"
   },
   {
     "slug": "merino-base-layer",
@@ -945,7 +948,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/merino-base-layer--scene.png",
     "season": "Gift now, used all winter",
     "variant": "scene",
-    "scheduled_at": "2026-12-20T07:30"
+    "scheduled_at": "2026-12-20T07:30",
+    "buffer_post_id": "6b24759cc0c7ba1de1634e71"
   },
   {
     "slug": "garmin-forerunner-165",

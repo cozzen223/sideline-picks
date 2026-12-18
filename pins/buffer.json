@@ -368,5 +368,25 @@
     "file": "merino-base-layer--scene.png",
     "post_id": "6b24759cc0c7ba1de1634e71",
     "due_at": "2026-12-20T12:30:00Z"
+  },
+  {
+    "file": "garmin-forerunner-165--scene.png",
+    "post_id": "6b25c7242b6ec5ec49488176",
+    "due_at": "2026-12-20T17:00:00Z"
+  },
+  {
+    "file": "heated-gloves--scene.png",
+    "post_id": "6b25c73047b676a506399995",
+    "due_at": "2026-12-20T22:30:00Z"
+  },
+  {
+    "file": "shokz-openrun--scene.png",
+    "post_id": "6b25c73b9707a66600554711",
+    "due_at": "2026-12-21T01:30:00Z"
+  },
+  {
+    "file": "fleece-neck-gaiter--scene.png",
+    "post_id": "6b25c7436bf2cf66f5e06b29",
+    "due_at": "2026-12-21T12:30:00Z"
   }
 ]
