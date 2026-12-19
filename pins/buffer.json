@@ -388,5 +388,25 @@
     "file": "fleece-neck-gaiter--scene.png",
     "post_id": "6b25c7436bf2cf66f5e06b29",
     "due_at": "2026-12-21T12:30:00Z"
+  },
+  {
+    "file": "spibelt-running-belt--scene.png",
+    "post_id": "6b27189ec7a6e541bdf996dd",
+    "due_at": "2026-12-21T17:00:00Z"
+  },
+  {
+    "file": "boot-dryer--scene.png",
+    "post_id": "6b2718abba690c34a10925ce",
+    "due_at": "2026-12-21T22:30:00Z"
+  },
+  {
+    "file": "goodr-sunglasses--scene.png",
+    "post_id": "6b2718b8c7a6e541bdf99bdb",
+    "due_at": "2026-12-22T01:30:00Z"
+  },
+  {
+    "file": "stadium-seat--scene.png",
+    "post_id": "6b2718c68853afb10bf4c0c7",
+    "due_at": "2026-12-22T12:30:00Z"
   }
 ]

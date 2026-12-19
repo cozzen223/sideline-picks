@@ -961,7 +961,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/garmin-forerunner-165--scene.png",
     "season": "Big gift now, ready for New Year training",
     "variant": "scene",
-    "scheduled_at": "2026-12-20T12:00"
+    "scheduled_at": "2026-12-20T12:00",
+    "buffer_post_id": "6b25c7242b6ec5ec49488176"
   },
   {
     "slug": "heated-gloves",
@@ -973,7 +974,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/heated-gloves--scene.png",
     "season": "Big gift now, used all winter",
     "variant": "scene",
-    "scheduled_at": "2026-12-20T17:30"
+    "scheduled_at": "2026-12-20T17:30",
+    "buffer_post_id": "6b25c73047b676a506399995"
   },
   {
     "slug": "shokz-openrun",
@@ -985,7 +987,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/shokz-openrun--scene.png",
     "season": "Gift now, used every run",
     "variant": "scene",
-    "scheduled_at": "2026-12-20T20:30"
+    "scheduled_at": "2026-12-20T20:30",
+    "buffer_post_id": "6b25c73b9707a66600554711"
   },
   {
     "slug": "fleece-neck-gaiter",
@@ -997,7 +1000,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/fleece-neck-gaiter--scene.png",
     "season": "Stocking stuffer, used all winter",
     "variant": "scene",
-    "scheduled_at": "2026-12-21T07:30"
+    "scheduled_at": "2026-12-21T07:30",
+    "buffer_post_id": "6b25c7436bf2cf66f5e06b29"
   },
   {
     "slug": "spibelt-running-belt",
