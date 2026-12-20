@@ -1013,7 +1013,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/spibelt-running-belt--scene.png",
     "season": "Stocking stuffer, used every run",
     "variant": "scene",
-    "scheduled_at": "2026-12-21T12:00"
+    "scheduled_at": "2026-12-21T12:00",
+    "buffer_post_id": "6b27189ec7a6e541bdf996dd"
   },
   {
     "slug": "boot-dryer",
@@ -1025,7 +1026,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/boot-dryer--scene.png",
     "season": "Gift now, used every ski morning",
     "variant": "scene",
-    "scheduled_at": "2026-12-21T17:30"
+    "scheduled_at": "2026-12-21T17:30",
+    "buffer_post_id": "6b2718abba690c34a10925ce"
   },
   {
     "slug": "goodr-sunglasses",
@@ -1037,7 +1039,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/goodr-sunglasses--scene.png",
     "season": "Stocking stuffer, used year-round",
     "variant": "scene",
-    "scheduled_at": "2026-12-21T20:30"
+    "scheduled_at": "2026-12-21T20:30",
+    "buffer_post_id": "6b2718b8c7a6e541bdf99bdb"
   },
   {
     "slug": "stadium-seat",
@@ -1049,7 +1052,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/stadium-seat--scene.png",
     "season": "Gift now, every game of the season",
     "variant": "scene",
-    "scheduled_at": "2026-12-22T07:30"
+    "scheduled_at": "2026-12-22T07:30",
+    "buffer_post_id": "6b2718c68853afb10bf4c0c7"
   },
   {
     "slug": "reflective-running-vest",

@@ -408,5 +408,25 @@
     "file": "stadium-seat--scene.png",
     "post_id": "6b2718c68853afb10bf4c0c7",
     "due_at": "2026-12-22T12:30:00Z"
+  },
+  {
+    "file": "reflective-running-vest--scene.png",
+    "post_id": "6b286a26e5e3a1422b36abea",
+    "due_at": "2026-12-22T17:00:00Z"
+  },
+  {
+    "file": "wilson-evolution-basketball--scene.png",
+    "post_id": "6b286a3bf2c012c1b78dbfb0",
+    "due_at": "2026-12-22T22:30:00Z"
+  },
+  {
+    "file": "energy-gels--scene.png",
+    "post_id": "6b286a3b69ca630ae25cae7f",
+    "due_at": "2026-12-23T01:30:00Z"
+  },
+  {
+    "file": "over-the-door-basketball-hoop--scene.png",
+    "post_id": "6b286a3cf2c012c1b78dbfb4",
+    "due_at": "2026-12-23T12:30:00Z"
   }
 ]
