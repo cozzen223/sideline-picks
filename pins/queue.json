@@ -1065,7 +1065,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/reflective-running-vest--scene.png",
     "season": "Gift now, essential all winter",
     "variant": "scene",
-    "scheduled_at": "2026-12-22T12:00"
+    "scheduled_at": "2026-12-22T12:00",
+    "buffer_post_id": "6b286a26e5e3a1422b36abea"
   },
   {
     "slug": "wilson-evolution-basketball",
@@ -1077,7 +1078,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/wilson-evolution-basketball--scene.png",
     "season": "Gift now, used every practice",
     "variant": "scene",
-    "scheduled_at": "2026-12-22T17:30"
+    "scheduled_at": "2026-12-22T17:30",
+    "buffer_post_id": "6b286a3bf2c012c1b78dbfb0"
   },
   {
     "slug": "energy-gels",
@@ -1089,7 +1091,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/energy-gels--scene.png",
     "season": "Stocking stuffer for winter training",
     "variant": "scene",
-    "scheduled_at": "2026-12-22T20:30"
+    "scheduled_at": "2026-12-22T20:30",
+    "buffer_post_id": "6b286a3b69ca630ae25cae7f"
   },
   {
     "slug": "over-the-door-basketball-hoop",
@@ -1101,7 +1104,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/over-the-door-basketball-hoop--scene.png",
     "season": "Gift now, played all winter",
     "variant": "scene",
-    "scheduled_at": "2026-12-23T07:30"
+    "scheduled_at": "2026-12-23T07:30",
+    "buffer_post_id": "6b286a3cf2c012c1b78dbfb4"
   },
   {
     "slug": "running-socks",
