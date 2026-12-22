@@ -1117,7 +1117,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/running-socks--scene.png",
     "season": "Stocking stuffer, used every run",
     "variant": "scene",
-    "scheduled_at": "2026-12-23T12:00"
+    "scheduled_at": "2026-12-23T12:00",
+    "buffer_post_id": "6b29bba9b3b57be55d03656f"
   },
   {
     "slug": "light-up-basketball",
@@ -1129,7 +1130,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/light-up-basketball--scene.png",
     "season": "Gift now, used every winter evening",
     "variant": "scene",
-    "scheduled_at": "2026-12-23T17:30"
+    "scheduled_at": "2026-12-23T17:30",
+    "buffer_post_id": "6b29bbaa57f52dcb11e34c26"
   },
   {
     "slug": "body-glide-anti-chafe",
@@ -1141,7 +1143,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/body-glide-anti-chafe--scene.png",
     "season": "Stocking stuffer, used every long run",
     "variant": "scene",
-    "scheduled_at": "2026-12-23T20:30"
+    "scheduled_at": "2026-12-23T20:30",
+    "buffer_post_id": "6b29bbaab3b57be55d036570"
   },
   {
     "slug": "soccer-ball-size-5",
@@ -1153,7 +1156,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/soccer-ball-size-5--scene.png",
     "season": "Gift now, ready for spring season",
     "variant": "scene",
-    "scheduled_at": "2026-12-24T07:30"
+    "scheduled_at": "2026-12-24T07:30",
+    "buffer_post_id": "6b29bbaa8ce2727aa106de48"
   },
   {
     "slug": "microspikes-traction",
