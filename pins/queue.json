@@ -1169,7 +1169,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/microspikes-traction--scene.png",
     "season": "Gift now, essential all winter",
     "variant": "scene",
-    "scheduled_at": "2026-12-24T12:00"
+    "scheduled_at": "2026-12-24T12:00",
+    "buffer_post_id": "6b2b0d2126d3a0dbe54c8ef4"
   },
   {
     "slug": "pop-up-soccer-goals",
@@ -1181,7 +1182,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/pop-up-soccer-goals--scene.png",
     "season": "Big gift now, ready for spring",
     "variant": "scene",
-    "scheduled_at": "2026-12-24T17:30"
+    "scheduled_at": "2026-12-24T17:30",
+    "buffer_post_id": "6b2b0d21a30292cd83310104"
   },
   {
     "slug": "trekking-poles",
@@ -1193,7 +1195,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/trekking-poles--scene.png",
     "season": "Gift now, ready for spring hikes",
     "variant": "scene",
-    "scheduled_at": "2026-12-24T20:30"
+    "scheduled_at": "2026-12-24T20:30",
+    "buffer_post_id": "6b2b0d22a7f3c17585a06aa1"
   },
   {
     "slug": "wilson-nfl-football",
@@ -1205,7 +1208,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/wilson-nfl-football--scene.png",
     "season": "Gift now, perfect for game-day weekends",
     "variant": "scene",
-    "scheduled_at": "2026-12-25T07:30"
+    "scheduled_at": "2026-12-25T07:30",
+    "buffer_post_id": "6b2b0d22c966e5f43cf044a7"
   },
   {
     "slug": "rechargeable-headlamp",
