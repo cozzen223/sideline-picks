@@ -1221,7 +1221,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/rechargeable-headlamp--scene.png",
     "season": "Stocking stuffer, used year-round",
     "variant": "scene",
-    "scheduled_at": "2026-12-25T12:00"
+    "scheduled_at": "2026-12-25T12:00",
+    "buffer_post_id": "6b2c5e9bb187c1e57c871ce8"
   },
   {
     "slug": "baseball-hitting-net",
@@ -1233,7 +1234,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/baseball-hitting-net--scene.png",
     "season": "Big gift now, ready for spring season",
     "variant": "scene",
-    "scheduled_at": "2026-12-25T17:30"
+    "scheduled_at": "2026-12-25T17:30",
+    "buffer_post_id": "6b2c5e9ba67e7d5caa5ada16"
   },
   {
     "slug": "eno-hammock",
@@ -1245,7 +1247,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/eno-hammock--scene.png",
     "season": "Gift now, ready for spring trips",
     "variant": "scene",
-    "scheduled_at": "2026-12-25T20:30"
+    "scheduled_at": "2026-12-25T20:30",
+    "buffer_post_id": "6b2c5e9c2880381f192056ab"
   },
   {
     "slug": "agility-ladder-set",
@@ -1257,7 +1260,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/agility-ladder-set--scene.png",
     "season": "Gift now, off-season training",
     "variant": "scene",
-    "scheduled_at": "2026-12-26T07:30"
+    "scheduled_at": "2026-12-26T07:30",
+    "buffer_post_id": "6b2c5e9ca67e7d5caa5ada87"
   },
   {
     "slug": "lifestraw-water-filter",
