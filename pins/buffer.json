@@ -488,5 +488,25 @@
     "file": "agility-ladder-set--scene.png",
     "post_id": "6b2c5e9ca67e7d5caa5ada87",
     "due_at": "2026-12-26T12:30:00Z"
+  },
+  {
+    "file": "lifestraw-water-filter--scene.png",
+    "post_id": "6b2db04220526577bb1ff3bf",
+    "due_at": "2026-12-26T17:00:00Z"
+  },
+  {
+    "file": "baseball-glove-care-kit--scene.png",
+    "post_id": "6b2db0423b7750b7ea5543c4",
+    "due_at": "2026-12-26T22:30:00Z"
+  },
+  {
+    "file": "portable-camp-chair--scene.png",
+    "post_id": "6b2db04289279a2ab678808c",
+    "due_at": "2026-12-27T01:30:00Z"
+  },
+  {
+    "file": "under-desk-walking-pad--scene.png",
+    "post_id": "6b2db04389279a2ab678808d",
+    "due_at": "2026-12-27T12:30:00Z"
   }
 ]
