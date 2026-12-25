@@ -1273,7 +1273,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/lifestraw-water-filter--scene.png",
     "season": "Stocking stuffer, ready for spring hikes",
     "variant": "scene",
-    "scheduled_at": "2026-12-26T12:00"
+    "scheduled_at": "2026-12-26T12:00",
+    "buffer_post_id": "6b2db04220526577bb1ff3bf"
   },
   {
     "slug": "baseball-glove-care-kit",
@@ -1285,7 +1286,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/baseball-glove-care-kit--scene.png",
     "season": "Stocking stuffer, ready for spring",
     "variant": "scene",
-    "scheduled_at": "2026-12-26T17:30"
+    "scheduled_at": "2026-12-26T17:30",
+    "buffer_post_id": "6b2db0423b7750b7ea5543c4"
   },
   {
     "slug": "portable-camp-chair",
@@ -1297,7 +1299,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/portable-camp-chair--scene.png",
     "season": "Gift now, every weekend of the season",
     "variant": "scene",
-    "scheduled_at": "2026-12-26T20:30"
+    "scheduled_at": "2026-12-26T20:30",
+    "buffer_post_id": "6b2db04289279a2ab678808c"
   },
   {
     "slug": "under-desk-walking-pad",
@@ -1309,7 +1312,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/under-desk-walking-pad--scene.png",
     "season": "Peak demand in January",
     "variant": "scene",
-    "scheduled_at": "2026-12-27T07:30"
+    "scheduled_at": "2026-12-27T07:30",
+    "buffer_post_id": "6b2db04389279a2ab678808d"
   },
   {
     "slug": "darn-tough-hiking-socks",
