@@ -1325,7 +1325,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/darn-tough-hiking-socks--scene.png",
     "season": "Stocking stuffer, worn all winter",
     "variant": "scene",
-    "scheduled_at": "2026-12-27T12:00"
+    "scheduled_at": "2026-12-27T12:00",
+    "buffer_post_id": "6b2f01a41190b2fe84cb5640"
   },
   {
     "slug": "magnetic-rowing-machine",
@@ -1337,7 +1338,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/magnetic-rowing-machine--scene.png",
     "season": "Peak demand January–February",
     "variant": "scene",
-    "scheduled_at": "2026-12-27T17:30"
+    "scheduled_at": "2026-12-27T17:30",
+    "buffer_post_id": "6b2f01a43b7750b7eac1a2ab"
   },
   {
     "slug": "owala-freesip-water-bottle",
@@ -1349,7 +1351,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/owala-freesip-water-bottle--scene.png",
     "season": "Year-round",
     "variant": "scene",
-    "scheduled_at": "2026-12-27T20:30"
+    "scheduled_at": "2026-12-27T20:30",
+    "buffer_post_id": "6b2f01a473b72b98a4e2624b"
   },
   {
     "slug": "pickleball-backpack",
@@ -1361,7 +1364,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/pickleball-backpack.png",
     "season": "Gift season through December 24",
     "variant": "classic",
-    "scheduled_at": "2026-12-28T07:30"
+    "scheduled_at": "2026-12-28T07:30",
+    "buffer_post_id": "6b2f01a56a8dfd2bf7fb9797"
   },
   {
     "slug": "premium-golf-balls",
