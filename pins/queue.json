@@ -1377,7 +1377,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/premium-golf-balls.png",
     "season": "Gift season and Father's Day",
     "variant": "classic",
-    "scheduled_at": "2026-12-28T12:00"
+    "scheduled_at": "2026-12-28T12:00",
+    "buffer_post_id": "6b30531637f76de5f0ae8f2b"
   },
   {
     "slug": "cooling-towels-4-pack",
@@ -1389,7 +1390,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/cooling-towels-4-pack.png",
     "season": "Stocking stuffer now, best April–August",
     "variant": "classic",
-    "scheduled_at": "2026-12-28T17:30"
+    "scheduled_at": "2026-12-28T17:30",
+    "buffer_post_id": "6b30531637f76de5f0ae8f2c"
   },
   {
     "slug": "indoor-putting-green",
@@ -1401,7 +1403,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/indoor-putting-green.png",
     "season": "Gift season through winter",
     "variant": "classic",
-    "scheduled_at": "2026-12-28T20:30"
+    "scheduled_at": "2026-12-28T20:30",
+    "buffer_post_id": "6b3053166a8dfd2bf7723d95"
   },
   {
     "slug": "adjustable-roller-skates",
@@ -1413,7 +1416,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/adjustable-roller-skates.png",
     "season": "Gift season through December 24",
     "variant": "classic",
-    "scheduled_at": "2026-12-29T07:30"
+    "scheduled_at": "2026-12-29T07:30",
+    "buffer_post_id": "6b305316e8ca6160c7042d17"
   },
   {
     "slug": "hand-warmers-bulk-pack",
