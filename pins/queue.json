@@ -1429,7 +1429,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/hand-warmers-bulk-pack.png",
     "season": "December–February",
     "variant": "classic",
-    "scheduled_at": "2026-12-29T12:00"
+    "scheduled_at": "2026-12-29T12:00",
+    "buffer_post_id": "6b31a49d463a1e36789e018d"
   },
   {
     "slug": "nike-v5-rnr",
@@ -1441,7 +1442,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/nike-v5-rnr.png",
     "season": "Trending now",
     "variant": "classic",
-    "scheduled_at": "2026-12-29T17:30"
+    "scheduled_at": "2026-12-29T17:30",
+    "buffer_post_id": "6b31a49d65381f754b6e1899"
   },
   {
     "slug": "ski-mug",
@@ -1453,7 +1455,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/ski-mug.png",
     "season": "December–February",
     "variant": "classic",
-    "scheduled_at": "2026-12-29T20:30"
+    "scheduled_at": "2026-12-29T20:30",
+    "buffer_post_id": "6b31a49eff2c8162da9ba2c9"
   },
   {
     "slug": "under-armour-duffle-bag",
@@ -1465,7 +1468,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/under-armour-duffle-bag.png",
     "season": "Gift season and back-to-school",
     "variant": "classic",
-    "scheduled_at": "2026-12-30T07:30"
+    "scheduled_at": "2026-12-30T07:30",
+    "buffer_post_id": "6b31a49e463a1e36789e018e"
   },
   {
     "slug": "heated-vest",
