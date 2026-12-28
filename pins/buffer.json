@@ -568,5 +568,25 @@
     "file": "under-armour-duffle-bag.png",
     "post_id": "6b31a49e463a1e36789e018e",
     "due_at": "2026-12-30T12:30:00Z"
+  },
+  {
+    "file": "heated-vest.png",
+    "post_id": "6b32f61b13c76ae062040f95",
+    "due_at": "2026-12-30T17:00:00Z"
+  },
+  {
+    "file": "mini-massage-gun.png",
+    "post_id": "6b32f61b87798c4a5e6425e3",
+    "due_at": "2026-12-30T22:30:00Z"
+  },
+  {
+    "file": "golf-rangefinder.png",
+    "post_id": "6b32f61b13c76ae062040f98",
+    "due_at": "2026-12-31T01:30:00Z"
+  },
+  {
+    "file": "weighted-jump-rope.png",
+    "post_id": "6b32f61c13c76ae062040fa0",
+    "due_at": "2026-12-31T12:30:00Z"
   }
 ]
