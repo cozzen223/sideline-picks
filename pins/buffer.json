@@ -588,5 +588,25 @@
     "file": "weighted-jump-rope.png",
     "post_id": "6b32f61c13c76ae062040fa0",
     "due_at": "2026-12-31T12:30:00Z"
+  },
+  {
+    "file": "pickleball-overgrips.png",
+    "post_id": "6b34479e57756705bf7f911e",
+    "due_at": "2026-12-31T17:00:00Z"
+  },
+  {
+    "file": "concept2-rowerg.png",
+    "post_id": "6b34479e83506ddaddfd3827",
+    "due_at": "2026-12-31T22:30:00Z"
+  },
+  {
+    "file": "joola-perseus-paddle.png",
+    "post_id": "6b34479fee76f8b08e34d33a",
+    "due_at": "2027-01-01T01:30:00Z"
+  },
+  {
+    "file": "trx-suspension-trainer.png",
+    "post_id": "6b34479fee76f8b08e34d33b",
+    "due_at": "2027-01-01T12:30:00Z"
   }
 ]
