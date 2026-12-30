@@ -1533,7 +1533,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/pickleball-overgrips.png",
     "season": "Stocking stuffer, December",
     "variant": "classic",
-    "scheduled_at": "2026-12-31T12:00"
+    "scheduled_at": "2026-12-31T12:00",
+    "buffer_post_id": "6b34479e57756705bf7f911e"
   },
   {
     "slug": "concept2-rowerg",
@@ -1545,7 +1546,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/concept2-rowerg.png",
     "season": "Big gift now, daily use all winter",
     "variant": "classic",
-    "scheduled_at": "2026-12-31T17:30"
+    "scheduled_at": "2026-12-31T17:30",
+    "buffer_post_id": "6b34479e83506ddaddfd3827"
   },
   {
     "slug": "joola-perseus-paddle",
@@ -1557,7 +1559,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/joola-perseus-paddle.png",
     "season": "Big gift now, peak use spring",
     "variant": "classic",
-    "scheduled_at": "2026-12-31T20:30"
+    "scheduled_at": "2026-12-31T20:30",
+    "buffer_post_id": "6b34479fee76f8b08e34d33a"
   },
   {
     "slug": "trx-suspension-trainer",
@@ -1569,7 +1572,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/trx-suspension-trainer.png",
     "season": "Gift now, perfect for January travel",
     "variant": "classic",
-    "scheduled_at": "2027-01-01T07:30"
+    "scheduled_at": "2027-01-01T07:30",
+    "buffer_post_id": "6b34479fee76f8b08e34d33b"
   },
   {
     "slug": "pickleball-court-shoes",
