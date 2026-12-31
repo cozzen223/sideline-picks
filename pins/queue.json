@@ -1585,7 +1585,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/pickleball-court-shoes.png",
     "season": "Gift now, peak use spring",
     "variant": "classic",
-    "scheduled_at": "2027-01-01T12:00"
+    "scheduled_at": "2027-01-01T12:00",
+    "buffer_post_id": "6b3599205871fb99d59258cf"
   },
   {
     "slug": "adjustable-kettlebell",
@@ -1597,7 +1598,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/adjustable-kettlebell.png",
     "season": "Gift now, ready for New Year routines",
     "variant": "classic",
-    "scheduled_at": "2027-01-01T17:30"
+    "scheduled_at": "2027-01-01T17:30",
+    "buffer_post_id": "6b3599201ce30ac4b72ea134"
   },
   {
     "slug": "portable-pickleball-net",
@@ -1609,7 +1611,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/portable-pickleball-net.png",
     "season": "Big gift now, ready for spring",
     "variant": "classic",
-    "scheduled_at": "2027-01-01T20:30"
+    "scheduled_at": "2027-01-01T20:30",
+    "buffer_post_id": "6b359921066df54c82c71587"
   },
   {
     "slug": "foam-roller",
@@ -1621,7 +1624,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/foam-roller.png",
     "season": "Year-round, a great stocking stuffer",
     "variant": "classic",
-    "scheduled_at": "2027-01-02T07:30"
+    "scheduled_at": "2027-01-02T07:30",
+    "buffer_post_id": "6b3599215871fb99d59258d5"
   },
   {
     "slug": "pickleball-ball-holder",
