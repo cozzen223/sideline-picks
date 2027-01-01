@@ -121,6 +121,14 @@ SCENES = {
     "inflatable-snow-tube": "A big round inflatable snow tube sliding down a gentle snowy hill, two riders in bright winter jackets seen from behind, pine trees and a clear blue winter sky.",
     "grip-strengthener": "An adjustable hand grip strengthener, a finger stretcher band and a squeeze ball laid out on a wooden desk next to a laptop and a water bottle, soft daylight.",
     "massage-ball-set": "A set of colorful massage balls, a round one, a peanut-shaped one and a spiky one, on a yoga mat beside running shoes and a small mesh pouch, bright morning light.",
+    "slant-board": "A wooden slant board with a black grip surface on a living room floor, a person from the knees down standing on it in sneakers with heels low and toes raised, calves stretching, soft morning light.",
+    "neoprene-dumbbells": "Three pairs of small matte neoprene hand weights in lime green, orange and navy on a yoga mat in a bright living room, a person in the soft background curling a light weight, morning light.",
+    "pilates-grip-socks": "Close-up of feet in navy and lime ankle socks with small rubber grip dots on the soles, a person from the knees down stretching on a mat in a sunny Pilates studio, a folded pair of socks beside them.",
+    "golf-hitting-mat": "A green turf golf hitting mat with one white ball on a garage floor, a golfer from behind at address holding an iron, a practice net ahead, warm light through the garage window.",
+    "golf-grip-trainer": "Close-up of a golfer's hands holding a club with a small molded black grip training guide around the handle, a putting green softly blurred behind, morning light.",
+    "sports-headbands": "A pickleball player from behind on a sunny outdoor court wearing a wide lime green sports headband, paddle in hand, a few colorful headbands folded on the bench nearby.",
+    "baseball-backpack": "A navy youth baseball backpack with two bats in the side sleeves hanging from a dugout chain-link fence, a glove and helmet on the bench below, a sunny ball field behind, no logos.",
+    "hydration-backpack": "A hiker from behind on a sunny spring trail wearing a slim orange and navy hydration backpack with a drinking tube over the shoulder, green hills and wildflowers ahead.",
 }
 
 
