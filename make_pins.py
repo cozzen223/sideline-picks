@@ -202,7 +202,7 @@ li.more span{{color:#c9f25c}}
 .foot span{{color:#c9f25c}}
 </style></head><body><div class="pin">
 <div class="top">{HEADER_SVG}<div class="tag">GIFT GUIDE</div></div>
-<div class="big"><div class="num">{e(words[0])}</div><h1>{e(words[1])}</h1></div>
+<div class="big"><div class="num">{e(words[0])}</div><h1 style="font-size:{84 if len(words[1]) <= 44 else 62}px">{e(words[1])}</h1></div>
 {strip}
 <ol>{rows}</ol>
 <div class="foot"><div>Save this list for later</div><span>Tap for the guide &rarr;</span></div>
