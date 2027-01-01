@@ -1637,7 +1637,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/pickleball-ball-holder.png",
     "season": "Stocking stuffer, used every game",
     "variant": "classic",
-    "scheduled_at": "2027-01-02T12:00"
+    "scheduled_at": "2027-01-02T12:00",
+    "buffer_post_id": "6b36ea967dc5efb273f0a252"
   },
   {
     "slug": "thick-yoga-mat",
@@ -1649,7 +1650,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/thick-yoga-mat.png",
     "season": "Gift now, used every day in January",
     "variant": "classic",
-    "scheduled_at": "2027-01-02T17:30"
+    "scheduled_at": "2027-01-02T17:30",
+    "buffer_post_id": "6b36ea9757624d7ef775b050"
   },
   {
     "slug": "pickleball-eyewear",
@@ -1661,7 +1663,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/pickleball-eyewear.png",
     "season": "Stocking stuffer, worn every game",
     "variant": "classic",
-    "scheduled_at": "2027-01-02T20:30"
+    "scheduled_at": "2027-01-02T20:30",
+    "buffer_post_id": "6b36ea97e2ea5b48369083ca"
   },
   {
     "slug": "doorway-pull-up-bar",
@@ -1673,7 +1676,8 @@
     "image_url": "https://sidelinepicks.netlify.app/pins/doorway-pull-up-bar.png",
     "season": "Gift now, ready for New Year goals",
     "variant": "classic",
-    "scheduled_at": "2027-01-03T07:30"
+    "scheduled_at": "2027-01-03T07:30",
+    "buffer_post_id": "6b36ea97392b2fb2d3697a59"
   },
   {
     "slug": "indoor-pickleballs",
