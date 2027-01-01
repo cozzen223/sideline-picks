@@ -189,4 +189,67 @@ ART = {
 <path d="M120 130h170v24H120z" fill="{O}"/>
 <g fill="none" stroke="{W}" stroke-width="7" stroke-linecap="round" opacity=".85"><path d="M170 110q-12-18 0-34t0-34"/><path d="M210 110q-12-18 0-34t0-34"/><path d="M250 110q-12-18 0-34"/></g>
 <g stroke="{L}" stroke-width="8" stroke-linecap="round"><line x1="70" y1="360" x2="170" y2="320"/><line x1="90" y1="370" x2="190" y2="330"/></g>""",
+
+    # ---------------- January 2027 picks ----------------
+    "slant-board": f"""
+<path d="M50 310L330 180v130z" fill="{S}"/>
+<path d="M44 300L322 168l14 26L58 326z" fill="{L}"/>
+<g stroke="{LD}" stroke-width="7" stroke-linecap="round">{''.join(f'<line x1="{84 + 40 * i}" y1="{289 - 19 * i}" x2="{92 + 40 * i}" y2="{303 - 19 * i}"/>' for i in range(6))}</g>
+<rect x="306" y="186" width="24" height="130" rx="6" fill="{W}"/>
+<rect x="44" y="310" width="300" height="18" rx="8" fill="{W}"/>
+<g transform="rotate(-25 190 220)"><path d="M112 206v-34q0-16 16-16h46q10 24 40 28l46 8q20 4 20 22v8H112z" fill="{O}"/><rect x="108" y="212" width="176" height="18" rx="8" fill="{W}"/></g>
+<path d="M112 196L92 60h66l10 116z" fill="{W}"/>
+<path d="M250 110q40 14 50 46" fill="none" stroke="{L}" stroke-width="8" stroke-linecap="round"/><path d="M288 152l14 14 10-20z" fill="{L}"/>""",
+
+    "neoprene-dumbbells": f"""
+{''.join(f'<g transform="translate({x} {y})"><rect x="44" y="26" width="{w - 88}" height="28" rx="6" fill="{c2}"/><path d="M16 0h32l14 20v40L48 80H16L2 60V20z" fill="{c}"/><path d="M{w - 48} 0h32l14 20v40l-14 20h-32l-14-20V20z" fill="{c}"/></g>' for x, y, w, c, c2 in ((90, 60, 220, L, LD), (70, 160, 260, O, OD), (50, 260, 300, W, "#c9d3e2")))}
+<g font-family="Anton" font-size="30" text-anchor="middle" fill="{N}"><text x="122" y="111">3</text><text x="278" y="111">3</text><text x="102" y="211">5</text><text x="298" y="211">5</text><text x="82" y="311">8</text><text x="318" y="311">8</text></g>""",
+
+    "pilates-grip-socks": f"""
+{''.join(f'<g transform="translate({x} 40) rotate({r} 60 160)"><path d="M60 0q50 0 52 60q0 40-10 80q-8 40 4 90q10 80-46 84q-56-4-46-84q12-50 4-90q-10-40-10-80Q10 0 60 0z" fill="{c}"/><path d="M12 30Q20 0 60 0t48 30q-48-16-96 0z" fill="{t}"/><path d="M28 268q32 20 64 0" fill="none" stroke="{t}" stroke-width="8"/><g fill="{N}">' + ''.join(f'<circle cx="{34 + 26 * i}" cy="{62 + 30 * j}" r="7"/>' for j in range(7) for i in range(3)) + '</g></g>' for x, r, c, t in ((70, -7, L, O), (212, 7, W, O)))}""",
+
+    "golf-hitting-mat": f"""
+<path d="M110 190h180l70 140H40z" fill="{N}"/>
+<path d="M120 180h160l66 132H54z" fill="{L}"/>
+<path d="M200 184l8 124" stroke="{W}" stroke-width="5" stroke-dasharray="12 10"/>
+<g stroke="{LD}" stroke-width="5" stroke-linecap="round">{''.join(f'<path d="M{x} {y}l5-12 5 12"/>' for x, y in ((130, 220), (160, 250), (110, 285), (250, 215), (280, 255), (300, 292), (160, 295), (235, 280)))}</g>
+<circle cx="236" cy="240" r="17" fill="{W}"/>
+<path d="M90 40l78 186" stroke="{W}" stroke-width="9" stroke-linecap="round"/>
+<path d="M80 18l30 70" stroke="{O}" stroke-width="18" stroke-linecap="round"/>
+<path d="M160 214l48 14q10 4 6 16l-4 10h-38q-10 0-12-12z" fill="{S}" stroke="{W}" stroke-width="5"/>
+<path d="M254 226q50-50 74-120" fill="none" stroke="{O}" stroke-width="7" stroke-dasharray="4 16" stroke-linecap="round"/>""",
+
+    "golf-grip-trainer": f"""
+<g transform="rotate(28 200 200)">
+<rect x="190" y="230" width="20" height="170" fill="{W}"/>
+<path d="M176 10q24-14 48 0l-8 250h-32z" fill="{S}" stroke="{W}" stroke-width="5"/>
+<g stroke="{W}" stroke-width="4" opacity=".6">{''.join(f'<line x1="184" y1="{34 + 16 * i}" x2="216" y2="{28 + 16 * i}"/>' for i in range(3))}</g>
+<path d="M160 90q40-18 80 0q16 10 10 30q12 10 4 28q10 12 2 28q8 14-4 28q-4 16-20 20h-64q-18-6-18-24q-10-12-2-28q-12-12-2-28q-10-16 2-28q-4-18 12-26z" fill="{L}"/>
+<g fill="none" stroke="{LD}" stroke-width="9" stroke-linecap="round"><path d="M164 122q34 16 74-2"/><path d="M162 150q36 16 80-2"/><path d="M164 178q36 16 78-2"/><path d="M168 205q32 14 68-2"/></g>
+<path d="M186 92q14 20 4 50" fill="none" stroke="{O}" stroke-width="16" stroke-linecap="round"/></g>
+<circle cx="316" cy="306" r="34" fill="{W}"/><g fill="#c9d3e2"><circle cx="306" cy="296" r="4"/><circle cx="322" cy="294" r="4"/><circle cx="314" cy="310" r="4"/><circle cx="330" cy="310" r="4"/></g>""",
+
+    "sports-headbands": f"""
+{''.join(f'<g transform="translate(0 {y})"><ellipse cx="200" cy="50" rx="130" ry="36" fill="{d}"/><path d="M70 50v52q0 38 130 38t130-38V50q0 36-130 36T70 50z" fill="{c}"/><path d="M84 92q20 26 116 26t116-26" fill="none" stroke="{d}" stroke-width="5" stroke-dasharray="12 9"/></g>' for y, c, d in ((220, W, "#c9d3e2"), (130, O, OD), (40, L, LD)))}
+<g fill="#8fd3ff"><path d="M50 60q-16 24 0 32q16-8 0-32z"/><path d="M350 90q-16 24 0 32q16-8 0-32z"/></g>""",
+
+    "baseball-backpack": f"""
+<g transform="rotate(-6 90 200)"><path d="M84 40q14-10 28 0l-4 190H88z" fill="{O}"/><rect x="82" y="228" width="32" height="12" rx="6" fill="{W}"/></g>
+<g transform="rotate(6 310 200)"><path d="M288 40q14-10 28 0l-4 190h-20z" fill="{W}"/></g>
+<path d="M165 76q0-44 35-44t35 44" fill="none" stroke="{W}" stroke-width="12"/>
+<rect x="100" y="70" width="200" height="280" rx="48" fill="{L}"/>
+<path d="M118 150q82-60 164 0" fill="none" stroke="{N}" stroke-width="7" stroke-dasharray="14 8"/>
+<rect x="128" y="210" width="144" height="112" rx="22" fill="{M}"/>
+<circle cx="200" cy="266" r="40" fill="{W}"/><g fill="none" stroke="{O}" stroke-width="6" stroke-dasharray="7 6"><path d="M176 236q22 30 0 60"/><path d="M224 236q-22 30 0 60"/></g>
+<rect x="68" y="210" width="42" height="120" rx="16" fill="{S}"/><rect x="290" y="210" width="42" height="120" rx="16" fill="{S}"/>""",
+
+    "hydration-backpack": f"""
+<path d="M160 74q0-40 40-40t40 40" fill="none" stroke="{W}" stroke-width="12"/>
+<rect x="104" y="70" width="192" height="280" rx="62" fill="{O}"/>
+<path d="M136 120q64-40 128 0v90q-64 24-128 0z" fill="{M}"/>
+<path d="M200 118q-40 52 0 72q40-20 0-72z" fill="#8fd3ff"/>
+<rect x="130" y="238" width="140" height="84" rx="22" fill="{L}"/><path d="M146 262h108" stroke="{N}" stroke-width="7" stroke-dasharray="12 7"/>
+<path d="M262 92q76-20 76 60v90q0 34-26 44" fill="none" stroke="#8fd3ff" stroke-width="13" stroke-linecap="round"/>
+<rect x="290" y="274" width="34" height="26" rx="8" fill="{W}" transform="rotate(-25 307 287)"/>
+<path d="M104 180q-36 20-30 120" fill="none" stroke="{S}" stroke-width="18" stroke-linecap="round"/>""",
 }
